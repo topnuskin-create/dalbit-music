@@ -3,38 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>달빛 뮤직 공작소 — 39곡 전곡 듣기 | Moonlight Music Studio</title>
-<meta name="description" content="달빛 뮤직 공작소(@dalbitmusic_kr)의 39곡 전곡과 5개 재생목록을 한눈에 보고 바로 재생하는 웹 뮤직 리스트. 아일린(EILEEN) 정규 1집, 달빛 락밴드 1집, 발라드 1탄, 7080 레트로 디스코, 공식 MV·싱글.">
-<meta name="theme-color" content="#070a16">
+<title>달빛 뮤직 공작소 — Official AI Music Label | 아일린 · 월영 · 39곡</title>
+<meta name="description" content="달빛 뮤직 공작소 공식 AI 뮤직 레이블. K-POP 걸그룹 아일린(EILEEN), 조선 퓨전 여성 락밴드 월영(WOLYEONG), 감성 발라드와 7080 레트로 디스코까지 — 39곡 전곡을 한곳에서 연속재생하고, 공식 MV와 무료 달빛 타로·청월 사주까지 만나보세요.">
+<meta name="theme-color" content="#050813">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://topnuskin-create.github.io/dalbit-music/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="달빛 뮤직 공작소">
-<meta property="og:title" content="달빛 뮤직 공작소 — 39곡 전곡 듣기">
-<meta property="og:description" content="아일린(EILEEN) 정규 1집·락밴드 1집·발라드 1탄·레트로 디스코·공식 MV까지, 39곡 전곡을 한곳에서 바로 재생하세요. Moonlight Music Studio · @dalbitmusic_kr">
+<meta property="og:title" content="달빛 뮤직 공작소 — Official AI Music Label">
+<meta property="og:description" content="밤의 빛으로, 오늘의 마음을 노래합니다. 아일린(EILEEN) · 월영(WOLYEONG) · 감성 발라드 &amp; 7080 레트로 디스코 — 39곡 전곡 연속듣기와 공식 MV.">
 <meta property="og:url" content="https://topnuskin-create.github.io/dalbit-music/">
-<meta property="og:image" content="https://i.ytimg.com/vi/2SZmFY7Pigc/hqdefault.jpg">
+<meta property="og:image" content="https://i.ytimg.com/vi/qQ2T0LEYIvc/maxresdefault.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a16'/%3E%3Cpath d='M41 12a20 20 0 1 0 11 35A16 16 0 0 1 41 12z' fill='%23f3c56a'/%3E%3Ccircle cx='45' cy='17' r='2.6' fill='%23ffe4a6'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050813'/%3E%3Cpath d='M41 12a20 20 0 1 0 11 35A16 16 0 0 1 41 12z' fill='%23f3c56a'/%3E%3Ccircle cx='45' cy='17' r='2.6' fill='%23ffe4a6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://i.ytimg.com">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
 <style>
 :root{
-  --bg:#070a16;
-  --panel:#111730;
-  --panel-2:#161d3b;
-  --line-soft:rgba(255,255,255,.08);
-  --line-gold:rgba(243,197,106,.28);
+  --bg:#050813;
+  --panel:#101733;
+  --panel-2:#151d3f;
+  --line:rgba(255,255,255,.08);
+  --line-gold:rgba(243,197,106,.30);
+  --line-silver:rgba(190,206,255,.30);
   --gold:#f3c56a;
   --gold-bright:#ffdf9a;
-  --text:#f2f4ff;
-  --moon:#e8ecff;
-  --muted:#98a2c6;
-  --radius:16px;
+  --silver:#c7d6ff;
+  --silver-bright:#eef3ff;
+  --text:#f3f5ff;
+  --moon:#e9edff;
+  --muted:#96a0c4;
+  --muted-2:#7c86ab;
+  --radius:18px;
+  --header-h:64px;
+  --serif:"Playfair Display","Noto Serif KR",Georgia,"Times New Roman",serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -43,10 +49,10 @@ body{
   font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased;
   background:
-    radial-gradient(900px 520px at 78% -8%, rgba(243,197,106,.16), transparent 62%),
-    radial-gradient(720px 440px at 6% 6%, rgba(110,132,255,.15), transparent 62%),
-    radial-gradient(1200px 820px at 50% 108%, rgba(88,58,146,.22), transparent 65%),
-    linear-gradient(180deg,#070a16 0%,#0a0f22 45%,#070912 100%);
+    radial-gradient(1150px 640px at 84% -8%, rgba(243,197,106,.15), transparent 62%),
+    radial-gradient(900px 560px at 2% 12%, rgba(104,124,255,.14), transparent 62%),
+    radial-gradient(1300px 900px at 50% 108%, rgba(92,60,156,.22), transparent 66%),
+    linear-gradient(180deg,#050813 0%,#0a0f22 44%,#05070f 100%);
   background-attachment:fixed;
 }
 body.no-scroll{overflow:hidden}
@@ -68,107 +74,85 @@ a{color:inherit}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .wrap{width:100%;max-width:1120px;margin:0 auto;padding-left:18px;padding-right:18px}
 
-/* ── header ── */
-.site-header{padding:14px 0 2px}
-.header-inner{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--moon);font-size:11px;font-weight:700;letter-spacing:.18em}
-.brand img{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(243,197,106,.55);object-fit:cover;background:#0c1124}
-@media(max-width:480px){.brand{gap:7px;letter-spacing:.1em;font-size:10px;white-space:nowrap}.brand img{width:30px;height:30px}.header-link{padding:5px 10px;font-size:12px}}
-.header-link{flex:0 0 auto;font-size:12.5px;font-weight:600;color:var(--gold);text-decoration:none;border:1px solid rgba(243,197,106,.35);padding:6px 12px;border-radius:999px;white-space:nowrap;transition:background .16s}
-.header-link:hover{background:rgba(243,197,106,.1)}
+/* ── sticky header ── */
+.site-header{position:sticky;top:0;z-index:60;
+  background:rgba(5,8,19,.8);backdrop-filter:blur(18px) saturate(1.25);-webkit-backdrop-filter:blur(18px) saturate(1.25);
+  border-bottom:1px solid rgba(255,255,255,.07)}
+.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(243,197,106,.45),transparent)}
+.header-inner{display:flex;align-items:center;gap:12px;height:var(--header-h)}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--moon);flex:0 0 auto;min-width:0}
+.brand img{width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(243,197,106,.6);object-fit:cover;background:#0c1124;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.brand-text strong{font-size:14px;font-weight:800;letter-spacing:.02em;color:#fff8ea;white-space:nowrap}
+.brand-text small{font-family:var(--serif);font-size:9.5px;font-weight:700;letter-spacing:.26em;color:var(--gold);margin-top:4px;white-space:nowrap}
+.main-nav{display:flex;align-items:center;gap:2px;margin-left:auto;flex:0 1 auto;min-width:0;overflow-x:auto;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:4px 2px}
+.main-nav::-webkit-scrollbar{display:none}
+.main-nav a{flex:0 0 auto;padding:8px 13px;border-radius:999px;font-size:13px;font-weight:600;color:#c7cde8;text-decoration:none;white-space:nowrap;
+  transition:color .16s,background .16s}
+.main-nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.main-nav a.is-active{color:var(--gold-bright);background:rgba(243,197,106,.13)}
+.main-nav a.nav-yt{margin-left:8px;color:var(--gold);border:1px solid rgba(243,197,106,.38);padding:7px 14px}
+.main-nav a.nav-yt:hover{background:rgba(243,197,106,.13);color:var(--gold-bright)}
+.main-nav a:focus-visible,.brand:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
+
+/* ── anchors ── */
+#mv,#artists,#archive,#lounge,#contact{scroll-margin-top:calc(var(--header-h) + 12px)}
 
 /* ── hero ── */
-.hero{position:relative;text-align:center;padding-top:26px;padding-bottom:26px}
-.hero-moon{position:absolute;top:-150px;left:50%;transform:translateX(-50%);width:460px;height:460px;max-width:120vw;border-radius:50%;pointer-events:none;
-  background:radial-gradient(circle at 50% 58%, rgba(255,223,154,.32), rgba(243,197,106,.09) 42%, transparent 68%)}
-.hero-avatar{position:relative;width:96px;height:96px;border-radius:50%;object-fit:cover;background:#0c1124;
-  border:2px solid rgba(243,197,106,.85);box-shadow:0 0 0 7px rgba(243,197,106,.08),0 14px 46px rgba(243,197,106,.28)}
-.eyebrow{position:relative;margin:16px 0 2px;font-size:11px;font-weight:700;letter-spacing:.34em;color:var(--gold);text-indent:.34em}
-h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;line-height:1.12;letter-spacing:-.025em;
-  background:linear-gradient(180deg,#ffffff 8%,#ffe8b6 54%,#dfa646 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.handle{position:relative;margin:7px 0 0;font-size:14.5px;color:var(--muted);letter-spacing:.02em}
-.hero-copy{position:relative;max-width:620px;margin:16px auto 0;font-size:15.5px;line-height:1.72;color:#ccd3ef;word-break:keep-all}
-.hero-copy b{color:var(--gold-bright);font-weight:700}
-.stats{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:460px;margin:22px auto 0}
-.stat{min-width:0;padding:11px 6px 12px;border-radius:16px;background:rgba(18,23,48,.72);border:1px solid var(--line-soft);backdrop-filter:blur(6px)}
-@media(min-width:560px){.stats{gap:10px}.stat{padding:11px 16px 12px}}
-.stat b{display:block;font-size:26px;font-weight:800;line-height:1.15;color:var(--gold-bright);font-variant-numeric:tabular-nums}
-.stat span{display:block;font-size:12.5px;font-weight:600;color:#dfe4fb}
-.stat small{display:block;margin-top:1px;font-size:9px;letter-spacing:.16em;color:#7e88ad}
-@media(max-width:420px){.stat span{font-size:12px}.stat small{font-size:8px;letter-spacing:.05em}}
-.cta-row{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-note{position:relative;margin:14px 0 0;font-size:12px;color:#8791b5}
-
-/* ── dalbit lounge (무료 타로 · 사주) ── */
-.lounge{padding-top:6px;padding-bottom:20px}
-.lounge-head{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 12px;font-size:11.5px;font-weight:700;letter-spacing:.18em;color:var(--gold);text-align:center;text-indent:.18em}
-.lounge-head::before,.lounge-head::after{content:"";flex:0 1 110px;height:1px}
-.lounge-head::before{background:linear-gradient(90deg,transparent,rgba(243,197,106,.45))}
-.lounge-head::after{background:linear-gradient(270deg,transparent,rgba(243,197,106,.45))}
-.lounge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.lounge-card{position:relative;display:flex;flex-direction:column;gap:3px;padding:16px 17px 15px;border-radius:18px;text-decoration:none;overflow:hidden;isolation:isolate;min-width:0;
-  background:linear-gradient(145deg,rgba(243,197,106,.15),rgba(18,23,48,.9) 46%,rgba(13,18,38,.96));
-  border:1px solid var(--line-gold);transition:transform .18s,border-color .18s,box-shadow .18s}
-.lounge-card::after{content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;border-radius:50%;z-index:-1;pointer-events:none;
-  background:radial-gradient(circle,rgba(243,197,106,.24),transparent 68%)}
-.lounge-card[data-accent="saju"]{background:linear-gradient(145deg,rgba(110,132,255,.19),rgba(18,23,48,.9) 46%,rgba(13,18,38,.96));border-color:rgba(140,160,255,.32)}
-.lounge-card[data-accent="saju"]::after{background:radial-gradient(circle,rgba(140,160,255,.26),transparent 68%)}
-.lounge-card:hover{transform:translateY(-2px);border-color:rgba(243,197,106,.62);box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 0 1px rgba(243,197,106,.1)}
-.lounge-card[data-accent="saju"]:hover{border-color:rgba(170,186,255,.66);box-shadow:0 14px 34px rgba(0,0,0,.4)}
-.lounge-card:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
-.lounge-badge{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--gold-bright);background:rgba(243,197,106,.12);border:1px solid rgba(243,197,106,.32)}
-.lounge-card[data-accent="saju"] .lounge-badge{color:#cbd6ff;background:rgba(140,160,255,.14);border-color:rgba(140,160,255,.36)}
-.lounge-card h2{margin:3px 0 0;font-size:19.5px;font-weight:800;line-height:1.3;color:#fff8e8;word-break:keep-all}
-.lounge-card p{margin:0;font-size:12.5px;line-height:1.55;color:#b9c1e0;word-break:keep-all}
-.lounge-cta{display:inline-flex;align-items:center;gap:5px;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--gold-bright)}
-.lounge-card[data-accent="saju"] .lounge-cta{color:#d6deff}
-.lounge-cta .arrow{display:inline-block;transition:transform .16s}
-.lounge-card:hover .lounge-cta .arrow{transform:translateX(3px)}
-@media(max-width:600px){
-  .lounge-grid{grid-template-columns:1fr;gap:10px}
-  .lounge-card{padding:14px 15px 13px}
-  .lounge-card h2{font-size:17.5px}
+.hero{position:relative;overflow:hidden;text-align:center;padding:clamp(34px,4.6vw,56px) 0 clamp(30px,4vw,46px)}
+.hero-glow{position:absolute;left:50%;top:-360px;width:min(1040px,128vw);height:820px;transform:translateX(-50%);pointer-events:none;
+  background:radial-gradient(closest-side, rgba(255,223,154,.24), rgba(243,197,106,.07) 46%, transparent 72%)}
+.hero-rings{position:absolute;left:50%;top:-230px;width:660px;height:660px;transform:translateX(-50%);pointer-events:none;border-radius:50%;border:1px solid rgba(243,197,106,.13)}
+.hero-rings::before{content:"";position:absolute;inset:78px;border-radius:50%;border:1px solid rgba(243,197,106,.08)}
+.hero-rings::after{content:"";position:absolute;inset:166px;border-radius:50%;border:1px solid rgba(190,206,255,.08)}
+@media(max-width:640px){.hero-rings{width:420px;height:420px;top:-160px}}
+.hero-inner{position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;margin:0;padding:7px 16px;border-radius:999px;border:1px solid rgba(243,197,106,.34);
+  background:rgba(243,197,106,.07);font-size:10.5px;font-weight:700;letter-spacing:.24em;color:var(--gold-bright);text-indent:.24em}
+.hero-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--gold-bright);box-shadow:0 0 10px rgba(255,223,154,.9);text-indent:0;flex:0 0 auto}
+.hero-title{position:relative;margin:16px 0 0;font-size:clamp(32px,5.6vw,62px);font-weight:900;line-height:1.15;letter-spacing:-.03em;color:#f8f6f0;word-break:keep-all}
+.hero-title .grad{background:linear-gradient(180deg,#fff1cf 0%,#f6cd7c 52%,#d39a3e 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{position:relative;max-width:700px;margin:16px auto 0;font-size:clamp(14px,1.55vw,16px);line-height:1.76;color:#c6cde9;word-break:keep-all}
+.hero-sub b{color:var(--gold-bright);font-weight:700}
+.kpi-bar{position:relative;display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:stretch;margin:24px auto 0;padding:6px;border-radius:20px;
+  border:1px solid rgba(243,197,106,.24);background:linear-gradient(180deg,rgba(20,26,54,.78),rgba(10,14,30,.82));
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 18px 50px rgba(0,0,0,.32)}
+.kpi{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:118px;padding:10px 22px;position:relative}
+.kpi + .kpi::before{content:"";position:absolute;left:0;top:20%;bottom:20%;width:1px;background:linear-gradient(180deg,transparent,rgba(255,255,255,.16),transparent)}
+.kpi b{font-size:clamp(20px,2.2vw,26px);font-weight:800;line-height:1.15;color:var(--gold-bright);font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi span{font-size:11px;font-weight:600;letter-spacing:.05em;color:#aeb7d8;margin-top:2px;white-space:nowrap}
+.cta-row{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero-note{position:relative;margin:14px 0 0;font-size:12px;color:#7f88ac}
+@media(max-width:640px){
+  .kpi-bar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:100%;max-width:430px;padding:8px 6px;gap:2px}
+  .kpi{min-width:0;padding:9px 2px;grid-column:span 2}
+  .kpi:nth-child(4){grid-column:2 / span 2}
+  .kpi:nth-child(5){grid-column:4 / span 2}
+  .kpi + .kpi::before{display:none}
+  .kpi b{font-size:20px}
+  .kpi span{font-size:9.5px;letter-spacing:0;white-space:normal}
+  .hero-note{font-size:11.5px}
 }
 
-/* ── NEW MV spotlight (히어로 바로 아래) ── */
-.mv-spot{padding-top:2px;padding-bottom:22px}
-.mv-spot-head{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 12px;font-size:13px;font-weight:800;letter-spacing:.14em;color:#ffe4a6;text-align:center;text-indent:.14em}
-.mv-spot-head::before,.mv-spot-head::after{content:"";flex:0 1 110px;height:1px}
-.mv-spot-head::before{background:linear-gradient(90deg,transparent,rgba(243,197,106,.6))}
-.mv-spot-head::after{background:linear-gradient(270deg,transparent,rgba(243,197,106,.6))}
-.mv-spot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:620px){.mv-spot-grid{grid-template-columns:1fr;gap:12px}.mv-spot-head{font-size:12px;letter-spacing:.08em}}
-.mv-card{position:relative;display:flex;flex-direction:column;padding:0;text-align:left;overflow:hidden;isolation:isolate;min-width:0;border-radius:20px;cursor:pointer;font-family:inherit;color:var(--text);
-  background:linear-gradient(180deg,rgba(24,29,58,.97),rgba(12,16,34,.98));border:1.5px solid rgba(243,197,106,.68);
-  box-shadow:0 16px 38px rgba(0,0,0,.45),0 0 0 1px rgba(243,197,106,.14),0 0 36px rgba(243,197,106,.16);transition:transform .18s,box-shadow .18s,border-color .18s}
-.mv-card.mv-silver{border-color:rgba(196,210,255,.7);box-shadow:0 16px 38px rgba(0,0,0,.45),0 0 0 1px rgba(170,190,255,.14),0 0 36px rgba(140,166,255,.18)}
-.mv-card:hover{transform:translateY(-3px);border-color:rgba(255,226,160,.95);box-shadow:0 20px 44px rgba(0,0,0,.5),0 0 44px rgba(243,197,106,.28)}
-.mv-card.mv-silver:hover{border-color:rgba(226,236,255,.95);box-shadow:0 20px 44px rgba(0,0,0,.5),0 0 44px rgba(140,166,255,.3)}
-.mv-card:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
-.mv-thumb{position:relative;display:block;aspect-ratio:16/9;background:#0b0f21;overflow:hidden}
-.mv-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
-.mv-card:hover .mv-thumb img{transform:scale(1.045)}
-.mv-thumb::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 64%,rgba(7,10,22,.66) 100%)}
-.mv-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:62px;height:62px;border-radius:50%;padding-left:4px;font-size:22px;color:#1b1302;background:rgba(255,220,150,.96);box-shadow:0 8px 26px rgba(0,0,0,.55),0 0 0 6px rgba(255,220,150,.16);transition:transform .18s,background .18s}
-.mv-card.mv-silver .mv-play{background:rgba(218,228,255,.96);color:#0c1230;box-shadow:0 8px 26px rgba(0,0,0,.55),0 0 0 6px rgba(180,200,255,.18)}
-.mv-card:hover .mv-play{transform:translate(-50%,-50%) scale(1.1)}
-.mv-new{position:absolute;left:10px;top:10px;display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:900;letter-spacing:.06em;color:#201502;background:linear-gradient(135deg,#ffe6ab,#f3c56a 52%,#d59a3b);box-shadow:0 4px 14px rgba(0,0,0,.45)}
-.mv-card.mv-silver .mv-new{color:#0b1024;background:linear-gradient(135deg,#f2f6ff,#c6d4ff 52%,#8fa6ee)}
-.mv-dur{position:absolute;right:9px;bottom:8px;padding:2px 7px;border-radius:7px;background:rgba(7,10,22,.86);font-size:12px;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
-.mv-body{display:flex;flex-direction:column;gap:4px;padding:13px 15px 15px;min-width:0}
-.mv-kicker{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
-.mv-card.mv-silver .mv-kicker{color:#aebfff}
-.mv-title{font-size:clamp(16px,2.3vw,19.5px);font-weight:800;line-height:1.32;color:#fff8e8;word-break:keep-all}
-.mv-card.mv-silver .mv-title{color:#f1f5ff}
-.mv-sub{font-size:12px;line-height:1.5;color:var(--muted);word-break:keep-all}
-.mv-cta{margin-top:5px;font-size:12.5px;font-weight:800;color:var(--gold-bright)}
-.mv-card.mv-silver .mv-cta{color:#cdd9ff}
-.mv-cta .arrow{display:inline-block;transition:transform .16s}
-.mv-card:hover .mv-cta .arrow{transform:translateX(3px)}
+/* ── section common ── */
+.section{position:relative;padding:clamp(42px,5.4vw,72px) 0}
+.section-head{display:flex;flex-direction:column;gap:8px;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.08)}
+.section-meta{display:flex;align-items:center;gap:12px}
+.section-no{font-family:var(--serif);font-size:14px;font-style:italic;color:var(--gold);letter-spacing:.04em}
+.section-kicker{font-family:var(--serif);font-size:11.5px;font-weight:700;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;display:inline-flex;align-items:center;gap:12px}
+.section-kicker::after{content:"";flex:0 0 54px;height:1px;background:linear-gradient(90deg,rgba(243,197,106,.55),transparent)}
+.section-title{margin:0;font-size:clamp(24px,3.4vw,36px);font-weight:900;line-height:1.22;letter-spacing:-.02em;color:#f8f6f1;word-break:keep-all}
+.section-desc{margin:0;max-width:660px;font-size:14px;line-height:1.7;color:var(--muted);word-break:keep-all}
+@media(max-width:640px){
+  .section-head{margin-bottom:20px;padding-bottom:16px}
+  .section-desc{font-size:13px}
+}
 
 /* ── buttons ── */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 18px;border-radius:999px;border:1px solid transparent;
-  font-size:14px;font-weight:700;line-height:1.3;text-decoration:none;cursor:pointer;white-space:nowrap;
+  font-size:14px;font-weight:700;line-height:1.3;text-decoration:none;cursor:pointer;white-space:nowrap;font-family:inherit;
   transition:transform .16s, box-shadow .16s, background .16s, border-color .16s, color .16s}
 .btn-lg{padding:15px 28px;font-size:16.5px}
 .btn-gold{background:linear-gradient(135deg,#ffe6ab 0%,#f3c56a 48%,#d59a3b 100%);color:#1b1302;
@@ -177,12 +161,113 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 .btn-gold:active{transform:translateY(0)}
 .btn-ghost{background:rgba(255,255,255,.035);color:var(--moon);border-color:rgba(232,236,255,.22)}
 .btn-ghost:hover{border-color:rgba(243,197,106,.6);color:var(--gold-bright)}
-.btn:focus-visible,.tab:focus-visible,.tab-play:focus-visible,.btn-play:focus-visible,.thumb-play:focus-visible,.modal-close:focus-visible,.pc-btn:focus-visible,.social:focus-visible,.yt-link:focus-visible,.header-link:focus-visible,#search:focus-visible,.search-clear:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
+.btn:focus-visible,.artist-cta:focus-visible,.tab:focus-visible,.tab-play:focus-visible,.btn-play:focus-visible,.thumb-play:focus-visible,.modal-close:focus-visible,.pc-btn:focus-visible,.social:focus-visible,.yt-link:focus-visible,.lounge-card:focus-visible,#search:focus-visible,.search-clear:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
 
-/* ── toolbar (sticky) ── */
-.toolbar{position:sticky;top:0;z-index:30;margin-top:8px;padding:10px 0 9px;
-  background:rgba(7,10,22,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.08)}
+/* ── MV showcase ── */
+.mv-section{padding-top:clamp(28px,3.6vw,44px)}
+.mv-spot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:760px){.mv-spot-grid{grid-template-columns:1fr;gap:16px}}
+.mv-card{position:relative;display:flex;flex-direction:column;padding:0;text-align:left;overflow:hidden;isolation:isolate;min-width:0;border-radius:24px;cursor:pointer;font-family:inherit;color:var(--text);
+  background:linear-gradient(180deg,rgba(23,29,60,.97),rgba(10,14,32,.98));border:1px solid rgba(243,197,106,.5);
+  box-shadow:0 24px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(243,197,106,.08), 0 0 46px rgba(243,197,106,.10);transition:transform .22s,box-shadow .22s,border-color .22s}
+.mv-card.mv-silver{border-color:rgba(196,210,255,.5);box-shadow:0 24px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(170,190,255,.08), 0 0 46px rgba(140,166,255,.10)}
+.mv-card:hover{transform:translateY(-4px);border-color:rgba(255,226,160,.92);box-shadow:0 30px 70px rgba(0,0,0,.55), 0 0 54px rgba(243,197,106,.24)}
+.mv-card.mv-silver:hover{border-color:rgba(226,236,255,.92);box-shadow:0 30px 70px rgba(0,0,0,.55), 0 0 54px rgba(140,166,255,.26)}
+.mv-card:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
+.mv-thumb{position:relative;display:block;aspect-ratio:16/9;background:#0b0f21;overflow:hidden}
+.mv-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.mv-card:hover .mv-thumb img{transform:scale(1.05)}
+.mv-thumb::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 58%,rgba(5,8,19,.78) 100%)}
+.mv-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:74px;height:74px;border-radius:50%;padding-left:5px;font-size:24px;color:#1b1302;
+  background:radial-gradient(circle at 35% 30%, #fff3d6, #f3c56a 58%, #cf963c);box-shadow:0 14px 36px rgba(0,0,0,.55),0 0 0 8px rgba(255,220,150,.14),0 0 44px rgba(243,197,106,.45);transition:transform .2s}
+.mv-card.mv-silver .mv-play{background:radial-gradient(circle at 35% 30%,#ffffff,#c9d8ff 58%,#8aa0ee);color:#0b1024;box-shadow:0 14px 36px rgba(0,0,0,.55),0 0 0 8px rgba(190,206,255,.14),0 0 44px rgba(150,176,255,.45)}
+.mv-card:hover .mv-play{transform:translate(-50%,-50%) scale(1.08)}
+.mv-new{position:absolute;left:14px;top:14px;display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;font-size:11px;font-weight:900;letter-spacing:.08em;color:#201502;
+  background:linear-gradient(135deg,#ffe6ab,#f3c56a 52%,#d59a3b);box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.mv-card.mv-silver .mv-new{color:#0b1024;background:linear-gradient(135deg,#f2f6ff,#c6d4ff 52%,#8fa6ee)}
+.mv-dur{position:absolute;right:12px;bottom:12px;padding:3px 9px;border-radius:8px;background:rgba(5,8,19,.82);font-size:12.5px;font-weight:700;color:#fff;font-variant-numeric:tabular-nums;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.mv-body{display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px;min-width:0}
+.mv-kicker{font-family:var(--serif);font-size:10.5px;font-weight:700;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
+.mv-card.mv-silver .mv-kicker{color:#aebfff}
+.mv-title{font-size:clamp(17px,2.1vw,22px);font-weight:800;line-height:1.34;letter-spacing:-.01em;color:#fff8e8;word-break:keep-all}
+.mv-card.mv-silver .mv-title{color:#f1f5ff}
+.mv-sub{font-size:12.5px;line-height:1.55;color:var(--muted);word-break:keep-all}
+.mv-cta{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;font-weight:800;color:var(--gold-bright)}
+.mv-card.mv-silver .mv-cta{color:#cdd9ff}
+.mv-cta .arrow{display:inline-block;transition:transform .16s}
+.mv-card:hover .mv-cta .arrow{transform:translateX(3px)}
+@media(max-width:760px){
+  .mv-play{width:60px;height:60px;font-size:20px}
+  .mv-body{padding:15px 16px 17px}
+}
+
+/* ── artists ── */
+.artist-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:940px){.artist-grid{grid-template-columns:1fr;gap:16px}}
+.artist-card{--accent:243,197,106;--accent-bright:#ffe2a8;position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:24px;min-width:0;
+  background:linear-gradient(180deg,rgba(20,26,54,.96),rgba(9,13,29,.98));border:1px solid rgba(var(--accent),.34);
+  box-shadow:0 20px 54px rgba(0,0,0,.4);transition:transform .2s,border-color .2s,box-shadow .2s}
+.artist-card[data-accent="silver"]{--accent:184,200,255;--accent-bright:#e6edff}
+.artist-card[data-accent="sky"]{--accent:140,200,255;--accent-bright:#d9efff}
+.artist-card:hover{transform:translateY(-4px);border-color:rgba(var(--accent),.72);box-shadow:0 26px 60px rgba(0,0,0,.5),0 0 40px rgba(var(--accent),.14)}
+.artist-photo{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#0b0f21}
+.artist-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.artist-card:hover .artist-photo img{transform:scale(1.05)}
+.artist-photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,8,19,.05) 32%,rgba(10,14,31,.92) 100%)}
+.artist-tag{position:absolute;left:13px;top:13px;z-index:1;display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.08em;
+  color:#0e1226;background:rgba(var(--accent),.94);box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.artist-body{display:flex;flex-direction:column;flex:1;gap:7px;padding:0 20px 20px;margin-top:-30px;position:relative;z-index:1}
+.artist-role{margin:0;font-family:var(--serif);font-size:10.5px;font-weight:700;letter-spacing:.2em;color:var(--accent-bright);text-transform:uppercase}
+.artist-name{margin:0;font-size:24px;font-weight:900;line-height:1.25;letter-spacing:-.02em;color:#fff}
+.artist-name span{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent-bright);letter-spacing:.02em;margin-left:3px}
+.artist-desc{margin:0;font-size:13px;line-height:1.68;color:#b6bfdf;word-break:keep-all}
+.artist-meta{display:flex;flex-direction:column;gap:6px;margin:6px 0 0;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.08)}
+.artist-meta div{display:flex;gap:10px;align-items:baseline}
+.artist-meta dt{flex:0 0 58px;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-family:var(--serif);color:var(--muted-2)}
+.artist-meta dd{flex:1;margin:0;font-size:12.5px;font-weight:600;color:#e8ecff;word-break:keep-all}
+.artist-cta{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;width:100%;padding:12px 14px;border-radius:14px;cursor:pointer;
+  border:1px solid rgba(var(--accent),.5);background:rgba(var(--accent),.12);color:var(--accent-bright);font-size:14px;font-weight:800;font-family:inherit;line-height:1.3;
+  transition:background .16s,border-color .16s,color .16s,transform .12s}
+.artist-cta:hover{background:rgba(var(--accent),.92);color:#101326;border-color:transparent}
+.artist-cta:active{transform:scale(.985)}
+.artist-cta .arrow{display:inline-block;transition:transform .16s}
+.artist-cta:hover .arrow{transform:translateX(3px)}
+
+/* ── dalbit lounge ── */
+.lounge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.lounge-grid{grid-template-columns:1fr;gap:12px}}
+.lounge-card{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:20px 22px;border-radius:22px;text-decoration:none;overflow:hidden;isolation:isolate;min-width:0;
+  background:linear-gradient(140deg,rgba(243,197,106,.15),rgba(18,23,48,.9) 44%,rgba(10,14,32,.96));
+  border:1px solid var(--line-gold);transition:transform .18s,border-color .18s,box-shadow .18s}
+.lounge-card::after{content:"";position:absolute;right:-60px;top:-70px;width:200px;height:200px;border-radius:50%;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle,rgba(243,197,106,.24),transparent 68%)}
+.lounge-card[data-accent="saju"]{background:linear-gradient(140deg,rgba(110,132,255,.19),rgba(18,23,48,.9) 44%,rgba(10,14,32,.96));border-color:rgba(140,160,255,.32)}
+.lounge-card[data-accent="saju"]::after{background:radial-gradient(circle,rgba(140,160,255,.26),transparent 68%)}
+.lounge-card:hover{transform:translateY(-2px);border-color:rgba(243,197,106,.64);box-shadow:0 16px 38px rgba(0,0,0,.42),0 0 0 1px rgba(243,197,106,.1)}
+.lounge-card[data-accent="saju"]:hover{border-color:rgba(170,186,255,.68);box-shadow:0 16px 38px rgba(0,0,0,.42)}
+.lounge-icon{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;font-size:27px;flex:0 0 auto;
+  background:rgba(243,197,106,.12);border:1px solid rgba(243,197,106,.32)}
+.lounge-card[data-accent="saju"] .lounge-icon{background:rgba(140,160,255,.14);border-color:rgba(140,160,255,.36)}
+.lounge-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.lounge-badge{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--gold-bright);background:rgba(243,197,106,.12);border:1px solid rgba(243,197,106,.32)}
+.lounge-card[data-accent="saju"] .lounge-badge{color:#cbd6ff;background:rgba(140,160,255,.14);border-color:rgba(140,160,255,.36)}
+.lounge-title{margin:3px 0 0;font-size:20px;font-weight:800;line-height:1.3;color:#fff8e8;word-break:keep-all}
+.lounge-desc{margin:0;font-size:12.5px;line-height:1.55;color:#b9c1e0;word-break:keep-all}
+.lounge-cta{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:var(--gold-bright);white-space:nowrap}
+.lounge-card[data-accent="saju"] .lounge-cta{color:#d6deff}
+.lounge-cta .arrow{display:inline-block;transition:transform .16s}
+.lounge-card:hover .lounge-cta .arrow{transform:translateX(3px)}
+@media(max-width:600px){
+  .lounge-card{grid-template-columns:auto 1fr;gap:12px;padding:16px 16px 15px}
+  .lounge-icon{width:50px;height:50px;border-radius:15px;font-size:23px}
+  .lounge-title{font-size:18px}
+  .lounge-cta{grid-column:1 / -1;margin-top:2px}
+}
+
+/* ── toolbar (sticky below header) ── */
+.toolbar{position:sticky;top:var(--header-h);z-index:40;padding:10px 0 9px;
+  background:rgba(5,8,19,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.09)}
 .search-box{position:relative;display:flex;align-items:center;max-width:580px;margin:0 auto 9px}
 .search-box svg{position:absolute;left:14px;width:16px;height:16px;color:var(--muted);pointer-events:none}
 #search{width:100%;height:42px;padding:0 40px 0 38px;border-radius:999px;border:1px solid rgba(255,255,255,.13);
@@ -204,33 +289,33 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 .tab.is-active .cnt{background:rgba(27,19,2,.15);color:#1b1302}
 
 /* ── playlist banner ── */
-.pl-banner{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px;padding:13px 14px;border-radius:18px;
+.archive-body{padding-top:20px;padding-bottom:8px}
+.pl-banner{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:13px 14px;border-radius:18px;
   background:linear-gradient(135deg,rgba(243,197,106,.13),rgba(18,23,48,.86) 46%,rgba(18,23,48,.92));
   border:1px solid var(--line-gold)}
 .pl-cover{flex:0 0 auto;width:64px;height:64px;border-radius:12px;object-fit:cover;background:#0c1124;border:1px solid rgba(255,255,255,.14)}
 .pl-text{flex:1 1 190px;min-width:0}
 .pl-kicker{display:block;font-size:9.5px;font-weight:700;letter-spacing:.2em;color:var(--gold)}
-.pl-text h2{margin:1px 0 2px;font-size:16.5px;font-weight:700;line-height:1.35;word-break:keep-all}
+.pl-text h3{margin:1px 0 2px;font-size:16.5px;font-weight:700;line-height:1.35;word-break:keep-all}
 .pl-text p{margin:0;font-size:12.5px;color:var(--muted)}
 .pl-banner .btn{flex:0 0 auto}
 @media(max-width:540px){
   .pl-banner{gap:11px;padding:11px 12px;border-radius:16px}
   .pl-cover{width:54px;height:54px;border-radius:11px}
-  .pl-text h2{font-size:15px}
+  .pl-text h3{font-size:15px}
   .pl-banner .btn{width:100%;order:3;padding:11px 14px}
 }
 
 /* ── song grid ── */
-.songs-section{padding-top:18px;padding-bottom:54px}
-.results-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin-bottom:12px}
+.results-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin:18px 0 12px}
 #resultCount{margin:0;font-size:14.5px;font-weight:700;color:var(--moon);font-variant-numeric:tabular-nums}
 .results-head .hint{margin:0;font-size:12px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(min-width:620px){.grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}}
 @media(min-width:1000px){.grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}}
-.song-card{display:flex;flex-direction:column;overflow:hidden;border-radius:16px;background:linear-gradient(180deg,rgba(19,25,52,.96),rgba(13,18,38,.96));
+.song-card{display:flex;flex-direction:column;overflow:hidden;border-radius:18px;background:linear-gradient(180deg,rgba(19,25,52,.96),rgba(11,16,36,.97));
   border:1px solid rgba(255,255,255,.075);transition:transform .18s, border-color .18s, box-shadow .18s;min-width:0}
-.song-card:hover,.song-card:focus-within{transform:translateY(-2px);border-color:rgba(243,197,106,.42);box-shadow:0 14px 34px rgba(0,0,0,.38)}
+.song-card:hover,.song-card:focus-within{transform:translateY(-3px);border-color:rgba(243,197,106,.44);box-shadow:0 16px 38px rgba(0,0,0,.42),0 0 28px rgba(243,197,106,.08)}
 .thumb-wrap{position:relative;aspect-ratio:16/9;background:radial-gradient(circle at 50% 50%,#1b2348,#0b0f21 78%);overflow:hidden}
 .thumb-wrap img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
 .song-card:hover .thumb-wrap img{transform:scale(1.035)}
@@ -239,13 +324,13 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 .play-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;padding-left:2px;font-size:15px;color:#1a1305;
   background:rgba(243,197,106,.95);box-shadow:0 6px 18px rgba(0,0,0,.42);transition:transform .18s, background .18s}
 .thumb-play:hover .play-icon,.thumb-play:focus-visible .play-icon{transform:scale(1.12);background:#ffe4a6}
-.track-no{position:absolute;top:7px;left:7px;padding:2px 7px;border-radius:7px;background:rgba(7,10,22,.8);border:1px solid rgba(255,255,255,.16);
+.track-no{position:absolute;top:7px;left:7px;padding:2px 7px;border-radius:7px;background:rgba(5,8,19,.8);border:1px solid rgba(255,255,255,.16);
   font-size:10.5px;font-weight:700;letter-spacing:.04em;color:#e8ecff;font-variant-numeric:tabular-nums}
-.dur{position:absolute;right:7px;bottom:7px;padding:2px 6px;border-radius:6px;background:rgba(7,10,22,.84);font-size:11.5px;color:#fff;font-variant-numeric:tabular-nums}
+.dur{position:absolute;right:7px;bottom:7px;padding:2px 6px;border-radius:6px;background:rgba(5,8,19,.84);font-size:11.5px;color:#fff;font-variant-numeric:tabular-nums}
 .card-body{display:flex;flex-direction:column;gap:5px;flex:1;padding:11px 12px 12px;min-width:0}
 .badge{align-self:flex-start;max-width:100%;padding:2.5px 8px;border-radius:999px;border:1px solid;font-size:10.5px;font-weight:700;line-height:1.45;white-space:nowrap}
 .badge[data-cat="eileen"]{color:#ffa2d2;background:rgba(255,126,194,.12);border-color:rgba(255,126,194,.36)}
-.badge[data-cat="rock"]{color:#ff9c83;background:rgba(255,122,89,.13);border-color:rgba(255,122,89,.36)}
+.badge[data-cat="rock"]{color:#c3d2ff;background:rgba(160,184,255,.13);border-color:rgba(160,184,255,.38)}
 .badge[data-cat="ballad"]{color:#9fc8ff;background:rgba(125,180,255,.12);border-color:rgba(125,180,255,.36)}
 .badge[data-cat="disco"]{color:#ffda84;background:rgba(255,209,102,.12);border-color:rgba(255,209,102,.38)}
 .badge[data-cat="mv"]{color:#d3baff;background:rgba(192,156,255,.12);border-color:rgba(192,156,255,.36)}
@@ -276,7 +361,7 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
   animation:modal-pop .18s ease-out}
 @keyframes modal-pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
 .modal-close{position:absolute;top:10px;right:10px;z-index:3;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.28);
-  background:rgba(7,10,22,.78);color:#fff;font-size:15px;line-height:1;cursor:pointer;transition:background .16s, transform .16s}
+  background:rgba(5,8,19,.78);color:#fff;font-size:15px;line-height:1;cursor:pointer;transition:background .16s, transform .16s}
 .modal-close:hover{background:rgba(243,197,106,.85);color:#1b1302;transform:scale(1.05)}
 .player-wrap{position:relative;aspect-ratio:16/9;background:#000;border-radius:20px 20px 0 0;overflow:hidden}
 .player-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -316,15 +401,41 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
   .pc-pos{grid-column:1 / -1;order:-1;margin:0 0 1px;text-align:center;font-size:12.5px}
 }
 
+/* ── contact ── */
+.contact-section{padding-bottom:clamp(46px,5vw,66px)}
+.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.service-grid{grid-template-columns:1fr;gap:12px}}
+.service-card{position:relative;padding:22px 22px 20px;border-radius:20px;overflow:hidden;
+  background:linear-gradient(180deg,rgba(20,26,54,.9),rgba(9,13,29,.96));border:1px solid rgba(255,255,255,.08)}
+.service-card::before{content:"";position:absolute;left:12%;right:12%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(243,197,106,.6),transparent)}
+.service-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;font-size:22px;margin-bottom:14px;
+  background:rgba(243,197,106,.10);border:1px solid rgba(243,197,106,.28)}
+.service-card h3{margin:0 0 8px;font-size:17.5px;font-weight:800;letter-spacing:-.01em;color:#fff8ea;word-break:keep-all}
+.service-card p{margin:0;font-size:13px;line-height:1.7;color:#b3bcdc;word-break:keep-all}
+.contact-card{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:26px 28px;border-radius:24px;
+  background:linear-gradient(135deg,rgba(243,197,106,.14),rgba(18,24,52,.92) 42%,rgba(10,14,30,.96));
+  border:1px solid rgba(243,197,106,.42);box-shadow:0 20px 56px rgba(0,0,0,.4),0 0 44px rgba(243,197,106,.08)}
+.contact-info{min-width:0}
+.contact-kicker{font-family:var(--serif);font-size:10.5px;font-weight:700;letter-spacing:.28em;color:var(--gold)}
+.contact-email{display:block;margin:8px 0 6px;font-size:clamp(20px,3vw,30px);font-weight:800;letter-spacing:-.01em;color:#fff8ea;word-break:break-all}
+.contact-sub{margin:0;font-size:13px;line-height:1.65;color:#b6bfdf;word-break:keep-all}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;flex:0 0 auto}
+.contact-note{margin:14px 0 0;text-align:center;font-size:12px;color:var(--muted-2)}
+@media(max-width:640px){
+  .contact-card{padding:20px 18px;gap:16px}
+  .contact-actions{width:100%}
+  .contact-actions .btn{flex:1 1 140px}
+}
+
 /* ── footer ── */
-.site-footer{margin-top:8px;padding:28px 0 34px;border-top:1px solid rgba(255,255,255,.08);background:rgba(7,10,22,.62)}
+.site-footer{margin-top:8px;padding:34px 0 40px;border-top:1px solid rgba(255,255,255,.08);background:rgba(4,7,16,.72)}
 .footer-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .footer-brand{display:flex;align-items:center;gap:10px}
-.footer-brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#0c1124;border:1.5px solid rgba(243,197,106,.5)}
+.footer-brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#0c1124;border:1.5px solid rgba(243,197,106,.5)}
 .footer-brand strong{display:block;font-size:15px}
 .footer-brand span{display:block;font-size:11px;letter-spacing:.08em;color:var(--muted)}
 .copy-btn{cursor:pointer}
-.copy-btn.is-copied{background:linear-gradient(135deg,#c9f5c2,#7fdd8d);box-shadow:0 8px 26px rgba(127,221,141,.28)}
+.copy-btn.is-copied{background:linear-gradient(135deg,#c9f5c2,#7fdd8d);box-shadow:0 8px 26px rgba(127,221,141,.28);color:#0d2412}
 .socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}
 @media(min-width:720px){.socials{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .social{display:flex;flex-direction:column;gap:1px;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.09);
@@ -340,6 +451,18 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 .footer-free a{color:#d5dbf3;text-decoration:none;margin:0 2px;border-bottom:1px solid rgba(243,197,106,.3);transition:color .16s,border-color .16s}
 .footer-free a:hover{color:var(--gold-bright);border-color:var(--gold-bright)}
 .footer-free a:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
+
+/* ── responsive header ── */
+@media(max-width:760px){
+  :root{--header-h:56px}
+  .site-header .header-inner{padding-left:14px;padding-right:8px;gap:6px}
+  .brand{gap:7px}
+  .brand img{width:30px;height:30px}
+  .brand-text strong{font-size:12.5px}
+  .brand-text small{font-size:7.5px;letter-spacing:.16em;margin-top:3px}
+  .main-nav a{padding:7px 9px;font-size:12.5px}
+  .main-nav a.nav-yt{margin-left:2px;padding:6px 10px}
+}
 @media (prefers-reduced-motion: reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
@@ -348,104 +471,244 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 <body>
 <div class="stars" aria-hidden="true"></div>
 
-<header class="site-header">
+<header class="site-header" id="siteHeader">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="달빛 뮤직 공작소 맨 위로">
-      <img src="https://yt3.googleusercontent.com/JR0BAsE8CKQifTMyjY1al7WaHWh4d5tq0XPbDqeqBXfYU4Qz3weLS5pNdM82d5dghSsyWhhKmA=s200-c-k-c0x00ffffff-no-rj" alt="" width="34" height="34" referrerpolicy="no-referrer">
-      <span>MOONLIGHT MUSIC STUDIO</span>
+      <img src="https://yt3.googleusercontent.com/JR0BAsE8CKQifTMyjY1al7WaHWh4d5tq0XPbDqeqBXfYU4Qz3weLS5pNdM82d5dghSsyWhhKmA=s200-c-k-c0x00ffffff-no-rj" alt="" width="36" height="36" referrerpolicy="no-referrer">
+      <span class="brand-text"><strong>달빛 뮤직</strong><small>MOONLIGHT MUSIC</small></span>
     </a>
-    <a class="header-link" href="https://www.youtube.com/@dalbitmusic_kr" target="_blank" rel="noopener">YouTube ↗</a>
+    <nav class="main-nav" aria-label="주요 섹션">
+      <a href="#mv" data-nav="mv">MV관</a>
+      <a href="#artists" data-nav="artists">아티스트</a>
+      <a href="#archive" data-nav="archive">음악</a>
+      <a href="#lounge" data-nav="lounge">라운지</a>
+      <a href="#contact" data-nav="contact">협업·문의</a>
+      <a class="nav-yt" href="https://www.youtube.com/@dalbitmusic_kr" target="_blank" rel="noopener">YouTube ↗</a>
+    </nav>
   </div>
 </header>
 
 <main id="top">
-  <section class="hero wrap" aria-label="달빛 뮤직 공작소 소개">
-    <div class="hero-moon" aria-hidden="true"></div>
-    <img class="hero-avatar" src="https://yt3.googleusercontent.com/JR0BAsE8CKQifTMyjY1al7WaHWh4d5tq0XPbDqeqBXfYU4Qz3weLS5pNdM82d5dghSsyWhhKmA=s200-c-k-c0x00ffffff-no-rj" alt="달빛 뮤직 공작소 채널 로고" width="96" height="96" referrerpolicy="no-referrer">
-    <p class="eyebrow">MOONLIGHT MUSIC STUDIO</p>
-    <h1>달빛 뮤직 공작소</h1>
-    <p class="handle">@dalbitmusic_kr</p>
-    <p class="hero-copy">AI로 빚은 오리지널 음악. K-POP 걸그룹 <b>아일린(EILEEN)</b>부터 여성 락밴드, 감성 발라드, 7080 레트로 디스코까지 — <b>39곡</b>을 한곳에서 골라 들어 보세요.</p>
+  <section class="hero" aria-label="달빛 뮤직 레이블 소개">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-rings" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="hero-badge"><span class="dot" aria-hidden="true"></span>OFFICIAL AI MUSIC LABEL · SINCE 2026</p>
+      <h1 class="hero-title">밤의 빛으로,<br><span class="grad">오늘의 마음을</span> 노래합니다.</h1>
+      <p class="hero-sub">K-POP 걸그룹 <b>아일린(EILEEN)</b>, 조선 퓨전 여성 락밴드 <b>월영(WOLYEONG)</b>, 감성 발라드와 7080 레트로 디스코까지. AI와 사람의 감각이 만나 빚은 오리지널 음악 레이블입니다.</p>
 
-    <div class="stats" role="list" aria-label="채널 핵심 수치">
-      <div class="stat" role="listitem"><b>39</b><span>곡</span><small>SONGS</small></div>
-      <div class="stat" role="listitem"><b>5</b><span>개 재생목록</span><small>PLAYLISTS</small></div>
-      <div class="stat" role="listitem"><b>4</b><span>개 장르</span><small>GENRES</small></div>
-    </div>
-
-    <div class="cta-row">
-      <a class="btn btn-gold btn-lg" href="https://www.youtube.com/playlist?list=PLayCSSNsKUpk" target="_blank" rel="noopener">🎧 39곡 전곡 연속듣기</a>
-      <a class="btn btn-ghost" href="https://www.youtube.com/@dalbitmusic_kr" target="_blank" rel="noopener">YouTube 채널 보기 ↗</a>
-    </div>
-    <p class="hero-note">총 재생 시간 약 2시간 31분 · 재생목록 5개 · 모든 곡 YouTube에서 감상</p>
-  </section>
-
-  <section class="wrap mv-spot" aria-labelledby="mvSpotTitle">
-    <h2 class="mv-spot-head" id="mvSpotTitle">🎬 NEW · 공식 실사 뮤직비디오</h2>
-    <div class="mv-spot-grid" id="mvSpot">
-      <button type="button" class="mv-card mv-gold" data-play="qQ2T0LEYIvc" aria-label="아일린 (EILEEN) · 황금빛 토요일 Official MV 바로 재생"><span class="mv-thumb"><img src="https://i.ytimg.com/vi/qQ2T0LEYIvc/maxresdefault.jpg" alt="아일린 (EILEEN) · 황금빛 토요일 Official MV 썸네일" loading="lazy" decoding="async" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qQ2T0LEYIvc/hqdefault.jpg'"><span class="mv-play" aria-hidden="true">▶</span><span class="mv-new">NEW MV · GOLD</span><span class="mv-dur">3:11</span></span><span class="mv-body"><span class="mv-kicker">🎬 NEW · 공식 실사 뮤직비디오</span><span class="mv-title">아일린 (EILEEN) · 황금빛 토요일 Official MV</span><span class="mv-sub">K-POP 걸그룹 4인조 · 누디스코 브라스 · 100% 실사 AI 뮤직비디오</span><span class="mv-cta">▶ 클릭해서 바로 재생 <span class="arrow" aria-hidden="true">→</span></span></span></button>
-      <button type="button" class="mv-card mv-silver" data-play="MaoVpoN2wdM" aria-label="월영 (WOLYEONG) · 달 아래 검을 뽑아라 Official MV 바로 재생"><span class="mv-thumb"><img src="https://i.ytimg.com/vi/MaoVpoN2wdM/maxresdefault.jpg" alt="월영 (WOLYEONG) · 달 아래 검을 뽑아라 Official MV 썸네일" loading="lazy" decoding="async" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/MaoVpoN2wdM/hqdefault.jpg'"><span class="mv-play" aria-hidden="true">▶</span><span class="mv-new">NEW MV · SILVER</span><span class="mv-dur">4:31</span></span><span class="mv-body"><span class="mv-kicker">🎬 NEW · 공식 실사 뮤직비디오</span><span class="mv-title">월영 (WOLYEONG) · 달 아래 검을 뽑아라 Official MV</span><span class="mv-sub">여성 4인조 락밴드 · 조선 퓨전 헤비록 · 100% 실사 AI 뮤직비디오</span><span class="mv-cta">▶ 클릭해서 바로 재생 <span class="arrow" aria-hidden="true">→</span></span></span></button>
-    </div>
-  </section>
-
-  <section class="wrap lounge" aria-labelledby="loungeTitle">
-    <h2 class="lounge-head" id="loungeTitle">🔮 달빛 라운지 · 무료 타로 &amp; 사주(점사)</h2>
-    <div class="lounge-grid">
-      <a class="lounge-card" data-accent="tarot" href="https://topnuskin-create.github.io/-/" target="_blank" rel="noopener">
-        <span class="lounge-badge">FREE · 무료</span>
-        <h2>🔮 무료 달빛 타로</h2>
-        <p>78장 정·역방향 · 달빛 &amp; 뮤즈 덱 무료 리딩</p>
-        <span class="lounge-cta">타로 보러 가기 <span class="arrow" aria-hidden="true">→</span></span>
-      </a>
-      <a class="lounge-card" data-accent="saju" href="https://topnuskin-create.github.io/saju/" target="_blank" rel="noopener">
-        <span class="lounge-badge">FREE · 무료</span>
-        <h2>🌙 무료 청월 사주 · 점사</h2>
-        <p>만세력 사주 8글자 · 오늘의 운세 · 2026 병오년 · 궁합</p>
-        <span class="lounge-cta">사주 보러 가기 <span class="arrow" aria-hidden="true">→</span></span>
-      </a>
-    </div>
-  </section>
-
-  <div class="toolbar" id="toolbar">
-    <div class="wrap">
-      <div class="search-box">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
-        <input id="search" type="search" placeholder="곡명 · 장르 검색 (예: 달빛, 락밴드, 발라드)" aria-label="곡명 또는 장르 검색" autocomplete="off" enterkeyhint="search">
-        <button type="button" id="clearSearch" class="search-clear" aria-label="검색어 지우기" hidden>✕</button>
+      <div class="kpi-bar" role="list" aria-label="레이블 핵심 수치">
+        <div class="kpi" role="listitem"><b>39</b><span>Tracks</span></div>
+        <div class="kpi" role="listitem"><b>2</b><span>Official Artists</span></div>
+        <div class="kpi" role="listitem"><b>5</b><span>Playlists</span></div>
+        <div class="kpi" role="listitem"><b>4</b><span>Genres</span></div>
+        <div class="kpi" role="listitem"><b>2h 31m</b><span>Total Runtime</span></div>
       </div>
-      <div class="tabs" role="group" aria-label="앨범·장르 필터">
+
+      <div class="cta-row">
+        <button type="button" class="btn btn-gold btn-lg" id="heroPlay">🎧 39곡 연속듣기</button>
+        <a class="btn btn-ghost btn-lg" href="#artists">아티스트 보기 ↓</a>
+      </div>
+      <p class="hero-note">공식 채널 @dalbitmusic_kr · 5개 재생목록 · 총 재생 시간 약 2시간 31분</p>
+    </div>
+  </section>
+
+  <section class="section mv-section" id="mv" aria-labelledby="mvSpotTitle">
+    <div class="wrap">
+      <header class="section-head">
+        <div class="section-meta"><span class="section-no">01</span><span class="section-kicker">Official Music Video</span></div>
+        <h2 class="section-title" id="mvSpotTitle">🎬 Official MV Showcase</h2>
+        <p class="section-desc">100% 실사 AI 뮤직비디오 — 카드를 누르면 이 페이지에서 39곡 연속재생으로 바로 이어집니다.</p>
+      </header>
+      <div class="mv-spot-grid" id="mvSpot">
+      <button type="button" class="mv-card mv-gold" data-play="qQ2T0LEYIvc" aria-label="아일린 (EILEEN) · 황금빛 토요일 Official MV 바로 재생"><span class="mv-thumb"><img src="https://i.ytimg.com/vi/qQ2T0LEYIvc/maxresdefault.jpg" alt="아일린 (EILEEN) · 황금빛 토요일 Official MV 썸네일" loading="lazy" decoding="async" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qQ2T0LEYIvc/hqdefault.jpg'"><span class="mv-play" aria-hidden="true">▶</span><span class="mv-new">NEW MV · GOLD</span><span class="mv-dur">3:11</span></span><span class="mv-body"><span class="mv-kicker">Official Music Video</span><span class="mv-title">아일린 (EILEEN) · 황금빛 토요일 Official MV</span><span class="mv-sub">K-POP 걸그룹 4인조 · 누디스코 브라스 · 100% 실사 AI 뮤직비디오</span><span class="mv-cta">▶ 클릭해서 바로 재생 <span class="arrow" aria-hidden="true">→</span></span></span></button>
+      <button type="button" class="mv-card mv-silver" data-play="MaoVpoN2wdM" aria-label="월영 (WOLYEONG) · 달 아래 검을 뽑아라 Official MV 바로 재생"><span class="mv-thumb"><img src="https://i.ytimg.com/vi/MaoVpoN2wdM/maxresdefault.jpg" alt="월영 (WOLYEONG) · 달 아래 검을 뽑아라 Official MV 썸네일" loading="lazy" decoding="async" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/MaoVpoN2wdM/hqdefault.jpg'"><span class="mv-play" aria-hidden="true">▶</span><span class="mv-new">NEW MV · SILVER</span><span class="mv-dur">4:31</span></span><span class="mv-body"><span class="mv-kicker">Official Music Video</span><span class="mv-title">월영 (WOLYEONG) · 달 아래 검을 뽑아라 Official MV</span><span class="mv-sub">여성 4인조 락밴드 · 조선 퓨전 헤비록 · 100% 실사 AI 뮤직비디오</span><span class="mv-cta">▶ 클릭해서 바로 재생 <span class="arrow" aria-hidden="true">→</span></span></span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section artists-section" id="artists" aria-labelledby="artistsTitle">
+    <div class="wrap">
+      <header class="section-head">
+        <div class="section-meta"><span class="section-no">02</span><span class="section-kicker">The Roster</span></div>
+        <h2 class="section-title" id="artistsTitle">👑 Artists</h2>
+        <p class="section-desc">달빛 뮤직 레이블을 이끄는 공식 아티스트 라인업. 카드를 눌러 각 아티스트의 음악을 바로 들어 보세요.</p>
+      </header>
+
+      <div class="artist-grid">
+        <article class="artist-card" data-accent="gold" aria-labelledby="artistEileen">
+          <div class="artist-photo">
+            <img src="https://i.ytimg.com/vi/qQ2T0LEYIvc/maxresdefault.jpg" alt="아일린 (EILEEN) — 황금빛 토요일 Official MV 스틸" loading="lazy" decoding="async" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qQ2T0LEYIvc/hqdefault.jpg'">
+            <span class="artist-tag">✨ GIRL GROUP</span>
+          </div>
+          <div class="artist-body">
+            <p class="artist-role">4-Member K-POP Girl Group</p>
+            <h3 class="artist-name" id="artistEileen">아일린 <span>(EILEEN)</span></h3>
+            <p class="artist-desc">청량한 누디스코 브라스와 반짝이는 멜로디. 「황금빛 토요일」의 주인공, 아일린 (EILEEN) 정규 1집.</p>
+            <dl class="artist-meta">
+              <div><dt>곡</dt><dd>13곡 · 정규 1집</dd></div>
+              <div><dt>대표곡</dt><dd>황금빛 토요일 · 톡, 톡! 에일릿</dd></div>
+            </dl>
+            <button type="button" class="artist-cta" data-cat-jump="eileen">아일린 13곡 듣기 <span class="arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="artist-card" data-accent="silver" aria-labelledby="artistWolyeong">
+          <div class="artist-photo">
+            <img src="https://i.ytimg.com/vi/MaoVpoN2wdM/maxresdefault.jpg" alt="월영 (WOLYEONG) — 달 아래 검을 뽑아라 Official MV 스틸" loading="lazy" decoding="async" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/MaoVpoN2wdM/hqdefault.jpg'">
+            <span class="artist-tag">🌙 ROCK BAND</span>
+          </div>
+          <div class="artist-body">
+            <p class="artist-role">4-Member Joseon Fusion Rock Band</p>
+            <h3 class="artist-name" id="artistWolyeong">월영 <span>(WOLYEONG)</span></h3>
+            <p class="artist-desc">조선 퓨전 헤비록을 부르는 4인조 여성 락밴드. 거침없는 기타 리프와 달빛 같은 울림, 월영 1집.</p>
+            <dl class="artist-meta">
+              <div><dt>곡</dt><dd>10곡 + Official MV</dd></div>
+              <div><dt>대표곡</dt><dd>달 아래 검을 뽑아라 · 브레이크는 고장 났어</dd></div>
+            </dl>
+            <button type="button" class="artist-cta" data-cat-jump="rock">월영 곡 듣기 <span class="arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="artist-card" data-accent="sky" aria-labelledby="artistStudio">
+          <div class="artist-photo">
+            <img src="https://i.ytimg.com/vi/APTxSgIyTlM/maxresdefault.jpg" alt="달빛 스튜디오 — 넓은 하늘 아래 Official MV 스틸" loading="lazy" decoding="async" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/APTxSgIyTlM/hqdefault.jpg'">
+            <span class="artist-tag">🎙️ STUDIO</span>
+          </div>
+          <div class="artist-body">
+            <p class="artist-role">Ballad · Retro Disco · Single</p>
+            <h3 class="artist-name" id="artistStudio">달빛 스튜디오</h3>
+            <p class="artist-desc">새벽 감성 발라드부터 7080 레트로 디스코, 싱글까지. 달빛 뮤직 공작소의 감성 보컬 프로젝트.</p>
+            <dl class="artist-meta">
+              <div><dt>곡</dt><dd>발라드 10곡 + 디스코 2곡 + 싱글</dd></div>
+              <div><dt>대표곡</dt><dd>천 년의 바람 · 우리의 디스코 밤</dd></div>
+            </dl>
+            <button type="button" class="artist-cta" data-cat-jump="ballad">발라드 듣기 <span class="arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section archive-section" id="archive" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <header class="section-head">
+        <div class="section-meta"><span class="section-no">03</span><span class="section-kicker">Music Archive</span></div>
+        <h2 class="section-title" id="archiveTitle">🎵 Music Archive</h2>
+        <p class="section-desc">달빛 뮤직 공작소의 39곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 39곡 연속재생 큐로 이어집니다.</p>
+      </header>
+    </div>
+
+    <div class="toolbar" id="toolbar">
+      <div class="wrap">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
+          <input id="search" type="search" placeholder="곡명 · 장르 검색 (예: 달빛, 월영, 발라드)" aria-label="곡명 또는 장르 검색" autocomplete="off" enterkeyhint="search">
+          <button type="button" id="clearSearch" class="search-clear" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+        <div class="tabs" role="group" aria-label="앨범·장르 필터">
         <button type="button" class="tab is-active" role="button" aria-pressed="true" data-cat="all">전체 <span class="cnt">39</span></button>
         <button type="button" class="tab" role="button" aria-pressed="false" data-cat="eileen">🎀 아일린 1집 <span class="cnt">13</span></button>
-        <button type="button" class="tab" role="button" aria-pressed="false" data-cat="rock">🎸 락밴드 1집 <span class="cnt">10</span></button>
+        <button type="button" class="tab" role="button" aria-pressed="false" data-cat="rock">🎸 월영 1집 <span class="cnt">10</span></button>
         <button type="button" class="tab" role="button" aria-pressed="false" data-cat="ballad">🌙 발라드 1탄 <span class="cnt">10</span></button>
         <button type="button" class="tab" role="button" aria-pressed="false" data-cat="disco">🪩 레트로 디스코 <span class="cnt">2</span></button>
         <button type="button" class="tab" role="button" aria-pressed="false" data-cat="mv">🎬 공식 MV · 싱글 <span class="cnt">4</span></button>
+        </div>
       </div>
     </div>
-  </div>
 
-  <section class="wrap" aria-label="재생목록 바로듣기">
-    <div class="pl-banner" id="plBanner">
-      <img class="pl-cover" id="plCover" src="https://i.ytimg.com/vi/2SZmFY7Pigc/hqdefault.jpg" alt="" width="64" height="64">
-      <div class="pl-text">
-        <span class="pl-kicker" id="plKicker">MASTER PLAYLIST</span>
-        <h2 id="plTitle">달빛 뮤직 공작소 · 전곡 연속듣기</h2>
-        <p id="plMeta">39곡 · 약 2시간 31분</p>
+    <div class="wrap archive-body">
+      <div class="pl-banner" id="plBanner">
+        <img class="pl-cover" id="plCover" src="https://i.ytimg.com/vi/2SZmFY7Pigc/hqdefault.jpg" alt="" width="64" height="64">
+        <div class="pl-text">
+          <span class="pl-kicker" id="plKicker">MASTER PLAYLIST</span>
+          <h3 id="plTitle">달빛 뮤직 공작소 · 전곡 연속듣기</h3>
+          <p id="plMeta">39곡 · 약 2시간 31분</p>
+        </div>
+        <a class="btn btn-gold" id="plBtn" href="https://www.youtube.com/playlist?list=PLayCSSNsKUpk" target="_blank" rel="noopener">▶ 재생목록 바로듣기</a>
       </div>
-      <a class="btn btn-gold" id="plBtn" href="https://www.youtube.com/playlist?list=PLayCSSNsKUpk" target="_blank" rel="noopener">▶ 재생목록 바로듣기</a>
+
+      <div class="results-head">
+        <p id="resultCount" aria-live="polite">전체 39곡 · 약 2시간 31분</p>
+        <p class="hint">▶ 재생을 누르면 이 페이지에서 바로 재생돼요</p>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>
+        <div class="empty-emoji" aria-hidden="true">🌙</div>
+        <p>검색 결과가 없어요. 다른 곡명이나 장르로 찾아보세요.</p>
+        <button type="button" class="btn btn-ghost" id="emptyReset">전체 곡 보기</button>
+      </div>
     </div>
   </section>
 
-  <section class="wrap songs-section" aria-label="곡 목록">
-    <div class="results-head">
-      <p id="resultCount" aria-live="polite">전체 39곡 · 약 2시간 31분</p>
-      <p class="hint">▶ 재생을 누르면 이 페이지에서 바로 재생돼요</p>
+  <section class="section lounge-section" id="lounge" aria-labelledby="loungeTitle">
+    <div class="wrap">
+      <header class="section-head">
+        <div class="section-meta"><span class="section-no">04</span><span class="section-kicker">Dalbit Lounge</span></div>
+        <h2 class="section-title" id="loungeTitle">🔮 달빛 라운지</h2>
+        <p class="section-desc">음악보다 한 걸음 더 — 달빛 뮤직이 준비한 무료 체류형 콘텐츠. 타로와 사주로 오늘의 마음을 들여다보세요.</p>
+      </header>
+      <div class="lounge-grid">
+        <a class="lounge-card" data-accent="tarot" href="https://topnuskin-create.github.io/-/" target="_blank" rel="noopener">
+          <span class="lounge-icon" aria-hidden="true">🔮</span>
+          <span class="lounge-copy">
+            <span class="lounge-badge">FREE · 무료</span>
+            <h3 class="lounge-title">무료 달빛 타로</h3>
+            <p class="lounge-desc">78장 정·역방향 · 달빛 &amp; 뮤즈 덱 무료 리딩</p>
+          </span>
+          <span class="lounge-cta">타로 보러 가기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="lounge-card" data-accent="saju" href="https://topnuskin-create.github.io/saju/" target="_blank" rel="noopener">
+          <span class="lounge-icon" aria-hidden="true">🌙</span>
+          <span class="lounge-copy">
+            <span class="lounge-badge">FREE · 무료</span>
+            <h3 class="lounge-title">무료 청월 사주 · 점사</h3>
+            <p class="lounge-desc">만세력 사주 8글자 · 오늘의 운세 · 2026 병오년 · 궁합</p>
+          </span>
+          <span class="lounge-cta">사주 보러 가기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
     </div>
-    <div class="grid" id="grid"></div>
-    <div class="empty" id="empty" hidden>
-      <div class="empty-emoji" aria-hidden="true">🌙</div>
-      <p>검색 결과가 없어요. 다른 곡명이나 장르로 찾아보세요.</p>
-      <button type="button" class="btn btn-ghost" id="emptyReset">전체 곡 보기</button>
+  </section>
+
+  <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <header class="section-head">
+        <div class="section-meta"><span class="section-no">05</span><span class="section-kicker">Collab &amp; Booking</span></div>
+        <h2 class="section-title" id="contactTitle">📩 Collab &amp; Contact</h2>
+        <p class="section-desc">브랜드송부터 AI 뮤직비디오, 채널 협업까지 — 달빛 뮤직 공작소와 함께 새로운 음악을 만들어 보세요.</p>
+      </header>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🎼</div>
+          <h3>브랜드송 · 로고송 제작</h3>
+          <p>기업·브랜드·매장·캠페인에 맞춘 오리지널 브랜드송과 로고송을 AI와 사람의 감각으로 완성합니다.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🎬</div>
+          <h3>AI 뮤직비디오 제작</h3>
+          <p>100% 실사 AI 뮤직비디오와 홍보 영상. 기획·연출·편집·음원까지 원스톱으로 제작합니다.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🤝</div>
+          <h3>채널 · 음원 협업</h3>
+          <p>YouTube · TikTok · Instagram 콘텐츠 협업과 음원 유통·컬래버레이션 제안을 환영합니다.</p>
+        </article>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-info">
+          <span class="contact-kicker">OFFICIAL CONTACT</span>
+          <strong class="contact-email" id="contactEmail">topnuskin@gmail.com</strong>
+          <p class="contact-sub">협업·제작 문의는 이 이메일로 보내 주세요. 버튼을 누르면 주소가 복사되거나 메일 앱이 열립니다.</p>
+        </div>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-gold copy-btn" id="copyEmail" data-email="topnuskin@gmail.com">📋 이메일 복사</button>
+          <a class="btn btn-ghost" id="mailTo" href="mailto:topnuskin@gmail.com?subject=%5B%EB%8B%AC%EB%B9%9B%20%EB%AE%A4%EC%A7%81%20%EA%B3%B5%EC%9E%91%EC%86%8C%5D%20%ED%98%91%EC%97%85%C2%B7%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">✉️ 메일 보내기</a>
+        </div>
+      </div>
+      <p class="contact-note">공식 문의 채널은 위 이메일과 아래 SNS 계정입니다.</p>
     </div>
   </section>
 </main>
@@ -454,10 +717,10 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <img src="https://yt3.googleusercontent.com/JR0BAsE8CKQifTMyjY1al7WaHWh4d5tq0XPbDqeqBXfYU4Qz3weLS5pNdM82d5dghSsyWhhKmA=s200-c-k-c0x00ffffff-no-rj" alt="" width="40" height="40" loading="lazy" referrerpolicy="no-referrer">
+        <img src="https://yt3.googleusercontent.com/JR0BAsE8CKQifTMyjY1al7WaHWh4d5tq0XPbDqeqBXfYU4Qz3weLS5pNdM82d5dghSsyWhhKmA=s200-c-k-c0x00ffffff-no-rj" alt="" width="42" height="42" loading="lazy" referrerpolicy="no-referrer">
         <div><strong>달빛 뮤직 공작소</strong><span>Moonlight Music Studio</span></div>
       </div>
-      <button type="button" class="btn btn-gold copy-btn" id="copyLink" data-url="https://topnuskin-create.github.io/dalbit-music/">🔗 링크 복사</button>
+      <button type="button" class="btn btn-gold copy-btn" id="copyLink" data-url="https://topnuskin-create.github.io/dalbit-music/">🔗 사이트 링크 복사</button>
     </div>
 
     <nav class="socials" aria-label="달빛 뮤직 공작소 공식 채널">
@@ -465,7 +728,7 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
       <a class="social" href="https://www.tiktok.com/@maileceo" target="_blank" rel="noopener">♪ TikTok<small>@maileceo</small></a>
       <a class="social" href="https://www.instagram.com/coeceolgil3" target="_blank" rel="noopener">◎ Instagram<small>@coeceolgil3</small></a>
       <a class="social" href="https://www.threads.net/@coeceolgil3" target="_blank" rel="noopener">@ Threads<small>@coeceolgil3</small></a>
-      <a class="social" href="https://www.youtube.com/@monotr-z8n" target="_blank" rel="noopener">🎬 자매 채널<small>컨텐츠 공작소</small></a>
+      <a class="social" href="https://www.youtube.com/@monotr-z8n" target="_blank" rel="noopener">🎬 컨텐츠 공작소<small>자매 채널</small></a>
     </nav>
 
     <p class="notice">본 페이지의 음원은 달빛 뮤직 공작소 오리지널 AI 제작 콘텐츠입니다.</p>
@@ -507,7 +770,7 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 <script>
 (function(){
   'use strict';
-  var DATA = {"songs":[{"id":"2SZmFY7Pigc","title":"톡, 톡! 에일릿","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"01","dur":"3:03","yt":"[K-POP 걸그룹] 톡, 톡! 에일릿 | 아일린 (EILEEN) 정규 1집 (01/13)"},{"id":"B6dEyZZoLlE","title":"빙빙 돌아","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"02","dur":"3:15","yt":"[K-POP 걸그룹] 빙빙 돌아 | 아일린 (EILEEN) 정규 1집 (02/13)"},{"id":"2CcmTNEIksM","title":"별빛 스니커즈","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"03","dur":"3:39","yt":"[K-POP 걸그룹] 별빛 스니커즈 | 아일린 (EILEEN) 정규 1집 (03/13)"},{"id":"z3Gof5tkZHs","title":"유리구두는 집어치워","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"04","dur":"4:03","yt":"[K-POP 걸그룹] 유리구두는 집어치워 | 아일린 (EILEEN) 정규 1집 (04/13)"},{"id":"MvECcXeh79A","title":"에스프레소 마티니","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"05","dur":"2:52","yt":"[K-POP 걸그룹] 에스프레소 마티니 | 아일린 (EILEEN) 정규 1집 (05/13)"},{"id":"dp-RT3lxXxA","title":"파란 불꽃","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"06","dur":"3:18","yt":"[K-POP 걸그룹] 파란 불꽃 | 아일린 (EILEEN) 정규 1집 (06/13)"},{"id":"kQPVnmrOEzw","title":"달빛 부채","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"07","dur":"3:48","yt":"[K-POP 걸그룹] 달빛 부채 | 아일린 (EILEEN) 정규 1집 (07/13)"},{"id":"YVS1K6MdhPc","title":"황금빛 토요일","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"08","dur":"3:11","yt":"[K-POP 걸그룹] 황금빛 토요일 | 아일린 (EILEEN) 정규 1집 (08/13)"},{"id":"ucrFcVzGcDs","title":"우리의 계절","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"09","dur":"3:54","yt":"[K-POP 걸그룹] 우리의 계절 | 아일린 (EILEEN) 정규 1집 (09/13)"},{"id":"qQT--XEhOVU","title":"미러볼 제로","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"10","dur":"2:57","yt":"[K-POP 걸그룹] 미러볼 제로 | 아일린 (EILEEN) 정규 1집 (10/13)"},{"id":"79Ez12aLCY4","title":"눈꽃 초콜릿","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"11","dur":"3:16","yt":"[K-POP 걸그룹] 눈꽃 초콜릿 | 아일린 (EILEEN) 정규 1집 (11/13)"},{"id":"PRuAerKf6QY","title":"Yajasu Waikiki","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"12","dur":"3:06","yt":"[K-POP 걸그룹] Yajasu Waikiki | 아일린 (EILEEN) 정규 1집 (12/13)"},{"id":"0azXTQjp3WI","title":"앙코르! 멈추지 않는 빛으로!","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"13","dur":"4:10","yt":"[K-POP 걸그룹] 앙코르! 멈추지 않는 빛으로! | 아일린 (EILEEN) 정규 1집 (13/13)"},{"id":"BeeKix-Q728","title":"브레이크는 고장 났어","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"01","dur":"3:28","yt":"[여성 락밴드] 브레이크는 고장 났어 | 달빛 락밴드 1집 (01/10)"},{"id":"D_2qj_fXr38","title":"비가 올 때면","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"02","dur":"4:03","yt":"[여성 락밴드] 비가 올 때면 | 달빛 락밴드 1집 (02/10)"},{"id":"RWB3zAEIIL4","title":"착한 여자는 퇴근했어","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"03","dur":"3:48","yt":"[여성 락밴드] 착한 여자는 퇴근했어 | 달빛 락밴드 1집 (03/10)"},{"id":"gmHqsEo2gXQ","title":"꺼지면 별이 쏟아져","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"04","dur":"4:37","yt":"[여성 락밴드] 꺼지면 별이 쏟아져 | 달빛 락밴드 1집 (04/10)"},{"id":"3-z1buBIDls","title":"월요일은 취소하겠습니다","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"05","dur":"3:16","yt":"[여성 락밴드] 월요일은 취소하겠습니다 | 달빛 락밴드 1집 (05/10)"},{"id":"uT4LqAj6y4w","title":"내 이름은 기억해 둬","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"06","dur":"5:05","yt":"[여성 락밴드] 내 이름은 기억해 둬 | 달빛 락밴드 1집 (06/10)"},{"id":"v32VtEZ_U88","title":"달 아래 검을 뽑아라","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"07","dur":"4:14","yt":"[여성 락밴드] 달 아래 검을 뽑아라 | 달빛 락밴드 1집 (07/10)"},{"id":"MWBZXmEzJmo","title":"0.1초의 기적","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"08","dur":"3:51","yt":"[여성 락밴드] 0.1초의 기적 | 달빛 락밴드 1집 (08/10)"},{"id":"Spx5qAIVPPY","title":"내가 왔다","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"09","dur":"3:31","yt":"[여성 락밴드] 내가 왔다 | 달빛 락밴드 1집 (09/10)"},{"id":"yVEx9sZb2IU","title":"끝이 나지 않은 우리의 밤","badge":"여성 락밴드","album":"달빛 락밴드 1집","cat":"rock","no":"10","dur":"4:11","yt":"[여성 락밴드] 끝이 나지 않은 우리의 밤 | 달빛 락밴드 1집 (10/10)"},{"id":"cPWgqJW9Dvw","title":"천 년의 바람","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"01","dur":"4:35","yt":"[감성 발라드] 천 년의 바람 | 약 빨고 만든 발라드 1탄 (01/10)"},{"id":"431FWPoBNWM","title":"스쳐 가는 인연","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"02","dur":"4:03","yt":"[감성 발라드] 스쳐 가는 인연 | 약 빨고 만든 발라드 1탄 (02/10)"},{"id":"W4OaxfQWeys","title":"첫사랑아","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"03","dur":"4:22","yt":"[감성 발라드] 첫사랑아 | 약 빨고 만든 발라드 1탄 (03/10)"},{"id":"P2DQRpP7msY","title":"겨울 바다","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"04","dur":"4:39","yt":"[감성 발라드] 겨울 바다 | 약 빨고 만든 발라드 1탄 (04/10)"},{"id":"ffdbkT5ifDM","title":"가을 향기 속에","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"05","dur":"4:20","yt":"[감성 발라드] 가을 향기 속에 | 약 빨고 만든 발라드 1탄 (05/10)"},{"id":"mY9ay0lmYqg","title":"끝이 아니길...","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"06","dur":"4:07","yt":"[감성 발라드] 끝이 아니길... | 약 빨고 만든 발라드 1탄 (06/10)"},{"id":"POd6QRsT024","title":"봄여름 가을 겨울","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"07","dur":"4:10","yt":"[감성 발라드] 봄여름 가을 겨울 | 약 빨고 만든 발라드 1탄 (07/10)"},{"id":"Bw7O0keje1A","title":"서로의 집","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"08","dur":"3:38","yt":"[감성 발라드] 서로의 집 | 약 빨고 만든 발라드 1탄 (08/10)"},{"id":"wb6yZG3MYe0","title":"한 페이지 끝에","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"09","dur":"4:04","yt":"[감성 발라드] 한 페이지 끝에 | 약 빨고 만든 발라드 1탄 (09/10)"},{"id":"5q_2ZTLeQW8","title":"널 위한 러브레터","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"10","dur":"3:45","yt":"[감성 발라드] 널 위한 러브레터 | 약 빨고 만든 발라드 1탄 (10/10)"},{"id":"so3vVtCvFKc","title":"내 사랑은 여기 있어","badge":"레트로 디스코","album":"우리의 디스코 밤","cat":"disco","no":"01","dur":"4:32","yt":"[7080 레트로 디스코] 내 사랑은 여기 있어 | 우리의 디스코 밤 (01/05)"},{"id":"STJkgQWmA68","title":"우리의 디스코 밤","badge":"레트로 디스코","album":"우리의 디스코 밤","cat":"disco","no":"02","dur":"4:32","yt":"[7080 디스코] 우리의 디스코 밤 | 크리스마스 이브에 듣는 레트로 댄스"},{"id":"qQ2T0LEYIvc","title":"황금빛 토요일","sub":"Golden Saturday · 아일린 (EILEEN)","badge":"공식 MV","album":"아일린 (EILEEN) · Official MV","cat":"mv","no":"MV","dur":"3:11","yt":"[K-POP 걸그룹] 황금빛 토요일 (Golden Saturday) | 아일린 (EILEEN) Official MV"},{"id":"MaoVpoN2wdM","title":"달 아래 검을 뽑아라","sub":"Draw the Sword Beneath the Moon · 월영 (WOLYEONG)","badge":"공식 MV","album":"월영 (WOLYEONG) · Official MV","cat":"mv","no":"MV","dur":"4:31","yt":"[여성 락밴드] 달 아래 검을 뽑아라 (Draw the Sword Beneath the Moon) | 달빛 락밴드 Official MV"},{"id":"APTxSgIyTlM","title":"넓은 하늘 아래","sub":"Under the Wide Sky","badge":"공식 MV","album":"공식 실사 뮤직비디오","cat":"mv","no":"MV","dur":"4:14","yt":"넓은 하늘 아래 (Under the Wide Sky) | 공식 실사 뮤직비디오 · Official MV | Suno AI"},{"id":"w1Dcfi5pkcw","title":"기억은 묻히지 않아","sub":"Memories Are Never Buried","badge":"싱글","album":"감성 스펙트럼 · Official Audio","cat":"mv","no":"싱글","dur":"3:13","yt":"기억은 묻히지 않아 (Memories Are Never Buried) | Official Audio — 감성 스펙트럼"}],"playlists":{"all":{"url":"https://www.youtube.com/playlist?list=PLayCSSNsKUpk","title":"달빛 뮤직 공작소 · 전곡 연속듣기","kicker":"MASTER PLAYLIST","count":39,"cover":"2SZmFY7Pigc","btn":"▶ 재생목록 바로듣기"},"eileen":{"url":"https://www.youtube.com/playlist?list=PLIeEbS-Jas8Q","title":"아일린 (EILEEN) 정규 1집 · K-POP 걸그룹 13곡","kicker":"OFFICIAL PLAYLIST","count":13,"cover":"2SZmFY7Pigc","btn":"▶ 재생목록 바로듣기"},"rock":{"url":"https://www.youtube.com/playlist?list=PLR8lQa_FJbWw","title":"달빛 락밴드 1집 · 여성 4인조 정규 10곡","kicker":"OFFICIAL PLAYLIST","count":10,"cover":"BeeKix-Q728","btn":"▶ 재생목록 바로듣기"},"ballad":{"url":"https://www.youtube.com/playlist?list=PLY_L2kMxhx8c","title":"약 빨고 만든 발라드 1탄 · 감성 명곡 10선","kicker":"OFFICIAL PLAYLIST","count":10,"cover":"cPWgqJW9Dvw","btn":"▶ 재생목록 바로듣기"},"disco":{"url":"https://www.youtube.com/playlist?list=PLCEWxm0IDKSE","title":"우리의 디스코 밤 · 7080 레트로 디스코","kicker":"OFFICIAL PLAYLIST","count":2,"cover":"so3vVtCvFKc","btn":"▶ 재생목록 바로듣기"},"mv":{"url":"https://www.youtube.com/playlist?list=PLayCSSNsKUpk","title":"공식 MV · 싱글","kicker":"MUSIC VIDEO · SINGLE","count":4,"cover":"qQ2T0LEYIvc","btn":"▶ 39곡 전곡 연속듣기"}},"cats":{"eileen":{"label":"아일린 1집","emoji":"🎀","genre":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집"},"rock":{"label":"락밴드 1집","emoji":"🎸","genre":"여성 락밴드","album":"달빛 락밴드 1집"},"ballad":{"label":"발라드 1탄","emoji":"🌙","genre":"감성 발라드","album":"약 빨고 만든 발라드 1탄"},"disco":{"label":"레트로 디스코","emoji":"🪩","genre":"레트로 디스코","album":"우리의 디스코 밤"}}};
+  var DATA = {"songs":[{"id":"2SZmFY7Pigc","title":"톡, 톡! 에일릿","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"01","dur":"3:03","yt":"[K-POP 걸그룹] 톡, 톡! 에일릿 | 아일린 (EILEEN) 정규 1집 (01/13)"},{"id":"B6dEyZZoLlE","title":"빙빙 돌아","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"02","dur":"3:15","yt":"[K-POP 걸그룹] 빙빙 돌아 | 아일린 (EILEEN) 정규 1집 (02/13)"},{"id":"2CcmTNEIksM","title":"별빛 스니커즈","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"03","dur":"3:39","yt":"[K-POP 걸그룹] 별빛 스니커즈 | 아일린 (EILEEN) 정규 1집 (03/13)"},{"id":"z3Gof5tkZHs","title":"유리구두는 집어치워","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"04","dur":"4:03","yt":"[K-POP 걸그룹] 유리구두는 집어치워 | 아일린 (EILEEN) 정규 1집 (04/13)"},{"id":"MvECcXeh79A","title":"에스프레소 마티니","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"05","dur":"2:52","yt":"[K-POP 걸그룹] 에스프레소 마티니 | 아일린 (EILEEN) 정규 1집 (05/13)"},{"id":"dp-RT3lxXxA","title":"파란 불꽃","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"06","dur":"3:18","yt":"[K-POP 걸그룹] 파란 불꽃 | 아일린 (EILEEN) 정규 1집 (06/13)"},{"id":"kQPVnmrOEzw","title":"달빛 부채","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"07","dur":"3:48","yt":"[K-POP 걸그룹] 달빛 부채 | 아일린 (EILEEN) 정규 1집 (07/13)"},{"id":"YVS1K6MdhPc","title":"황금빛 토요일","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"08","dur":"3:11","yt":"[K-POP 걸그룹] 황금빛 토요일 | 아일린 (EILEEN) 정규 1집 (08/13)"},{"id":"ucrFcVzGcDs","title":"우리의 계절","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"09","dur":"3:54","yt":"[K-POP 걸그룹] 우리의 계절 | 아일린 (EILEEN) 정규 1집 (09/13)"},{"id":"qQT--XEhOVU","title":"미러볼 제로","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"10","dur":"2:57","yt":"[K-POP 걸그룹] 미러볼 제로 | 아일린 (EILEEN) 정규 1집 (10/13)"},{"id":"79Ez12aLCY4","title":"눈꽃 초콜릿","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"11","dur":"3:16","yt":"[K-POP 걸그룹] 눈꽃 초콜릿 | 아일린 (EILEEN) 정규 1집 (11/13)"},{"id":"PRuAerKf6QY","title":"Yajasu Waikiki","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"12","dur":"3:06","yt":"[K-POP 걸그룹] Yajasu Waikiki | 아일린 (EILEEN) 정규 1집 (12/13)"},{"id":"0azXTQjp3WI","title":"앙코르! 멈추지 않는 빛으로!","badge":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집","cat":"eileen","no":"13","dur":"4:10","yt":"[K-POP 걸그룹] 앙코르! 멈추지 않는 빛으로! | 아일린 (EILEEN) 정규 1집 (13/13)"},{"id":"BeeKix-Q728","title":"브레이크는 고장 났어","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"01","dur":"3:28","yt":"[여성 락밴드] 브레이크는 고장 났어 | 달빛 락밴드 1집 (01/10)"},{"id":"D_2qj_fXr38","title":"비가 올 때면","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"02","dur":"4:03","yt":"[여성 락밴드] 비가 올 때면 | 달빛 락밴드 1집 (02/10)"},{"id":"RWB3zAEIIL4","title":"착한 여자는 퇴근했어","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"03","dur":"3:48","yt":"[여성 락밴드] 착한 여자는 퇴근했어 | 달빛 락밴드 1집 (03/10)"},{"id":"gmHqsEo2gXQ","title":"꺼지면 별이 쏟아져","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"04","dur":"4:37","yt":"[여성 락밴드] 꺼지면 별이 쏟아져 | 달빛 락밴드 1집 (04/10)"},{"id":"3-z1buBIDls","title":"월요일은 취소하겠습니다","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"05","dur":"3:16","yt":"[여성 락밴드] 월요일은 취소하겠습니다 | 달빛 락밴드 1집 (05/10)"},{"id":"uT4LqAj6y4w","title":"내 이름은 기억해 둬","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"06","dur":"5:05","yt":"[여성 락밴드] 내 이름은 기억해 둬 | 달빛 락밴드 1집 (06/10)"},{"id":"v32VtEZ_U88","title":"달 아래 검을 뽑아라","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"07","dur":"4:14","yt":"[여성 락밴드] 달 아래 검을 뽑아라 | 달빛 락밴드 1집 (07/10)"},{"id":"MWBZXmEzJmo","title":"0.1초의 기적","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"08","dur":"3:51","yt":"[여성 락밴드] 0.1초의 기적 | 달빛 락밴드 1집 (08/10)"},{"id":"Spx5qAIVPPY","title":"내가 왔다","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"09","dur":"3:31","yt":"[여성 락밴드] 내가 왔다 | 달빛 락밴드 1집 (09/10)"},{"id":"yVEx9sZb2IU","title":"끝이 나지 않은 우리의 밤","badge":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집","cat":"rock","no":"10","dur":"4:11","yt":"[여성 락밴드] 끝이 나지 않은 우리의 밤 | 달빛 락밴드 1집 (10/10)"},{"id":"cPWgqJW9Dvw","title":"천 년의 바람","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"01","dur":"4:35","yt":"[감성 발라드] 천 년의 바람 | 약 빨고 만든 발라드 1탄 (01/10)"},{"id":"431FWPoBNWM","title":"스쳐 가는 인연","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"02","dur":"4:03","yt":"[감성 발라드] 스쳐 가는 인연 | 약 빨고 만든 발라드 1탄 (02/10)"},{"id":"W4OaxfQWeys","title":"첫사랑아","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"03","dur":"4:22","yt":"[감성 발라드] 첫사랑아 | 약 빨고 만든 발라드 1탄 (03/10)"},{"id":"P2DQRpP7msY","title":"겨울 바다","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"04","dur":"4:39","yt":"[감성 발라드] 겨울 바다 | 약 빨고 만든 발라드 1탄 (04/10)"},{"id":"ffdbkT5ifDM","title":"가을 향기 속에","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"05","dur":"4:20","yt":"[감성 발라드] 가을 향기 속에 | 약 빨고 만든 발라드 1탄 (05/10)"},{"id":"mY9ay0lmYqg","title":"끝이 아니길...","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"06","dur":"4:07","yt":"[감성 발라드] 끝이 아니길... | 약 빨고 만든 발라드 1탄 (06/10)"},{"id":"POd6QRsT024","title":"봄여름 가을 겨울","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"07","dur":"4:10","yt":"[감성 발라드] 봄여름 가을 겨울 | 약 빨고 만든 발라드 1탄 (07/10)"},{"id":"Bw7O0keje1A","title":"서로의 집","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"08","dur":"3:38","yt":"[감성 발라드] 서로의 집 | 약 빨고 만든 발라드 1탄 (08/10)"},{"id":"wb6yZG3MYe0","title":"한 페이지 끝에","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"09","dur":"4:04","yt":"[감성 발라드] 한 페이지 끝에 | 약 빨고 만든 발라드 1탄 (09/10)"},{"id":"5q_2ZTLeQW8","title":"널 위한 러브레터","badge":"감성 발라드","album":"약 빨고 만든 발라드 1탄","cat":"ballad","no":"10","dur":"3:45","yt":"[감성 발라드] 널 위한 러브레터 | 약 빨고 만든 발라드 1탄 (10/10)"},{"id":"so3vVtCvFKc","title":"내 사랑은 여기 있어","badge":"레트로 디스코","album":"우리의 디스코 밤","cat":"disco","no":"01","dur":"4:32","yt":"[7080 레트로 디스코] 내 사랑은 여기 있어 | 우리의 디스코 밤 (01/05)"},{"id":"STJkgQWmA68","title":"우리의 디스코 밤","badge":"레트로 디스코","album":"우리의 디스코 밤","cat":"disco","no":"02","dur":"4:32","yt":"[7080 디스코] 우리의 디스코 밤 | 크리스마스 이브에 듣는 레트로 댄스"},{"id":"qQ2T0LEYIvc","title":"황금빛 토요일","sub":"Golden Saturday · 아일린 (EILEEN)","badge":"공식 MV","album":"아일린 (EILEEN) · Official MV","cat":"mv","no":"MV","dur":"3:11","yt":"[K-POP 걸그룹] 황금빛 토요일 (Golden Saturday) | 아일린 (EILEEN) Official MV"},{"id":"MaoVpoN2wdM","title":"달 아래 검을 뽑아라","sub":"Draw the Sword Beneath the Moon · 월영 (WOLYEONG)","badge":"공식 MV","album":"월영 (WOLYEONG) · Official MV","cat":"mv","no":"MV","dur":"4:31","yt":"[여성 락밴드] 달 아래 검을 뽑아라 (Draw the Sword Beneath the Moon) | 달빛 락밴드 Official MV"},{"id":"APTxSgIyTlM","title":"넓은 하늘 아래","sub":"Under the Wide Sky","badge":"공식 MV","album":"공식 실사 뮤직비디오","cat":"mv","no":"MV","dur":"4:14","yt":"넓은 하늘 아래 (Under the Wide Sky) | 공식 실사 뮤직비디오 · Official MV | Suno AI"},{"id":"w1Dcfi5pkcw","title":"기억은 묻히지 않아","sub":"Memories Are Never Buried","badge":"싱글","album":"감성 스펙트럼 · Official Audio","cat":"mv","no":"싱글","dur":"3:13","yt":"기억은 묻히지 않아 (Memories Are Never Buried) | Official Audio — 감성 스펙트럼"}],"playlists":{"all":{"url":"https://www.youtube.com/playlist?list=PLayCSSNsKUpk","title":"달빛 뮤직 공작소 · 전곡 연속듣기","kicker":"MASTER PLAYLIST","count":39,"cover":"2SZmFY7Pigc","btn":"▶ 재생목록 바로듣기"},"eileen":{"url":"https://www.youtube.com/playlist?list=PLIeEbS-Jas8Q","title":"아일린 (EILEEN) 정규 1집 · K-POP 걸그룹 13곡","kicker":"OFFICIAL PLAYLIST","count":13,"cover":"2SZmFY7Pigc","btn":"▶ 재생목록 바로듣기"},"rock":{"url":"https://www.youtube.com/playlist?list=PLR8lQa_FJbWw","title":"월영 (WOLYEONG) 1집 · 조선 퓨전 여성 락밴드 10곡","kicker":"OFFICIAL PLAYLIST","count":10,"cover":"BeeKix-Q728","btn":"▶ 재생목록 바로듣기"},"ballad":{"url":"https://www.youtube.com/playlist?list=PLY_L2kMxhx8c","title":"약 빨고 만든 발라드 1탄 · 감성 명곡 10선","kicker":"OFFICIAL PLAYLIST","count":10,"cover":"cPWgqJW9Dvw","btn":"▶ 재생목록 바로듣기"},"disco":{"url":"https://www.youtube.com/playlist?list=PLCEWxm0IDKSE","title":"우리의 디스코 밤 · 7080 레트로 디스코","kicker":"OFFICIAL PLAYLIST","count":2,"cover":"so3vVtCvFKc","btn":"▶ 재생목록 바로듣기"},"mv":{"url":"https://www.youtube.com/playlist?list=PLayCSSNsKUpk","title":"공식 MV · 싱글","kicker":"MUSIC VIDEO · SINGLE","count":4,"cover":"qQ2T0LEYIvc","btn":"▶ 39곡 전곡 연속듣기"}},"cats":{"eileen":{"label":"아일린 1집","emoji":"🎀","genre":"K-POP 걸그룹","album":"아일린 (EILEEN) 정규 1집"},"rock":{"label":"월영 1집","emoji":"🎸","genre":"월영 (WOLYEONG)","album":"월영 (WOLYEONG) 정규 1집"},"ballad":{"label":"발라드 1탄","emoji":"🌙","genre":"감성 발라드","album":"약 빨고 만든 발라드 1탄"},"disco":{"label":"레트로 디스코","emoji":"🪩","genre":"레트로 디스코","album":"우리의 디스코 밤"}}};
   var SONGS = DATA.songs || [];
   var PLAYLISTS = DATA.playlists || {};
   var CATS = DATA.cats || {};
@@ -515,7 +778,7 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
   var CAT_META = {
     all:    {label:'전체',            empty:'전체'},
     eileen: {label:'아일린 1집',       empty:'아일린 1집'},
-    rock:   {label:'락밴드 1집',       empty:'락밴드 1집'},
+    rock:   {label:'월영 1집',         empty:'월영 1집'},
     ballad: {label:'발라드 1탄',       empty:'발라드 1탄'},
     disco:  {label:'레트로 디스코',     empty:'레트로 디스코'},
     mv:     {label:'공식 MV · 싱글',    empty:'공식 MV · 싱글'}
@@ -960,35 +1223,98 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
              ytAttached: ytAttached, ytState: YT_STATE, currentId: currentSong() ? currentSong().id : null };
   };
 
-  /* ── copy link ── */
-  var copyBtn = $('copyLink'), copyStatus = $('copyStatus'), copyTimer = null;
+  /* ── hero CTA · 39곡 연속듣기 (내부 플레이어로 바로 시작) ── */
+  var heroPlay = $('heroPlay');
+  if (heroPlay) heroPlay.addEventListener('click', function(){
+    if (SONGS.length) openPlayer(SONGS[0].id, true);
+  });
+
+  /* ── 아티스트 카드 → 해당 앨범 탭 전환 + 음악 아카이브로 이동 ── */
+  Array.prototype.slice.call(document.querySelectorAll('[data-cat-jump]')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      setCat(btn.getAttribute('data-cat-jump'));
+      var arc = $('archive');
+      if (arc) arc.scrollIntoView({behavior: 'smooth', block: 'start'});
+    });
+  });
+
+  /* ── 헤더 내비게이션 현재 섹션 하이라이트 ── */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[data-nav]'));
+  var navSections = navLinks.map(function(a){ return document.getElementById(a.getAttribute('data-nav')); });
+  var navTick = false;
+  function updateNav(){
+    navTick = false;
+    var line = window.innerHeight * 0.34;
+    var cur = null;
+    for (var i = 0; i < navSections.length; i++){
+      var sec = navSections[i];
+      if (!sec) continue;
+      var r = sec.getBoundingClientRect();
+      if (r.top <= line && r.bottom > line){ cur = sec.id; break; }
+    }
+    navLinks.forEach(function(a){
+      var on = a.getAttribute('data-nav') === cur;
+      a.classList.toggle('is-active', on);
+      if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', function(){
+    if (navTick) return;
+    navTick = true;
+    window.requestAnimationFrame(updateNav);
+  }, {passive: true});
+  window.addEventListener('resize', updateNav);
+  updateNav();
+
+  /* ── copy helpers (링크 · 이메일) ── */
+  var copyStatus = $('copyStatus');
+  function copyText(text, done){
+    function legacyCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch (err) {}
+      document.body.removeChild(ta);
+      done();
+    }
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(done, legacyCopy);
+    } else {
+      legacyCopy();
+    }
+  }
+
+  var copyBtn = $('copyLink'), copyTimer = null;
   function showCopied(){
     copyBtn.textContent = '✅ 링크 복사됨!';
     copyBtn.classList.add('is-copied');
     copyStatus.textContent = '링크가 복사되었습니다.';
     window.clearTimeout(copyTimer);
     copyTimer = window.setTimeout(function(){
-      copyBtn.textContent = '🔗 링크 복사';
+      copyBtn.textContent = '🔗 사이트 링크 복사';
       copyBtn.classList.remove('is-copied');
       copyStatus.textContent = '';
     }, 2200);
   }
-  copyBtn.addEventListener('click', function(){
-    var url = copyBtn.getAttribute('data-url') || location.href;
-    function legacyCopy(){
-      var ta = document.createElement('textarea');
-      ta.value = url; ta.setAttribute('readonly', '');
-      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); } catch (err) {}
-      document.body.removeChild(ta);
-      showCopied();
-    }
-    if (navigator.clipboard && window.isSecureContext){
-      navigator.clipboard.writeText(url).then(showCopied, legacyCopy);
-    } else {
-      legacyCopy();
-    }
+  if (copyBtn) copyBtn.addEventListener('click', function(){
+    copyText(copyBtn.getAttribute('data-url') || location.href, showCopied);
+  });
+
+  var emailBtn = $('copyEmail'), emailTimer = null;
+  function showEmailCopied(){
+    emailBtn.textContent = '✅ 이메일 복사됨!';
+    emailBtn.classList.add('is-copied');
+    copyStatus.textContent = '이메일 주소가 복사되었습니다.';
+    window.clearTimeout(emailTimer);
+    emailTimer = window.setTimeout(function(){
+      emailBtn.textContent = '📋 이메일 복사';
+      emailBtn.classList.remove('is-copied');
+      copyStatus.textContent = '';
+    }, 2200);
+  }
+  if (emailBtn) emailBtn.addEventListener('click', function(){
+    copyText(emailBtn.getAttribute('data-email') || '', showEmailCopied);
   });
 
   /* init */
