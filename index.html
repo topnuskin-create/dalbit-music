@@ -506,7 +506,7 @@ a{color:inherit}
       </div>
 
       <div class="cta-row">
-        <button type="button" class="btn btn-gold btn-lg" id="heroPlay">🎧 39곡 연속듣기</button>
+        <button type="button" class="btn btn-gold btn-lg" id="heroPlay">🎧 39곡 전곡 연속듣기</button>
         <a class="btn btn-ghost btn-lg" href="#artists">아티스트 보기 ↓</a>
       </div>
       <p class="hero-note">공식 채널 @dalbitmusic_kr · 5개 재생목록 · 총 재생 시간 약 2시간 31분</p>
@@ -625,7 +625,7 @@ a{color:inherit}
           <h3 id="plTitle">달빛 뮤직 공작소 · 전곡 연속듣기</h3>
           <p id="plMeta">39곡 · 약 2시간 31분</p>
         </div>
-        <a class="btn btn-gold" id="plBtn" href="https://www.youtube.com/playlist?list=PLayCSSNsKUpk" target="_blank" rel="noopener">▶ 재생목록 바로듣기</a>
+        <button type="button" class="btn btn-gold" id="plBtn">▶ 재생목록 바로듣기</button>
       </div>
 
       <div class="results-head">
@@ -854,7 +854,6 @@ a{color:inherit}
     plKicker.textContent = pl.kicker;
     plTitle.textContent = pl.title;
     plMeta.textContent = pl.count + '곡 · 약 ' + fmtTotal(SEC_BY_CAT[state.cat] || 0);
-    plBtn.href = pl.url;
     plBtn.textContent = pl.btn;
   }
 
@@ -931,7 +930,7 @@ a{color:inherit}
 
   function embedUrl(id){
     var u = 'https://www.youtube.com/embed/' + encodeURIComponent(id) +
-            '?autoplay=1&rel=0&modestbranding=1&playsinline=1&enablejsapi=1';
+            '?autoplay=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&enablejsapi=1';
     if (/^https?:$/.test(location.protocol)) u += '&origin=' + encodeURIComponent(location.origin);
     return u;
   }
@@ -1042,6 +1041,8 @@ a{color:inherit}
     f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
     f.setAttribute('allowfullscreen', '');
     f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    /* 샌드박스: 최상위 페이지 이동(top-navigation) 금지 — YouTube 임베드 내부 링크가 허브 밖으로 페이지를 끌고 가지 못하게 */
+    f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation');
     f.src = embedUrl(song.id);   /* API 로드 전·차단 시에도 일반 iframe으로 즉시 재생 */
     playerWrap.appendChild(f);
     playerEl = f;
@@ -1223,10 +1224,18 @@ a{color:inherit}
              ytAttached: ytAttached, ytState: YT_STATE, currentId: currentSong() ? currentSong().id : null };
   };
 
-  /* ── hero CTA · 39곡 연속듣기 (내부 플레이어로 바로 시작) ── */
+  /* ── hero CTA · 39곡 전곡 연속듣기 (내부 플레이어로 바로 시작) ── */
   var heroPlay = $('heroPlay');
   if (heroPlay) heroPlay.addEventListener('click', function(){
     if (SONGS.length) openPlayer(SONGS[0].id, true);
+  });
+
+  /* ── 재생목록 배너 버튼 → YouTube로 나가지 않고 현재 탭의 재생목록을 내부 연속재생 모달로 시작 ── */
+  if (plBtn) plBtn.addEventListener('click', function(){
+    if (state.cat === 'mv'){ if (SONGS.length) openPlayer(SONGS[0].id, true); return; }
+    var list = filteredSongs();
+    if (list.length) openPlayer(list[0].id, false);
+    else if (SONGS.length) openPlayer(SONGS[0].id, true);
   });
 
   /* ── 아티스트 카드 → 해당 앨범 탭 전환 + 음악 아카이브로 이동 ── */
