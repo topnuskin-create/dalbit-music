@@ -285,15 +285,21 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 .modal-dur{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
 .modal-info h2{margin:0;font-size:20px;font-weight:800;line-height:1.35;word-break:keep-all}
 .modal-info p#mSub{margin:6px 0 0;font-size:13px;color:var(--muted);line-height:1.5;word-break:keep-all}
-.modal-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.modal-actions .btn{flex:1 1 auto;padding:11px 14px;font-size:13.5px}
-.player-controls{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 13px}
-.pc-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:8px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.14);
-  background:rgba(255,255,255,.045);color:#dfe4fb;font-size:13px;font-weight:700;line-height:1.25;white-space:nowrap;cursor:pointer;
+.modal-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 4px;margin-top:16px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08)}
+.modal-link{display:inline-flex;align-items:center;gap:4px;padding:9px 8px;border-radius:8px;border:0;background:none;
+  color:#8f99bd;font-size:11.5px;font-weight:500;line-height:1.3;text-decoration:underline;text-decoration-color:rgba(143,153,189,.45);text-underline-offset:3px;
+  cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:color .16s}
+.modal-link:hover{color:var(--gold-bright);text-decoration-color:rgba(243,197,106,.6)}
+.modal-link:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
+.modal-links .sep{color:#59628a;font-size:11px;user-select:none;-webkit-user-select:none}
+.player-controls{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:0 0 14px}
+.pc-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:11px 18px;border-radius:14px;
+  border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);color:#e7ebff;font-size:14.5px;font-weight:800;line-height:1.2;
+  white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;
   transition:background .16s,border-color .16s,color .16s,box-shadow .16s,transform .12s}
 .pc-btn:hover{border-color:rgba(243,197,106,.55);color:#fff8e8;background:rgba(243,197,106,.08)}
 .pc-btn:active{transform:scale(.96)}
-.pc-btn.pc-next,.pc-btn.pc-prev{border-color:rgba(243,197,106,.38);color:var(--gold-bright);background:rgba(243,197,106,.1)}
+.pc-btn.pc-next,.pc-btn.pc-prev{border-color:rgba(243,197,106,.48);color:var(--gold-bright);background:rgba(243,197,106,.13);font-size:15.5px}
 .pc-btn.pc-next:hover,.pc-btn.pc-prev:hover{background:linear-gradient(135deg,#ffe6ab,#f3c56a);color:#1b1302;border-color:transparent}
 .pc-btn.is-on{background:linear-gradient(135deg,#ffe6ab 0%,#f3c56a 52%,#d59a3b 100%);color:#1b1302;border-color:transparent;box-shadow:0 4px 16px rgba(243,197,106,.34)}
 .pc-btn.is-on:hover{color:#1b1302;background:linear-gradient(135deg,#ffe6ab 0%,#f3c56a 52%,#d59a3b 100%)}
@@ -304,11 +310,11 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
   .player-wrap{border-radius:16px 16px 0 0}
   .modal-info{padding:12px 13px 14px}
   .modal-info h2{font-size:17px}
-  .player-controls{gap:6px;margin-bottom:11px}
-  .pc-btn{padding:7px 11px;font-size:12.5px}
-  .pc-pos{font-size:12px}
+  .player-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+  .pc-btn{width:100%;min-height:50px;padding:12px 10px;font-size:15px;border-radius:14px}
+  .pc-btn.pc-next,.pc-btn.pc-prev{min-height:52px;font-size:16px}
+  .pc-pos{grid-column:1 / -1;order:-1;margin:0 0 1px;text-align:center;font-size:12.5px}
 }
-@media(max-width:360px){.pc-btn{padding:7px 9px;font-size:12px}.pc-pos{width:100%;margin-left:0;text-align:right;order:5}}
 
 /* ── footer ── */
 .site-footer{margin-top:8px;padding:28px 0 34px;border-top:1px solid rgba(255,255,255,.08);background:rgba(7,10,22,.62)}
@@ -487,9 +493,10 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
       </div>
       <h2 id="mTitle"></h2>
       <p id="mSub"></p>
-      <div class="modal-actions">
-        <a class="btn btn-gold" id="mYt" href="#" target="_blank" rel="noopener">▶ YouTube에서 열기 ↗</a>
-        <a class="btn btn-ghost" id="mPlaylist" href="#" target="_blank" rel="noopener">재생목록으로 듣기</a>
+      <div class="modal-links" aria-label="외부 링크">
+        <a class="modal-link" id="mYt" href="#" target="_blank" rel="noopener">▶ YouTube에서 열기 ↗</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a class="modal-link" id="mPlaylist" href="#" target="_blank" rel="noopener">재생목록으로 듣기</a>
       </div>
     </div>
   </div>
@@ -728,14 +735,22 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 
   function renderNowPlaying(s){
     mTitle.textContent = s.title;
-    mSub.textContent = [s.sub, s.album].filter(Boolean).join(' · ');
+    var subBits = [], subSeen = {};
+    [s.sub, s.album].forEach(function(part){
+      String(part || '').split(' · ').forEach(function(tok){
+        tok = tok.trim();
+        var key = tok.toLowerCase();
+        if (tok && !subSeen[key]){ subSeen[key] = 1; subBits.push(tok); }
+      });
+    });
+    mSub.textContent = subBits.join(' · ');
     mBadge.textContent = s.badge;
     mBadge.setAttribute('data-cat', s.cat);
     mDur.textContent = s.dur;
     mYt.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(s.id);
     var catPl = PLAYLISTS[s.cat === 'mv' ? 'all' : s.cat] || PLAYLISTS.all;
     mPlaylist.href = catPl.url;
-    mPlaylist.textContent = (s.cat === 'mv' ? '▶ ' + SONGS.length + '곡 전곡 연속듣기' : catPl.title.split(' · ')[0] + ' 재생목록 듣기');
+    mPlaylist.textContent = (s.cat === 'mv' ? SONGS.length + '곡 전곡 연속듣기' : catPl.title.split(' · ')[0] + ' 재생목록 듣기');
   }
 
   function renderControls(){
