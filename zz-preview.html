@@ -9,12 +9,13 @@ iframe{display:block;border:0;width:1280px;height:800px}
 </style>
 </head>
 <body>
-<iframe id="f" src="index.html?v=label1"></iframe>
+<iframe id="f" src="about:blank"></iframe>
 <script>
 (function(){
   var q = new URLSearchParams(location.search);
   var w = parseInt(q.get('w') || '1280', 10), h = parseInt(q.get('h') || '800', 10);
   var to = q.get('to');
+  var cb = q.get('cb') || '1';
   var f = document.getElementById('f');
   f.style.width = w + 'px';
   f.style.height = h + 'px';
@@ -38,6 +39,7 @@ iframe{display:block;border:0;width:1280px;height:800px}
     win.scrollTo(0, Math.max(0, top));
   }
   f.addEventListener('load', function(){ go(); setTimeout(go, 600); setTimeout(go, 1600); });
+  f.src = 'index.html?cb=' + encodeURIComponent(cb);
   setTimeout(go, 200);
 })();
 </script>
