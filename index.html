@@ -99,6 +99,37 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 .cta-row{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}
 .hero-note{position:relative;margin:14px 0 0;font-size:12px;color:#8791b5}
 
+/* ── dalbit lounge (무료 타로 · 사주) ── */
+.lounge{padding-top:6px;padding-bottom:20px}
+.lounge-head{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 12px;font-size:11.5px;font-weight:700;letter-spacing:.18em;color:var(--gold);text-align:center;text-indent:.18em}
+.lounge-head::before,.lounge-head::after{content:"";flex:0 1 110px;height:1px}
+.lounge-head::before{background:linear-gradient(90deg,transparent,rgba(243,197,106,.45))}
+.lounge-head::after{background:linear-gradient(270deg,transparent,rgba(243,197,106,.45))}
+.lounge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lounge-card{position:relative;display:flex;flex-direction:column;gap:3px;padding:16px 17px 15px;border-radius:18px;text-decoration:none;overflow:hidden;isolation:isolate;min-width:0;
+  background:linear-gradient(145deg,rgba(243,197,106,.15),rgba(18,23,48,.9) 46%,rgba(13,18,38,.96));
+  border:1px solid var(--line-gold);transition:transform .18s,border-color .18s,box-shadow .18s}
+.lounge-card::after{content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;border-radius:50%;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle,rgba(243,197,106,.24),transparent 68%)}
+.lounge-card[data-accent="saju"]{background:linear-gradient(145deg,rgba(110,132,255,.19),rgba(18,23,48,.9) 46%,rgba(13,18,38,.96));border-color:rgba(140,160,255,.32)}
+.lounge-card[data-accent="saju"]::after{background:radial-gradient(circle,rgba(140,160,255,.26),transparent 68%)}
+.lounge-card:hover{transform:translateY(-2px);border-color:rgba(243,197,106,.62);box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 0 1px rgba(243,197,106,.1)}
+.lounge-card[data-accent="saju"]:hover{border-color:rgba(170,186,255,.66);box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.lounge-card:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
+.lounge-badge{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--gold-bright);background:rgba(243,197,106,.12);border:1px solid rgba(243,197,106,.32)}
+.lounge-card[data-accent="saju"] .lounge-badge{color:#cbd6ff;background:rgba(140,160,255,.14);border-color:rgba(140,160,255,.36)}
+.lounge-card h2{margin:3px 0 0;font-size:19.5px;font-weight:800;line-height:1.3;color:#fff8e8;word-break:keep-all}
+.lounge-card p{margin:0;font-size:12.5px;line-height:1.55;color:#b9c1e0;word-break:keep-all}
+.lounge-cta{display:inline-flex;align-items:center;gap:5px;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--gold-bright)}
+.lounge-card[data-accent="saju"] .lounge-cta{color:#d6deff}
+.lounge-cta .arrow{display:inline-block;transition:transform .16s}
+.lounge-card:hover .lounge-cta .arrow{transform:translateX(3px)}
+@media(max-width:600px){
+  .lounge-grid{grid-template-columns:1fr;gap:10px}
+  .lounge-card{padding:14px 15px 13px}
+  .lounge-card h2{font-size:17.5px}
+}
+
 /* ── buttons ── */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 18px;border-radius:999px;border:1px solid transparent;
   font-size:14px;font-weight:700;line-height:1.3;text-decoration:none;cursor:pointer;white-space:nowrap;
@@ -248,6 +279,10 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
 .copyright{margin:14px 0 0;font-size:11.5px;color:#6f789c}
 .copyright a{color:var(--muted);text-decoration:none;margin-left:4px}
 .copyright a:hover{color:var(--gold-bright)}
+.footer-free{margin:14px 0 0;font-size:12px;color:var(--muted)}
+.footer-free a{color:#d5dbf3;text-decoration:none;margin:0 2px;border-bottom:1px solid rgba(243,197,106,.3);transition:color .16s,border-color .16s}
+.footer-free a:hover{color:var(--gold-bright);border-color:var(--gold-bright)}
+.footer-free a:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
 @media (prefers-reduced-motion: reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
@@ -286,6 +321,24 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
       <a class="btn btn-ghost" href="https://www.youtube.com/@dalbitmusic_kr" target="_blank" rel="noopener">YouTube 채널 보기 ↗</a>
     </div>
     <p class="hero-note">총 재생 시간 약 2시간 23분 · 재생목록 5개 · 모든 곡 YouTube에서 감상</p>
+  </section>
+
+  <section class="wrap lounge" aria-labelledby="loungeTitle">
+    <h2 class="lounge-head" id="loungeTitle">🔮 달빛 라운지 · 무료 타로 &amp; 사주(점사)</h2>
+    <div class="lounge-grid">
+      <a class="lounge-card" data-accent="tarot" href="https://topnuskin-create.github.io/-/" target="_blank" rel="noopener">
+        <span class="lounge-badge">FREE · 무료</span>
+        <h2>🔮 무료 달빛 타로</h2>
+        <p>78장 정·역방향 · 달빛 &amp; 뮤즈 덱 무료 리딩</p>
+        <span class="lounge-cta">타로 보러 가기 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="lounge-card" data-accent="saju" href="https://topnuskin-create.github.io/saju/" target="_blank" rel="noopener">
+        <span class="lounge-badge">FREE · 무료</span>
+        <h2>🌙 무료 청월 사주 · 점사</h2>
+        <p>만세력 사주 8글자 · 오늘의 운세 · 2026 병오년 · 궁합</p>
+        <span class="lounge-cta">사주 보러 가기 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
   </section>
 
   <div class="toolbar" id="toolbar">
@@ -351,6 +404,7 @@ h1{position:relative;margin:0;font-size:clamp(36px,7.6vw,60px);font-weight:900;l
     </nav>
 
     <p class="notice">본 페이지의 음원은 달빛 뮤직 공작소 오리지널 AI 제작 콘텐츠입니다.</p>
+    <p class="footer-free">무료로 즐기기 · <a href="https://topnuskin-create.github.io/-/" target="_blank" rel="noopener">🔮 달빛 타로</a> · <a href="https://topnuskin-create.github.io/saju/" target="_blank" rel="noopener">🌙 청월 사주</a></p>
     <p class="copyright">© 2026 달빛 뮤직 공작소 · Moonlight Music Studio · <a href="#top">맨 위로 ↑</a></p>
   </div>
 </footer>
