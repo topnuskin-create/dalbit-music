@@ -485,8 +485,8 @@ a{color:inherit}
         <p class="hero-tagline">달빛 뮤직 공작소 6번째 아티스트 · <b>4인조 걸그룹</b></p>
         <p class="hero-desc">보랏빛 네온 링 위, 네 명의 카리스마가 판을 뒤집는다. 신인 4인조 걸크러시 그룹 <b>길터 (GILTEO)</b>가 데뷔곡 <b>「다 비켜」</b>, TRACK 02 <b>「문을 열어」</b>, TRACK 03 <b>「Watch Me Take The Light」</b>로 강렬한 첫 무대를 열었습니다.</p>
         <div class="hero-cta">
-          <button type="button" class="btn btn-primary" data-play="Irk1_PPCer8">▶ 데뷔곡 「다 비켜」 바로 재생</button>
-          <a class="btn btn-gold" href="https://www.youtube.com/playlist?list=PLKCZvO4lgpWA" target="_blank" rel="noopener">💜 전용 재생목록 바로듣기</a>
+          <button type="button" class="btn btn-primary" data-play="ALL">▶ 3곡 연속듣기 (01→02→03)</button>
+          <a class="btn btn-gold" href="https://www.youtube.com/playlist?list=PLKCZvO4lgpWA" target="_blank" rel="noopener">💜 YouTube 재생목록 ↗</a>
           <a class="btn btn-ghost" href="#tracklist">Tracklist 보기 ↓</a>
         </div>
         <dl class="hero-stats">
@@ -793,6 +793,16 @@ a{color:inherit}
 (function(){
   "use strict";
   var TRACKS = {
+    "ALL": {
+      no: "01–03",
+      badge: "ALL · DEBUT SINGLE · CONTINUOUS PLAY (9:31)",
+      title: "길터 (GILTEO) 3곡 연속듣기",
+      sub: "01 다 비켜 → 02 문을 열어 → 03 Watch Me Take The Light 자동 연속 재생",
+      dur: "9:31",
+      yt: "https://www.youtube.com/playlist?list=PLKCZvO4lgpWA",
+      embed: "https://www.youtube.com/embed/Irk1_PPCer8?playlist=GiGEaeilFX4,TcHOfZzGxSk&autoplay=1&rel=0&modestbranding=1&playsinline=1&loop=1",
+      next: "Irk1_PPCer8"
+    },
     "Irk1_PPCer8": {
       no: "01",
       badge: "01 · DEBUT SINGLE 01 · OFFICIAL MV",
@@ -841,7 +851,7 @@ a{color:inherit}
     lastFocus = document.activeElement;
 
     var iframe = document.createElement("iframe");
-    iframe.src = "https://www.youtube.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
+    iframe.src = t.embed ? t.embed : ("https://www.youtube.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0&modestbranding=1&playsinline=1");
     iframe.title = "길터 (GILTEO) — " + t.title + " Official MV";
     iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
     iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
