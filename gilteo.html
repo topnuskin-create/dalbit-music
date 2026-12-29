@@ -485,7 +485,7 @@ a{color:inherit}
         <p class="hero-tagline">달빛 뮤직 공작소 6번째 아티스트 · <b>4인조 걸그룹</b></p>
         <p class="hero-desc">보랏빛 네온 링 위, 네 명의 카리스마가 판을 뒤집는다. 신인 4인조 걸크러시 그룹 <b>길터 (GILTEO)</b>가 데뷔곡 <b>「다 비켜」</b>, TRACK 02 <b>「문을 열어」</b>, TRACK 03 <b>「Watch Me Take The Light」</b>로 강렬한 첫 무대를 열었습니다.</p>
         <div class="hero-cta">
-          <button type="button" class="btn btn-primary" data-play="ALL">▶ 3곡 연속듣기 (01→02→03)</button>
+          <button type="button" class="btn btn-primary" data-play="ALL">🔁 3곡 무한 반복 연속듣기</button>
           <a class="btn btn-gold" href="https://www.youtube.com/playlist?list=PLKCZvO4lgpWA" target="_blank" rel="noopener">💜 YouTube 재생목록 ↗</a>
           <a class="btn btn-ghost" href="#tracklist">Tracklist 보기 ↓</a>
         </div>
@@ -796,11 +796,11 @@ a{color:inherit}
     "ALL": {
       no: "01–03",
       badge: "ALL · DEBUT SINGLE · CONTINUOUS PLAY (9:31)",
-      title: "길터 (GILTEO) 3곡 연속듣기",
-      sub: "01 다 비켜 → 02 문을 열어 → 03 Watch Me Take The Light 자동 연속 재생",
+      title: "길터 (GILTEO) 3곡 무한 반복 연속듣기",
+      sub: "01 다 비켜 → 02 문을 열어 → 03 Watch Me Take The Light 무한 자동 반복 재생",
       dur: "9:31",
       yt: "https://www.youtube.com/playlist?list=PLKCZvO4lgpWA",
-      embed: "https://www.youtube.com/embed/Irk1_PPCer8?playlist=GiGEaeilFX4,TcHOfZzGxSk&autoplay=1&rel=0&modestbranding=1&playsinline=1&loop=1",
+      embed: "https://www.youtube.com/embed/Irk1_PPCer8?playlist=Irk1_PPCer8,GiGEaeilFX4,TcHOfZzGxSk&autoplay=1&rel=0&modestbranding=1&playsinline=1&loop=1&enablejsapi=1",
       next: "Irk1_PPCer8"
     },
     "Irk1_PPCer8": {
@@ -844,14 +844,62 @@ a{color:inherit}
   var current = null;
   var lastFocus = null;
 
+  var ORDER = ["Irk1_PPCer8", "GiGEaeilFX4", "TcHOfZzGxSk"];
+  var ytPlayer = null;
+  var ytApiLoading = false;
+  var ytApiReady = false;
+  var pendingYtInit = null;
+
+  function ensureYtApi(cb){
+    if(window.YT && window.YT.Player){ ytApiReady = true; cb(); return; }
+    pendingYtInit = cb;
+    if(ytApiLoading) return;
+    ytApiLoading = true;
+    var prev = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = function(){
+      ytApiReady = true;
+      if(typeof prev === "function") prev();
+      if(pendingYtInit){ var fn = pendingYtInit; pendingYtInit = null; fn(); }
+    };
+    var tag = document.createElement("script");
+    tag.src = "https://www.youtube.com/iframe_api";
+    tag.async = true;
+    document.head.appendChild(tag);
+  }
+
+  function destroyPlayer(){
+    pendingYtInit = null;
+    if(ytPlayer && typeof ytPlayer.destroy === "function"){
+      try { ytPlayer.destroy(); } catch(_){}
+    }
+    ytPlayer = null;
+  }
+
+  function updateMeta(id){
+    var t = TRACKS[id];
+    if(!t) return;
+    current = id;
+    badge.textContent = t.badge;
+    durEl.textContent = t.dur;
+    titleEl.textContent = t.no + " · " + t.title;
+    subEl.textContent = t.sub;
+    ytEl.href = t.yt;
+    nextBtn.textContent = "다음 트랙 ▶ " + TRACKS[t.next].no;
+  }
+
   function open(id){
     var t = TRACKS[id];
     if(!t || !modal) return;
+    destroyPlayer();
     current = id;
     lastFocus = document.activeElement;
 
+    var startVid = (id === "ALL") ? ORDER[0] : id;
     var iframe = document.createElement("iframe");
-    iframe.src = t.embed ? t.embed : ("https://www.youtube.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0&modestbranding=1&playsinline=1");
+    iframe.id = "mpYtFrame";
+    iframe.src = t.embed
+      ? t.embed
+      : ("https://www.youtube.com/embed/" + encodeURIComponent(startVid) + "?playlist=" + ORDER.join(",") + "&autoplay=1&rel=0&modestbranding=1&playsinline=1&loop=1&enablejsapi=1");
     iframe.title = "길터 (GILTEO) — " + t.title + " Official MV";
     iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
     iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
@@ -859,20 +907,48 @@ a{color:inherit}
     wrap.innerHTML = "";
     wrap.appendChild(iframe);
 
-    badge.textContent = t.badge;
-    durEl.textContent = t.dur;
-    titleEl.textContent = t.no + " · " + t.title;
-    subEl.textContent = t.sub;
-    ytEl.href = t.yt;
-    nextBtn.textContent = "다음 트랙 ▶ " + TRACKS[t.next].no;
+    updateMeta(id);
 
     modal.classList.add("is-open");
     modal.setAttribute("aria-hidden", "false");
     document.body.classList.add("no-scroll");
     if(closeBtn) closeBtn.focus();
+
+    // 100% 보장 무한 반복: YouTube IFrame API로 종료 시 다음 곡(끝이면 01번) 자동 재생
+    ensureYtApi(function(){
+      if(!modal.classList.contains("is-open") || !document.getElementById("mpYtFrame")) return;
+      try {
+        ytPlayer = new window.YT.Player("mpYtFrame", {
+          events: {
+            onReady: function(ev){
+              try {
+                if(typeof ev.target.setLoop === "function") ev.target.setLoop(true);
+              } catch(_){}
+            },
+            onStateChange: function(ev){
+              if(ev.data === window.YT.PlayerState.ENDED){
+                var idx = -1;
+                try {
+                  var vd = ev.target.getVideoData && ev.target.getVideoData();
+                  if(vd && vd.video_id) idx = ORDER.indexOf(vd.video_id);
+                } catch(_){}
+                var nextId = ORDER[(idx + 1) % ORDER.length];
+                try {
+                  ev.target.loadVideoById(nextId);
+                  if(current !== "ALL") updateMeta(nextId);
+                } catch(_){
+                  open(current === "ALL" ? "ALL" : nextId);
+                }
+              }
+            }
+          }
+        });
+      } catch(_){}
+    });
   }
 
   function close(){
+    destroyPlayer();
     if(!modal || !modal.classList.contains("is-open")) return;
     wrap.innerHTML = "";
     modal.classList.remove("is-open");
