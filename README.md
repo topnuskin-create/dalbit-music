@@ -61,9 +61,9 @@
 
 ## 2026-12-30 업데이트 — 길터 (GILTEO) TRACK 06 「우리의 무대」 (80곡 돌파)
 
-- **YouTube**: 달빛 뮤직 공작소 `https://youtu.be/mIa77fbfrRM` (2:04 · 1920×1080 30fps · 94컷 풀 실사 · 131 BPM · AI 사용 표시 ON · 소유권 주장 0건)
-- `index.html`: DATA 79→**80곡** · 💜 길터 5→**6곡** · 🎬 공식 MV·싱글 28→**29편** · KPI **80 Tracks · 5h 9m** · `80곡 돌파`(14곳) · MV 쇼케이스 최상단 **NEW MV · 길터 TRACK 06** 피처드 카드(`mIa77fbfrRM`) — 이전 TRACK 05 카드는 일반 카드로 전환 · 길터 아티스트 카드 갱신
-- `gilteo.html`: TRACK 06 MV 카드 · 트랙리스트 · 히어로 미니(2×2, 03·04·05·06) · 마퀴 · 푸터 · noscript 링크 추가, **6 Tracks · 16:23**, **🔁 6곡 무한 반복 연속듣기** — 플레이어 `ORDER = [01…06]` · iframe `playlist=Irk1_PPCer8,GiGEaeilFX4,TcHOfZzGxSk,Qe7ESgjHRus,7zFoSCtyFmU,mIa77fbfrRM` (`origin=` 유지), `next` 체인 05→06→01
+- **YouTube**: 달빛 뮤직 공작소 `https://youtu.be/90eUt2pZxfQ` (2:04 · 1920×1080 30fps · 94컷 풀 실사 · 131 BPM · AI 사용 표시 ON · 소유권 주장 0건)
+- `index.html`: DATA 79→**80곡** · 💜 길터 5→**6곡** · 🎬 공식 MV·싱글 28→**29편** · KPI **80 Tracks · 5h 9m** · `80곡 돌파`(14곳) · MV 쇼케이스 최상단 **NEW MV · 길터 TRACK 06** 피처드 카드(`90eUt2pZxfQ`) — 이전 TRACK 05 카드는 일반 카드로 전환 · 길터 아티스트 카드 갱신
+- `gilteo.html`: TRACK 06 MV 카드 · 트랙리스트 · 히어로 미니(2×2, 03·04·05·06) · 마퀴 · 푸터 · noscript 링크 추가, **6 Tracks · 16:23**, **🔁 6곡 무한 반복 연속듣기** — 플레이어 `ORDER = [01…06]` · iframe `playlist=Irk1_PPCer8,GiGEaeilFX4,TcHOfZzGxSk,Qe7ESgjHRus,7zFoSCtyFmU,90eUt2pZxfQ` (`origin=` 유지), `next` 체인 05→06→01
 - 재생목록 제목 교정: `길터 (GILTEO) 전곡 모음 · 3곡 연속듣기 (DEBUT SINGLE)` → **`6곡 연속듣기`** (PLKCZvO4lgpWA 6곡, PLayCSSNsKUpk 81개 ID)
 - `assets/gilteo_track06_stage.jpg` 추가(1280×720 → 썸네일 `gilteo_06_thumb_final.jpg`)
 - 금지 표기(구 명칭) 0건 유지
