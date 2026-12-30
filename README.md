@@ -1,6 +1,6 @@
 # 달빛 뮤직 공작소 — Official AI Music Label
 
-**Moonlight Music Studio · @dalbitmusic_kr** 의 공식 AI 뮤직 레이블 웹사이트입니다. 82곡 전곡과 12개 재생목록, 공식 MV·싱글 31편, 아티스트(에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 달빛 스튜디오), 무료 달빛 타로·청월 사주, 미니게임(⚔️ 월영 연대기 RPG · 🧼 먼지 사냥꾼), 협업 문의를 한곳에 담았습니다.
+**Moonlight Music Studio · @dalbitmusic_kr** 의 공식 AI 뮤직 레이블 웹사이트입니다. 83곡 전곡과 12개 재생목록, 공식 MV·싱글 32편, 아티스트(에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 달빛 스튜디오), 무료 달빛 타로·청월 사주, 미니게임(⚔️ 월영 연대기 RPG · 🧼 먼지 사냥꾼), 협업 문의를 한곳에 담았습니다.
 
 - **라이브 주소**: https://topnuskin-create.github.io/dalbit-music/
 - **YouTube 채널**: https://www.youtube.com/@dalbitmusic_kr
@@ -21,10 +21,10 @@
 - `assets/gilteo_track03_light.jpg` — 길터 (GILTEO) 「Watch Me Take The Light」 TRACK 03 아트워크 (1280×720)
 - `assets/gilteo_thumb.jpg` — 길터 (GILTEO) 데뷔 앨범 커버 썸네일 (480×360, 전용 페이지 트랙리스트용)
 - **Sticky 헤더 내비게이션**: MV관 · 아티스트 · 음악 · 라운지 · 협업·문의 · ⚔️ 월영 RPG ↗ · YouTube ↗ (스크롤 섹션 하이라이트)
-- **히어로**: `밤의 빛으로, 오늘의 마음을 노래합니다.` · KPI(82 Tracks · 6 Official Artists · 12 Playlists · 9 Genres · 5h 14m) · 「🎧 82곡 전곡 연속듣기」(내부 연속재생 모달) · 「⚔️ 월영 연대기 RPG 플레이」 · 「아티스트 보기 ↓」
-- **01 Official MV Showcase**: **`풍류 (PUNGRYU) · 달빛 주막 (Pungryu Dalbic Jumag) Official MV`**(NEW MV · 풍류 5th Single 05 · 2단 전체 폭 피처드 카드, p-KKt9wCiBc · 여성 국악×힙합 듀오 · 100% 실사 1080p 78컷 고속 비트컷 · 130 BPM · 4개 공간(네온 달빛 주막 → 달빛 대청마루 → 홍등 골목 → 황금 안개) · 미드나잇 인디고×앤티크 골드 · 82곡 돌파 · 2:07) · `루나틱 (LUNATIK) · Crimson Crown (붉은 왕관 · BLOOD MOON) Official MV`(MV · 루나틱 3rd Single 03, cuF72rk7z-Y · 5인조 다크 로열 K-POP · 100% 실사 1080p 183컷 고속 비트컷 칼군무 · 138.0 BPM · 4개 공간(붉은 달빛 석조 왕좌 대성당 → 블랙×골드 대리석·깨진 거울 회랑 → 붉은 화염·검은 비 옥상 V자 칼군무 → 파이널 크라운 스테이지) · 81곡 돌파 · 3:30) · **`길터 (GILTEO) · 새벽까지 달려 (Run Till Dawn) Official MV`**(NEW MV · 길터 TRACK 05 · 2단 전체 폭 피처드 카드, 7zFoSCtyFmU · 신인 4인조 퓨전 한복 걸그룹 · 100% 실사 1080p 92컷 비트컷 칼군무 · 135 BPM · 4개 공간(보름달 한옥 대북 마당·컬러 파우더 폭발 무대·등불 벚꽃 돌담길·네온 궁궐 루프탑) · 78곡 돌파 · 2:09) · **`topnuskin · Борооны үнэр (Scent of Rain · 비의 향기) Official MV`**(NEW MV · 몽골 [WORLD] · 2단 전체 폭 피처드 카드, j3EExmot4Lk · 몽골 감성 발라드 · 100% 실제로 움직이는 풀 실사 1080p 106컷 · 70 BPM · 4개 공간(울란바토르 창가 카페·무지개 초원·우산 밤거리·새벽 게르 모닥불) · 마두금(морин хуур) · 78곡 돌파 · 3:51) · `길터 (GILTEO) · 길터의 노래 Official MV`(MV · 길터 TRACK 04, Qe7ESgjHRus · 노을 지는 야외 무대에 쏟아지는 꽃잎과 콘페티 · 두 팔을 높이 든 네 명의 멤버 · 79곡 돌파 · 2:39) · `야월 (YAWOL) · 은빛 눈물 (Silver Tears) Official Anime MV`(MV · 야월 4th Single 04, q9vC2iUbbds · 5인조 조선 판타지 애니 전통 퓨전 · 56컷 2D 셀셰이딩 애니 · 144 BPM · 4개 공간(은빛 누각·은방울 대숲·달빛 연못·은하수 절벽) · 76곡 돌파 · 4:38) · `루나틱 (LUNATIK) · 기억은 묻히지 않아 (ECLIPSE) Official MV`(MV · 루나틱 2nd Single 02 · 2단 전체 폭 피처드 카드, HGlV8H5deLI · 붉은 개기일식 · 124컷 고속 비트컷 · 95.01 BPM · 정면 칼군무 83.1% · 74곡 돌파 · 3:17) · `에일릿 (EILEEN) · 톡, 톡! 에일릿 Official MV`(MV · 에일릿 정규 1집 01번, KmZfwW-spq8 · 121컷 고속 비트컷 · 133.9 BPM UK 개러지 · 4개 공간 · 74곡 돌파 · 3:02) · `길터 (GILTEO) · 다 비켜 Official MV`(MV · 길터 데뷔곡, Irk1_PPCer8 · 보랏빛 네온 링 · 4인조 신인 걸그룹 · 74곡 돌파 · 2:48) · **`길터 (GILTEO) · Watch Me Take The Light Official MV`**(MV · 길터 TRACK 03, TcHOfZzGxSk · 골든 라이트 · 74곡 돌파 · 3:00) · `월영 (WOLYEONG) · 새벽 고속도로 Official MV`(MV · 월영 2집 04, W7TLThWqxDk · 117컷 풀 실사 MV · 162 BPM · 3:40) · `에일릿 (EILEEN) · 앙코르 Official MV`(MV · 에일릿 정규 1집 13번, Ui5EMEVaAP8 · 149컷 고속 비트컷 · 4:10) · `월영 (WOLYEONG) · 검은 파도를 갈라라 Official MV`(MV · 월영 2집 03, cOLr0P4HGpU · 36컷 · 137 BPM · 3:22) · `야월 (YAWOL) · 은하수 아래 연등 Official Anime MV`(MV · 야월 3rd, Cyd6g-gN2Mc · 31컷 2D 애니 MV · 95 BPM · 3:19) · `에일릿 (EILEEN) · 달빛 부채 Official MV (실사)`(MV · 에일릿 정규 1집 07번, -nf56A_qOeM · 138컷 고속 비트컷 · 126.1 BPM · 3:48) · `ХАТАН (KHATAN) · Bi Bol Khatan`(MV · 몽골 [WORLD] 01, cIKeYhZduas) · `TENGER × SARAN · Чи бол миний шөнө (You Are My Night)`(MV · 몽골 [WORLD] 06, CnESX44z6IQ · 68컷 · 98 BPM · 2:16) · `ӨГЛӨӨ (OGLOO) · Хотод үлдсэн мөрөөдөл (Dreams Left in the City)`(MV · 몽골 [WORLD] 07, _7zTFih-ViA · 72컷 풀 실사 MV · 90 BPM · 2:25) · `풍류 (PUNGRYU) · 붉은 실`(MV · 풍류 3rd, H1xrB6irZWA) · `풍류 (PUNGRYU) · 달빛 주문`(MV · 풍류 2nd, A7uRVeuMcmE) · `월영 (WOLYEONG) · 백야의 칼춤`(MV · 월영 2집 02, iofdW8ls6VU) · `풍류 (PUNGRYU) · 달빛 아래 풍류`(DEBUT MV · 풍류 v3 122컷 비트싱크, ps_c9qjdvtU) · `월영 (WOLYEONG) · 붉은 달이 뜬다`(MV · 월영 2집 01, k80uOJmgOjQ) · `야월 · 달빛 아래 강강술래`(HzBV5edGIpo) · `야월 · 피어나라 도깨비밤`(Q5SotdoLibI) · `루나틱 (LUNATIK) · MOONLIGHT APEX`(G426KsHqr5k) · `One More Day`(WORLD BALLAD, fSHhx-9wKwU) · 에일릿 `황금빛 토요일`(qQ2T0LEYIvc) · 월영 `달 아래 검을 뽑아라`(MaoVpoN2wdM) · `첫사랑아 (First Love)`(zoKeFEPDJ_g) 감성 발라드 — 스포트라이트 30카드
+- **히어로**: `밤의 빛으로, 오늘의 마음을 노래합니다.` · KPI(83 Tracks · 6 Official Artists · 12 Playlists · 9 Genres · 5h 16m) · 「🎧 83곡 전곡 연속듣기」(내부 연속재생 모달) · 「⚔️ 월영 연대기 RPG 플레이」 · 「아티스트 보기 ↓」
+- **01 Official MV Showcase**: **`topnuskin · Чиний Нүд (Your Eyes · 너의 눈빛) Official MV`**(NEW MV · 몽골 [WORLD] 02 · 2단 전체 폭 피처드 카드, w9CkmDZfDYc · 몽골 나이트 힙합 R&B 듀엣 МӨНХ × САРАН · 100% 실제로 움직이는 풀 실사 1080p 68컷 · 94 BPM · 4개 공간(울란바토르 네온 옥상 → 촛불 창가 카페 → 새벽 횡단보도 → 여명 초원 언덕) · 마두금(морин хуур) · 83곡 돌파 · 1:40) · `풍류 (PUNGRYU) · 달빛 주막 (Pungryu Dalbic Jumag) Official MV`(MV · 풍류 5th Single 05, p-KKt9wCiBc · 여성 국악×힙합 듀오 · 100% 실사 1080p 78컷 고속 비트컷 · 130 BPM · 4개 공간(네온 달빛 주막 → 달빛 대청마루 → 홍등 골목 → 황금 안개) · 미드나잇 인디고×앤티크 골드 · 82곡 돌파 · 2:07) · `루나틱 (LUNATIK) · Crimson Crown (붉은 왕관 · BLOOD MOON) Official MV`(MV · 루나틱 3rd Single 03, cuF72rk7z-Y · 5인조 다크 로열 K-POP · 100% 실사 1080p 183컷 고속 비트컷 칼군무 · 138.0 BPM · 4개 공간(붉은 달빛 석조 왕좌 대성당 → 블랙×골드 대리석·깨진 거울 회랑 → 붉은 화염·검은 비 옥상 V자 칼군무 → 파이널 크라운 스테이지) · 81곡 돌파 · 3:30) · **`길터 (GILTEO) · 새벽까지 달려 (Run Till Dawn) Official MV`**(NEW MV · 길터 TRACK 05 · 2단 전체 폭 피처드 카드, 7zFoSCtyFmU · 신인 4인조 퓨전 한복 걸그룹 · 100% 실사 1080p 92컷 비트컷 칼군무 · 135 BPM · 4개 공간(보름달 한옥 대북 마당·컬러 파우더 폭발 무대·등불 벚꽃 돌담길·네온 궁궐 루프탑) · 78곡 돌파 · 2:09) · **`topnuskin · Борооны үнэр (Scent of Rain · 비의 향기) Official MV`**(NEW MV · 몽골 [WORLD] · 2단 전체 폭 피처드 카드, j3EExmot4Lk · 몽골 감성 발라드 · 100% 실제로 움직이는 풀 실사 1080p 106컷 · 70 BPM · 4개 공간(울란바토르 창가 카페·무지개 초원·우산 밤거리·새벽 게르 모닥불) · 마두금(морин хуур) · 78곡 돌파 · 3:51) · `길터 (GILTEO) · 길터의 노래 Official MV`(MV · 길터 TRACK 04, Qe7ESgjHRus · 노을 지는 야외 무대에 쏟아지는 꽃잎과 콘페티 · 두 팔을 높이 든 네 명의 멤버 · 79곡 돌파 · 2:39) · `야월 (YAWOL) · 은빛 눈물 (Silver Tears) Official Anime MV`(MV · 야월 4th Single 04, q9vC2iUbbds · 5인조 조선 판타지 애니 전통 퓨전 · 56컷 2D 셀셰이딩 애니 · 144 BPM · 4개 공간(은빛 누각·은방울 대숲·달빛 연못·은하수 절벽) · 76곡 돌파 · 4:38) · `루나틱 (LUNATIK) · 기억은 묻히지 않아 (ECLIPSE) Official MV`(MV · 루나틱 2nd Single 02 · 2단 전체 폭 피처드 카드, HGlV8H5deLI · 붉은 개기일식 · 124컷 고속 비트컷 · 95.01 BPM · 정면 칼군무 83.1% · 74곡 돌파 · 3:17) · `에일릿 (EILEEN) · 톡, 톡! 에일릿 Official MV`(MV · 에일릿 정규 1집 01번, KmZfwW-spq8 · 121컷 고속 비트컷 · 133.9 BPM UK 개러지 · 4개 공간 · 74곡 돌파 · 3:02) · `길터 (GILTEO) · 다 비켜 Official MV`(MV · 길터 데뷔곡, Irk1_PPCer8 · 보랏빛 네온 링 · 4인조 신인 걸그룹 · 74곡 돌파 · 2:48) · **`길터 (GILTEO) · Watch Me Take The Light Official MV`**(MV · 길터 TRACK 03, TcHOfZzGxSk · 골든 라이트 · 74곡 돌파 · 3:00) · `월영 (WOLYEONG) · 새벽 고속도로 Official MV`(MV · 월영 2집 04, W7TLThWqxDk · 117컷 풀 실사 MV · 162 BPM · 3:40) · `에일릿 (EILEEN) · 앙코르 Official MV`(MV · 에일릿 정규 1집 13번, Ui5EMEVaAP8 · 149컷 고속 비트컷 · 4:10) · `월영 (WOLYEONG) · 검은 파도를 갈라라 Official MV`(MV · 월영 2집 03, cOLr0P4HGpU · 36컷 · 137 BPM · 3:22) · `야월 (YAWOL) · 은하수 아래 연등 Official Anime MV`(MV · 야월 3rd, Cyd6g-gN2Mc · 31컷 2D 애니 MV · 95 BPM · 3:19) · `에일릿 (EILEEN) · 달빛 부채 Official MV (실사)`(MV · 에일릿 정규 1집 07번, -nf56A_qOeM · 138컷 고속 비트컷 · 126.1 BPM · 3:48) · `ХАТАН (KHATAN) · Bi Bol Khatan`(MV · 몽골 [WORLD] 01, cIKeYhZduas) · `TENGER × SARAN · Чи бол миний шөнө (You Are My Night)`(MV · 몽골 [WORLD] 06, CnESX44z6IQ · 68컷 · 98 BPM · 2:16) · `ӨГЛӨӨ (OGLOO) · Хотод үлдсэн мөрөөдөл (Dreams Left in the City)`(MV · 몽골 [WORLD] 07, _7zTFih-ViA · 72컷 풀 실사 MV · 90 BPM · 2:25) · `풍류 (PUNGRYU) · 붉은 실`(MV · 풍류 3rd, H1xrB6irZWA) · `풍류 (PUNGRYU) · 달빛 주문`(MV · 풍류 2nd, A7uRVeuMcmE) · `월영 (WOLYEONG) · 백야의 칼춤`(MV · 월영 2집 02, iofdW8ls6VU) · `풍류 (PUNGRYU) · 달빛 아래 풍류`(DEBUT MV · 풍류 v3 122컷 비트싱크, ps_c9qjdvtU) · `월영 (WOLYEONG) · 붉은 달이 뜬다`(MV · 월영 2집 01, k80uOJmgOjQ) · `야월 · 달빛 아래 강강술래`(HzBV5edGIpo) · `야월 · 피어나라 도깨비밤`(Q5SotdoLibI) · `루나틱 (LUNATIK) · MOONLIGHT APEX`(G426KsHqr5k) · `One More Day`(WORLD BALLAD, fSHhx-9wKwU) · 에일릿 `황금빛 토요일`(qQ2T0LEYIvc) · 월영 `달 아래 검을 뽑아라`(MaoVpoN2wdM) · `첫사랑아 (First Love)`(zoKeFEPDJ_g) 감성 발라드 — 스포트라이트 30카드
 - **02 Artists**: 에일릿(EILEEN) · 월영(WOLYEONG) · 루나틱(LUNATIK) · 야월(YAWOL) · 풍류(PUNGRYU — 여성 국악×힙합 듀오, 멤버 소리·화랑) · **길터(GILTEO — 6번째 정식 팀, 신인 4인조 걸그룹, 「다 비켜」·「Watch Me Take The Light」·「길터의 노래」)** · 달빛 스튜디오 프로필 카드 7장 → 해당 탭 선택 후 음악 아카이브로 이동. 월영 카드에 「⚔️ 월영 연대기 RPG 플레이」 버튼, 길터 카드에 「💜 전용 페이지 보기 →」(gilteo.html) 버튼
-- **03 Music Archive**: **아티스트·장르별 1클릭 필터 탭**(전체 82 · 🌙 발라드 11 · 🎀 에일릿 16 · 🎸 월영 16 · 🌸 야월 4 · 🌑 루나틱 3 · 🪭 풍류 4 · 💜 길터 6 · 🪩 디스코·트로트 3 · ☕ 카페·로파이 1 · 🌍 [WORLD] 15 · 🎬 공식 MV·싱글 31) + 실시간 검색 + 재생목록 배너 + 곡 카드 82장
+- **03 Music Archive**: **아티스트·장르별 1클릭 필터 탭**(전체 83 · 🌙 발라드 11 · 🎀 에일릿 16 · 🎸 월영 16 · 🌸 야월 4 · 🌑 루나틱 3 · 🪭 풍류 4 · 💜 길터 6 · 🪩 디스코·트로트 3 · ☕ 카페·로파이 1 · 🌍 [WORLD] 16 · 🎬 공식 MV·싱글 32) + 실시간 검색 + 재생목록 배너 + 곡 카드 83장
 - **04 달빛 라운지**: 무료 달빛 타로 · 무료 청월 사주 · 🎮 달빛 미니게임 — **⚔️ 월영 연대기 RPG**(https://topnuskin-create.github.io/wolyeong-rpg/) · **🧼 먼지 사냥꾼**(https://topnuskin-create.github.io/dust-hunter/)
 - **05 Collab & Contact**: 브랜드송·로고송 제작 / AI 뮤직비디오 제작 / 채널·음원 협업 + 이메일 복사·메일 보내기
 - **재생 모달**: YouTube IFrame API 연속재생(자동 다음 곡) · ⏮ 이전 · ⏭ 다음 · 🔀 셔플 · 🔁 연속재생 ON/OFF · 모바일 2열 큰 버튼 · iframe `sandbox`(최상위 페이지의 외부 이동 차단)
@@ -33,7 +33,7 @@
 ## 새 MV를 피처드로 올릴 때 (빌더 구조)
 
 - 소스: `work/dalbit_web/{build.py, template.html, raw_items.json}` → `python3 build.py` → `index.html`
-- `raw_items.json`: 곡을 해당 아티스트 배열(예: `pungryu`)과 `all`에 추가 (YouTube 재생목록 `PLayCSSNsKUpk` 82곡과 일치해야 빌드 통과)
+- `raw_items.json`: 곡을 해당 아티스트 배열(예: `pungryu`)과 `all`에 추가 (YouTube 재생목록 `PLayCSSNsKUpk` 83곡과 일치해야 빌드 통과)
 - `build.py`: `PUNGRYU_META` 등 아티스트 메타에 곡 추가 → `SPOTLIGHT` 맨 앞으로 새 MV 항목을 올리고 `featured=True`를 그 카드로 이동(`featured` 카드는 정확히 1개 assert) → 테마 CSS 재사용 가능
 - 필터 탭은 `build.py`의 `TABS`, 곡별 필터 소속은 각 곡의 `cats` 배열(예: 월영 2집 `cats=['rock','rock2','mv']`)로 정합니다.
 
@@ -41,7 +41,7 @@
 
 | 앨범/장르 | 곡 수 | 재생목록 |
 |---|---|---|
-| 전곡 연속듣기 (마스터) | 82 | https://www.youtube.com/playlist?list=PLayCSSNsKUpk |
+| 전곡 연속듣기 (마스터) | 83 | https://www.youtube.com/playlist?list=PLayCSSNsKUpk |
 | 에일릿 (EILEEN) 정규 1집 (13곡 + Official MV 3편) | 16 | https://www.youtube.com/playlist?list=PLIeEbS-Jas8Q |
 | 월영 (WOLYEONG) 1집 (10곡 + Official MV 2편) | 12 | https://www.youtube.com/playlist?list=PLR8lQa_FJbWw |
 | 월영 (WOLYEONG) · 정규 2집 | 4 | https://www.youtube.com/playlist?list=PLZcfl0HJCyFo |
@@ -52,8 +52,8 @@
 | 약 빨고 만든 발라드 1탄 | 11 | https://www.youtube.com/playlist?list=PLY_L2kMxhx8c |
 | 우리의 디스코 밤 · 7080 레트로 디스코 | 2 | https://www.youtube.com/playlist?list=PLCEWxm0IDKSE |
 | ☕ 카페 · 로파이 BGM (Lo-Fi & Cafe) | 1 | https://www.youtube.com/playlist?list=PLJqeVopVNF7w |
-| [WORLD] 글로벌 팝 · English / World Music · 몽골 [WORLD] VOL.1 12곡 + 비의 향기 포함 | 15 | https://www.youtube.com/playlist?list=PLRpvANGsgQE8 |
-| 공식 MV · 싱글 (31편) | 31 | — |
+| [WORLD] 글로벌 팝 · English / World Music · 몽골 [WORLD] VOL.1 12곡 + 비의 향기 + Чиний Нүд 포함 | 16 | https://www.youtube.com/playlist?list=PLRpvANGsgQE8 |
+| 공식 MV · 싱글 (32편) | 32 | — |
 
 > 본 페이지의 음원은 달빛 뮤직 공작소 오리지널 AI 제작 콘텐츠입니다.
 
@@ -88,4 +88,15 @@
 - 재생목록 편입: 풍류 (PUNGRYU) 4곡(`PLBBHgW54yepo`, 커버 `p-KKt9wCiBc`) · `PLayCSSNsKUpk`(전곡 연속듣기) 82곡
 - 5대 SNS 60초 9:16 예고편 공개 — TikTok `@maileceo` · Instagram Reels `@coeceolgil3` · Threads `@coeceolgil3` · X `@tv9898606495203` · Facebook Reels `최철길`
 - 참고: 풍류 4th 「달빛 아래 춤을 춰」(`YLBY6dwGKvo`)는 이 사이트 DATA에 미반영(선행 업로드 취소 이력) — 풍류 유튜브 재생목록은 1st·2nd·3rd·4th·5th 5곡
+- 금지 표기(구 명칭) 0건 유지
+
+---
+
+## 2026-12-30 업데이트 ④ — 몽골 [WORLD] #2 topnuskin 「Чиний Нүд (Your Eyes · 너의 눈빛)」 (83곡 돌파)
+
+- **YouTube**: 달빛 뮤직 공작소 `https://youtu.be/w9CkmDZfDYc` (1:40 · 1920×1080 30fps · 68컷 100% 실제로 움직이는 풀 실사 · 94 BPM · 몽골 나이트 힙합 R&B 듀엣 МӨНХ × САРАН · 4개 공간(울란바토르 네온 옥상 → 촛불 창가 카페 → 새벽 횡단보도 → 여명 초원 언덕) · AI 사용 표시 ON · 소유권 주장 0건)
+- `index.html`: DATA 82→**83곡** · 🌍 [WORLD] 15→**16곡** · 🎬 공식 MV·싱글 31→**32편** · KPI **83 Tracks · 5h 16m** · `83곡 돌파`(17곳) · MV 쇼케이스 최상단 **NEW MV · 몽골 [WORLD] 02** 피처드 카드(`w9CkmDZfDYc`, mv-moon is-featured) — 이전 풍류 5th 피처드 카드는 일반 카드로 전환 · 달빛 스튜디오 아티스트 카드 갱신([WORLD] 16곡 · 대표곡 · 몽골 나이트 힙합 R&B 문구)
+- 재생목록 편입: `PLRpvANGsgQE8`([WORLD] 16곡) · `PLayCSSNsKUpk`(전곡 연속듣기) 83곡
+- 5대 SNS 60초 9:16 예고편 공개 — TikTok `@maileceo` · Instagram Reels `@coeceolgil3` · Threads `@coeceolgil3` · X `@tv9898606495203` · Facebook Reels `최철길`
+- 참고: 풍류 4th 「달빛 아래 춤을 춰」(`YLBY6dwGKvo`)는 이 사이트 DATA에 미반영 유지(별도 건)
 - 금지 표기(구 명칭) 0건 유지
