@@ -136,10 +136,10 @@
   "mn": "▶ Бүх дууг дараалан тоглуулах",
   "ja": "▶ 全曲連続再生"
  },
- "▶ 84곡 전곡 연속듣기": {
-  "en": "▶ Play all 84 tracks",
-  "mn": "▶ Бүх 84 дууг дараалан тоглуулах",
-  "ja": "▶ 全84曲を連続再生"
+ "▶ 85곡 전곡 연속듣기": {
+  "en": "▶ Play all 85 tracks",
+  "mn": "▶ Бүх 85 дууг дараалан тоглуулах",
+  "ja": "▶ 全85曲を連続再生"
  },
  "▶ YouTube에서 열기 ↗": {
   "en": "▶ Open on YouTube ↗",
@@ -446,10 +446,10 @@
   "mn": "Нийт үргэлжлэх хугацаа",
   "ja": "総再生時間"
  },
- "🎧 84곡 전곡 연속듣기": {
-  "en": "🎧 Play all 84 tracks",
-  "mn": "🎧 Бүх 84 дууг дараалан сонсох",
-  "ja": "🎧 全84曲を連続再生"
+ "🎧 85곡 전곡 연속듣기": {
+  "en": "🎧 Play all 85 tracks",
+  "mn": "🎧 Бүх 85 дууг дараалан сонсох",
+  "ja": "🎧 全85曲を連続再生"
  },
  "⚔️ 월영 연대기 RPG 플레이": {
   "en": "⚔️ Play Wolyeong Chronicles RPG",
@@ -461,15 +461,15 @@
   "mn": "Уран бүтээлчдийг үзэх ↓",
   "ja": "アーティストを見る ↓"
  },
- "공식 채널 @dalbitmusic_kr · 12개 재생목록 · 총 재생 시간 약 5시간 18분": {
-  "en": "Official channel @dalbitmusic_kr · 12 playlists · about 5 h 18 min total runtime",
-  "mn": "Албан суваг @dalbitmusic_kr · 12 тоглуулах жагсаалт · нийт хугацаа ойролцоогоор 5 цаг 18 мин",
-  "ja": "公式チャンネル @dalbitmusic_kr・プレイリスト12本・総再生時間 約5時間18分"
+ "공식 채널 @dalbitmusic_kr · 12개 재생목록 · 총 재생 시간 약 5시간 22분": {
+  "en": "Official channel @dalbitmusic_kr · 12 playlists · about 5 h 22 min total runtime",
+  "mn": "Албан суваг @dalbitmusic_kr · 12 тоглуулах жагсаалт · нийт хугацаа ойролцоогоор 5 цаг 22 мин",
+  "ja": "公式チャンネル @dalbitmusic_kr・プレイリスト12本・総再生時間 約5時間22分"
  },
- "100% AI 뮤직비디오 — 실사 시네마틱부터 일본 극장판 애니까지. 카드를 누르면 이 페이지에서 84곡 연속재생으로 바로 이어집니다.": {
-  "en": "100% AI music videos — from live-action cinema to Japanese theatrical anime. Tap a card to jump straight into continuous play of all 84 tracks on this page.",
-  "mn": "100% AI хөгжмийн дүрс бичлэг — бодит киноноос Японы театрын аниме хүртэл. Картыг дарвал энэ хуудсан дээр 84 дууны тасралтгүй тоглолт шууд эхэлнэ.",
-  "ja": "100% AIミュージックビデオ — 実写シネマから日本劇場版アニメまで。カードを押すと、このページで全84曲の連続再生がすぐに始まります。"
+ "100% AI 뮤직비디오 — 실사 시네마틱부터 일본 극장판 애니까지. 카드를 누르면 이 페이지에서 85곡 연속재생으로 바로 이어집니다.": {
+  "en": "100% AI music videos — from live-action cinema to Japanese theatrical anime. Tap a card to jump straight into continuous play of all 85 tracks on this page.",
+  "mn": "100% AI хөгжмийн дүрс бичлэг — бодит киноноос Японы театрын аниме хүртэл. Картыг дарвал энэ хуудсан дээр 85 дууны тасралтгүй тоглолт шууд эхэлнэ.",
+  "ja": "100% AIミュージックビデオ — 実写シネマから日本劇場版アニメまで。カードを押すと、このページで全85曲の連続再生がすぐに始まります。"
  },
  "달빛 뮤직 레이블을 이끄는 공식 아티스트 라인업. 카드를 눌러 각 아티스트의 음악을 바로 들어 보세요.": {
   "en": "The official artist lineup leading the Moonlight Music label. Tap a card to listen to each artist right away.",
@@ -496,10 +496,10 @@
   "mn": "Чосон ордны энх сар, дэнлүү, Канкансуллэ бүжгийн галт цагираг дор цэцэглэдэг 5 охинтой Японы театрын аниме хэв маягийн уламжлалт фьюжн хамтлаг. Дебют дуу «피어나라 도깨비밤»-ээс эхлэн 2-р сингл «달빛 아래 강강술래», 3-р сингл «은하수 아래 연등», 4-р сингл «은빛 눈물 (Silver Tears)» хүртэл 100% хөдөлдөг 2D селл-шэйдинг аниме дүрс бичлэгээр дуулдаг.",
   "ja": "朝鮮の宮殿の満月と灯籠、カンカンスルレの炎の輪の下で咲く女性5人組の日本劇場版アニメ風伝統フュージョングループ。デビュー曲「피어나라 도깨비밤」に続き、2ndシングル「月明かりの下のカンカンスルレ」、3rdシングル「天の川の下の提灯」、4thシングル「銀の涙（Silver Tears）」まで、100%動く2Dセルシェーディングアニメーションのミュージックビデオで歌います。"
  },
- "국악 보컬 소리와 래퍼 화랑이 만난 여성 국악×힙합 듀오. 장구·가야금·태평소 위로 808 랩이 흐르는 데뷔 싱글 「달빛 아래 풍류」로 달빛 뮤직의 5번째 아티스트로 합류했고, 2nd 싱글 「달빛 주문」으로 붉은 달 아래 주문을 걸었고, 3rd 싱글 「붉은 실」로 밤을 하나로 묶었고, 5th 싱글 「달빛 주막」에서는 호박빛·자홍·보랏빛 네온이 흐르는 조선 야간 주막에서 미드나잇 인디고×앤티크 골드 나이트 글램 룩으로 78컷 고속 비트컷을 터뜨렸고, 6th 싱글 「달빛잔 풍류」에서는 딥 플럼 벨벳과 실버 크리스탈 스파클의 달빛 글램 룩으로 달빛 연못 정자·루프탑 한옥 바·네온 대나무 숲·보름달 앙코르 무대를 79컷 고속 비트컷으로 달렸습니다.": {
-  "en": "A female Korean traditional × hip-hop duo where pansori vocalist Sori meets rapper Hwarang. They joined Moonlight Music as its 5th artist with the debut single “Moonlight Pungryu”, where 808 rap flows over janggu, gayageum and taepyeongso. The 2nd single “Moonlight Spell” cast a spell under the red moon, the 3rd single “Red Thread” tied the night into one, the 5th single “Moonlight Tavern” fired 78 rapid beat cuts in a Joseon night tavern glowing with amber, magenta and violet neon in midnight indigo × antique gold night-glam looks, and the 6th single “Dalbitjan Pungryu” raced through 79 rapid beat cuts from a moonlit pond pavilion to a rooftop hanok bar, a neon bamboo forest and a full-moon encore stage in deep plum velvet and silver crystal sparkle.",
-  "mn": "Солонгос уламжлалт дуучин Сори, реппер Хваранг нарын эмэгтэй уламжлалт хөгжим×хип хоп дуэт. Жангү, каягым, тэпёнсо дээр 808 рэп урсдаг дебют сингл «Сарны гэрэл дорх Пүнрү»-гээр Сарны гэрэл мюзикийн 5 дахь уран бүтээлчээр нэгдсэн. 2-р сингл «Сарны шившлэг»-ээр улаан сарны дор шившлэг хийж, 3-р сингл «Улаан утас»-аар шөнийг нэгтгэж, 5-р сингл «Сарны гэрлийн буудал»-аар хүрэн, хүрэн ягаан, ягаан неон гэрэлтсэн Чосон шөнийн буудалд миднайт индиго×антик алт глэм өнгөөр 78 хурдтай бит кадр дэлгэж, 6-р сингл «Dalbitjan Pungryu»-гээр гүн чавга хилэн, мөнгөн болор гялбаатай сарны глэм өнгөөр сарны цөөрмийн халхавч, дээвэр дээрх ханок баар, неон хулсны ой, энх сарны анкор тайзыг 79 хурдтай бит кадраар туулсан.",
-  "ja": "国楽ボーカルのソリとラッパーのファランが出会った女性国楽×ヒップホップデュオ。チャング・カヤグム・テピョンソの上を808ラップが流れるデビューシングル「月明かりの下の風流」で月明かりミュージックの5番目のアーティストとして合流し、2ndシングル「月明かりの呪文」で赤い月の下に呪文をかけ、3rdシングル「赤い糸」で夜をひとつに結び、5thシングル「月明かりの宿」では琥珀色・マゼンタ・紫のネオンが流れる朝鮮の夜の宿でミッドナイトインディゴ×アンティークゴールドのナイトグラムルックにより78カットの高速ビートカットを放ち、6thシングル「月明かりの盃の風流」ではディーププラムベルベットとシルバークリスタルの月光グラムルックで、月明かりの池の亭・ルーフトップ韓屋バー・ネオンの竹林・満月のアンコールステージを79カットの高速ビートカットで駆け抜けました。"
+ "국악 보컬 소리와 래퍼 화랑이 만난 여성 국악×힙합 듀오. 장구·가야금·태평소 위로 808 랩이 흐르는 데뷔 싱글 「달빛 아래 풍류」로 달빛 뮤직의 5번째 아티스트로 합류했고, 2nd 싱글 「달빛 주문」으로 붉은 달 아래 주문을 걸었고, 3rd 싱글 「붉은 실」로 밤을 하나로 묶었고, 5th 싱글 「달빛 주막」에서는 호박빛·자홍·보랏빛 네온이 흐르는 조선 야간 주막에서 미드나잇 인디고×앤티크 골드 나이트 글램 룩으로 78컷 고속 비트컷을 터뜨렸고, 6th 싱글 「달빛잔 풍류」에서는 딥 플럼 벨벳과 실버 크리스탈 스파클의 달빛 글램 룩으로 달빛 연못 정자·루프탑 한옥 바·네온 대나무 숲·보름달 앙코르 무대를 79컷 고속 비트컷으로 달렸습니다. 그리고 특별판 「풍류의 밤」에서는 로열 에메랄드 벨벳×블랙 사틴×샴페인 골드 체인 퓨전 한복 갈라 룩과 에메랄드 렌즈 선글라스로 보름달 대리석 궁전 광장·네온 붉은 실 스테이지·거울 수면 한옥 누각·황금 꽃잎 앙코르 돔을 195컷 벨로시티 에딧과 85개 스피드 램프로 달렸습니다.": {
+  "en": "A female Korean traditional × hip-hop duo where pansori vocalist Sori meets rapper Hwarang. They joined Moonlight Music as its 5th artist with the debut single “Moonlight Pungryu”, where 808 rap flows over janggu, gayageum and taepyeongso. The 2nd single “Moonlight Spell” cast a spell under the red moon, the 3rd single “Red Thread” tied the night into one, the 5th single “Moonlight Tavern” fired 78 rapid beat cuts in a Joseon night tavern glowing with amber, magenta and violet neon in midnight indigo × antique gold night-glam looks, and the 6th single “Dalbitjan Pungryu” raced through 79 rapid beat cuts from a moonlit pond pavilion to a rooftop hanok bar, a neon bamboo forest and a full-moon encore stage in deep plum velvet and silver crystal sparkle. Its Special Edition “Pungryuui Bam (Night of Pungryu)” raced through 195 velocity-edit cuts and 85 speed ramps across a full-moon marble palace plaza, a neon red-thread stage, a mirror-water hanok pavilion and a golden petal encore dome in royal emerald velvet × black satin × champagne gold chain fusion hanbok gala looks.",
+  "mn": "Солонгос уламжлалт дуучин Сори, реппер Хваранг нарын эмэгтэй уламжлалт хөгжим×хип хоп дуэт. Жангү, каягым, тэпёнсо дээр 808 рэп урсдаг дебют сингл «Сарны гэрэл дорх Пүнрү»-гээр Сарны гэрэл мюзикийн 5 дахь уран бүтээлчээр нэгдсэн. 2-р сингл «Сарны шившлэг»-ээр улаан сарны дор шившлэг хийж, 3-р сингл «Улаан утас»-аар шөнийг нэгтгэж, 5-р сингл «Сарны гэрлийн буудал»-аар хүрэн, хүрэн ягаан, ягаан неон гэрэлтсэн Чосон шөнийн буудалд миднайт индиго×антик алт глэм өнгөөр 78 хурдтай бит кадр дэлгэж, 6-р сингл «Dalbitjan Pungryu»-гээр гүн чавга хилэн, мөнгөн болор гялбаатай сарны глэм өнгөөр сарны цөөрмийн халхавч, дээвэр дээрх ханок баар, неон хулсны ой, энх сарны анкор тайзыг 79 хурдтай бит кадраар туулсан. Тусгай хэвлэл «Пүнрёүгийн шөнө»-гээр хатан эрмэлзэл ногоон хилэн×хар сатин×шампань алтан гинжний фьюжн ханбок гала хувцастайгаар тэргэл сарны гантиг ордны талбай, неон улаан утасны тайз, толь усан ханок цамхаг, алтан дэлбээний анкор бөмбөгөрт 195 кадр, 85 хурдны засвараар туулсан.",
+  "ja": "国楽ボーカルのソリとラッパーのファランが出会った女性国楽×ヒップホップデュオ。チャング・カヤグム・テピョンソの上を808ラップが流れるデビューシングル「月明かりの下の風流」で月明かりミュージックの5番目のアーティストとして合流し、2ndシングル「月明かりの呪文」で赤い月の下に呪文をかけ、3rdシングル「赤い糸」で夜をひとつに結び、5thシングル「月明かりの宿」では琥珀色・マゼンタ・紫のネオンが流れる朝鮮の夜の宿でミッドナイトインディゴ×アンティークゴールドのナイトグラムルックにより78カットの高速ビートカットを放ち、6thシングル「月明かりの盃の風流」ではディーププラムベルベットとシルバークリスタルの月光グラムルックで、月明かりの池の亭・ルーフトップ韓屋バー・ネオンの竹林・満月のアンコールステージを79カットの高速ビートカットで駆け抜けました。スペシャルエディション「風流の夜」ではロイヤルエメラルドベルベット×ブラックサテン×シャンパンゴールドチェーンのフュージョン韓服ガラルックで、満月の大理石宮殿広場・ネオンの赤い糸ステージ・鏡の水面の韓屋楼閣・黄金の花びらのアンコールドームを195カットのベロシティ編集と85本のスピードランプで駆け抜けました。"
  },
  "보랏빛 네온 링 위 압도적인 카리스마와 칼군무로 데뷔한 달빛 뮤직 레이블의 6번째 정식 팀, 신인 4인조 걸그룹. 데뷔곡 「다 비켜」 · TRACK 02 「문을 열어」 · TRACK 03 「Watch Me Take The Light」 · TRACK 04 「길터의 노래」 · TRACK 05 「새벽까지 달려 (Run Till Dawn)」에 이어, TRACK 06 「우리의 무대」로 보랏빛 레이저와 불꽃이 쏟아지는 스타디움 아레나와 황금 콘페티 앙코르 무대를 열었습니다.": {
   "en": "The 6th official team of the Moonlight Music label — a rookie four-member girl group that debuted with overwhelming charisma and knife choreography on a violet neon ring. After “Move Over”, TRACK 02 “Open the Door”, TRACK 03 “Watch Me Take The Light”, TRACK 04 “Gilteo's Song” and TRACK 05 “Run Till Dawn”, TRACK 06 “Our Stage” opened a stadium arena pouring violet lasers and fireworks and a golden confetti encore stage.",
@@ -556,10 +556,10 @@
   "mn": "Yawol-ийн 4 дууг сонсох",
   "ja": "YAWOL 4曲を聴く"
  },
- "풍류 5곡 듣기": {
-  "en": "Listen to Pungryu · 5 tracks",
-  "mn": "Pungryu-ийн 5 дууг сонсох",
-  "ja": "PUNGRYU 5曲を聴く"
+ "풍류 6곡 듣기": {
+  "en": "Listen to Pungryu · 6 tracks",
+  "mn": "Pungryu-ийн 6 дууг сонсох",
+  "ja": "PUNGRYU 6曲を聴く"
  },
  "길터 6곡 연속듣기": {
   "en": "Play Gilteo · 6 tracks in a row",
@@ -621,10 +621,10 @@
   "mn": "Сори · Хваран",
   "ja": "ソリ・ファラン"
  },
- "1st 「달빛 아래 풍류」 · 2nd 「달빛 주문」 · 3rd 「붉은 실」 · 5th 「달빛 주막」 · 6th 「달빛잔 풍류」 + Official MV 5편": {
-  "en": "1st “Moonlight Pungryu” · 2nd “Moonlight Spell” · 3rd “Red Thread” · 5th “Moonlight Tavern” · 6th “Dalbitjan Pungryu” + 5 Official MVs",
-  "mn": "1-р «Сарны гэрэл дорх Пүнрү» · 2-р «Сарны шившлэг» · 3-р «Улаан утас» · 5-р «Сарны гэрлийн буудал» · 6-р «Dalbitjan Pungryu» + 5 албан MV",
-  "ja": "1st「月明かりの下の風流」・2nd「月明かりの呪文」・3rd「赤い糸」・5th「月明かりの宿」・6th「月明かりの盃の風流」＋Official MV 5本"
+ "1st 「달빛 아래 풍류」 · 2nd 「달빛 주문」 · 3rd 「붉은 실」 · 5th 「달빛 주막」 · 6th 「달빛잔 풍류」 · 특별판 「풍류의 밤」 + Official MV 6편": {
+  "en": "1st “Moonlight Pungryu” · 2nd “Moonlight Spell” · 3rd “Red Thread” · 5th “Moonlight Tavern” · 6th “Dalbitjan Pungryu” · Special Edition “Pungryuui Bam” + 6 Official MVs",
+  "mn": "1-р «Сарны гэрэл дорх Пүнрү» · 2-р «Сарны шившлэг» · 3-р «Улаан утас» · 5-р «Сарны гэрлийн буудал» · 6-р «Dalbitjan Pungryu» · тусгай хэвлэл «Пүнрёүгийн шөнө» + 6 албан MV",
+  "ja": "1st「月明かりの下の風流」・2nd「月明かりの呪文」・3rd「赤い糸」・5th「月明かりの宿」・6th「月明かりの盃の風流」・スペシャルエディション「風流の夜」＋Official MV 6本"
  },
  "데뷔 싱글 「다 비켜」 · 「문을 열어」 (TRACK 02) · 「Watch Me Take The Light」 (TRACK 03) · 「길터의 노래」 (TRACK 04) · 「새벽까지 달려」 (TRACK 05) · 「우리의 무대」 (TRACK 06) + Official MV 6편": {
   "en": "Debut single “Move Over” · “Open the Door” (TRACK 02) · “Watch Me Take The Light” (TRACK 03) · “Gilteo's Song” (TRACK 04) · “Run Till Dawn” (TRACK 05) · “Our Stage” (TRACK 06) + 6 Official MVs",
@@ -636,10 +636,10 @@
   "mn": "11 баллад + 3 диско · трот + 16 [WORLD] + 1 кафе · лоу-фай",
   "ja": "バラード11曲＋ディスコ・トロット3曲＋[WORLD]16曲＋カフェ・ローファイ1曲"
  },
- "달빛 뮤직 공작소의 84곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 84곡 연속재생 큐로 이어집니다.": {
-  "en": "All 84 tracks of Moonlight Music Studio. Pick a genre or album tab, search in real time, and tap a song to start the continuous play queue.",
-  "mn": "Сарны гэрэл Хөгжмийн Студиогийн бүх 84 дуу. Цомог, төрлийн табууд болон шууд хайлтаар сонгон сонсож, дууг дарвал 84 дууны тасралтгүй тоглолтын дараалал эхэлнэ.",
-  "ja": "月明かりミュージック工房の全84曲。アルバム・ジャンルのタブとリアルタイム検索で選んで聴け、曲を押すと全84曲の連続再生キューにつながります。"
+ "달빛 뮤직 공작소의 85곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 85곡 연속재생 큐로 이어집니다.": {
+  "en": "All 85 tracks of Moonlight Music Studio. Pick a genre or album tab, search in real time, and tap a song to start the continuous play queue.",
+  "mn": "Сарны гэрэл Хөгжмийн Студиогийн бүх 85 дуу. Цомог, төрлийн табууд болон шууд хайлтаар сонгон сонсож, дууг дарвал 85 дууны тасралтгүй тоглолтын дараалал эхэлнэ.",
+  "ja": "月明かりミュージック工房の全85曲。アルバム・ジャンルのタブとリアルタイム検索で選んで聴け、曲を押すと全85曲の連続再生キューにつながります。"
  },
  "곡명 · 장르 검색 (예: 달빛, 야월, 월영, 루나틱, 발라드)": {
   "en": "Search by title or genre (e.g. Moonlight, Yawol, Wolyeong, Lunatik, ballad)",
@@ -946,15 +946,15 @@
   "mn": "Тоос анчин",
   "ja": "ホコリハンター"
  },
- "84곡 · 약 5시간 18분": {
-  "en": "84 tracks · about 5 h 18 min",
-  "mn": "84 дуу · ойролцоогоор 5 цаг 18 мин",
-  "ja": "84曲・約5時間18分"
+ "85곡 · 약 5시간 22분": {
+  "en": "85 tracks · about 5 h 22 min",
+  "mn": "85 дуу · ойролцоогоор 5 цаг 22 мин",
+  "ja": "85曲・約5時間22分"
  },
- "전체 84곡 · 약 5시간 18분": {
-  "en": "All 84 tracks · about 5 h 18 min",
-  "mn": "Бүгд 84 дуу · ойролцоогоор 5 цаг 18 мин",
-  "ja": "全84曲・約5時間18分"
+ "전체 85곡 · 약 5시간 22분": {
+  "en": "All 85 tracks · about 5 h 22 min",
+  "mn": "Бүгд 85 дуу · ойролцоогоор 5 цаг 22 мин",
+  "ja": "全85曲・約5時間22分"
  },
  "달빛 시네마": {
   "en": "Moonlight Cinema",
@@ -1836,10 +1836,10 @@
   "mn": "LUNATIK · DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03",
   "ja": "LUNATIK・DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03"
  },
- "풍류 (PUNGRYU) · 달빛 아래 풍류 & 달빛 주문 & 붉은 실 & 달빛 주막 & 달빛잔 풍류": {
-  "en": "PUNGRYU · Moonlight Pungryu & Moonlight Spell & Red Thread & Moonlight Tavern & Dalbitjan Pungryu",
-  "mn": "PUNGRYU · Moonlight Pungryu & Moonlight Spell & Red Thread & Moonlight Tavern & Dalbitjan Pungryu",
-  "ja": "PUNGRYU・月明かりの下の風流 & 月明かりの呪文 & 赤い糸 & 月明かりの宿 & 月明かりの盃の風流"
+ "풍류 (PUNGRYU) · 달빛 아래 풍류 & 달빛 주문 & 붉은 실 & 달빛 주막 & 달빛잔 풍류 & 풍류의 밤": {
+  "en": "PUNGRYU · Moonlight Pungryu & Moonlight Spell & Red Thread & Moonlight Tavern & Dalbitjan Pungryu & Pungryuui Bam",
+  "mn": "PUNGRYU · Moonlight Pungryu & Moonlight Spell & Red Thread & Moonlight Tavern & Dalbitjan Pungryu & Pungryuui Bam",
+  "ja": "PUNGRYU・月明かりの下の風流 & 月明かりの呪文 & 赤い糸 & 月明かりの宿 & 月明かりの盃の風流 & 風流の夜"
  },
  "길터 (GILTEO) 전곡 모음 · 6곡 연속듣기 (DEBUT SINGLE)": {
   "en": "GILTEO · All tracks, 6 in a row (DEBUT SINGLE)",
@@ -1924,9 +1924,9 @@
   "ja": "エピソードカードを押すとこのページ内ですぐに再生され、同じシリーズの次の話へ自動で続きます。すべての映像は100%オリジナルAI制作コンテンツです。"
  },
  "cin.about.p3": {
-  "en": "Music lives at <b>Moonlight Music Studio</b> (84 tracks), and solo artist theaters are on the <b>WOLYEONG</b> and <b>GILTEO</b> dedicated pages.",
-  "mn": "Хөгжим нь <b>Сарны гэрэл Хөгжмийн Студио</b> (84 дуу), уран бүтээлчдийн бие даасан танхим нь <b>WOLYEONG</b>, <b>GILTEO</b> тусгай хуудсууд дээр байна.",
-  "ja": "音楽は<b>月明かりミュージック工房</b>（全84曲）で、アーティスト単独館は<b>WOLYEONG</b>・<b>GILTEO</b>専用ページでご覧いただけます。"
+  "en": "Music lives at <b>Moonlight Music Studio</b> (85 tracks), and solo artist theaters are on the <b>WOLYEONG</b> and <b>GILTEO</b> dedicated pages.",
+  "mn": "Хөгжим нь <b>Сарны гэрэл Хөгжмийн Студио</b> (85 дуу), уран бүтээлчдийн бие даасан танхим нь <b>WOLYEONG</b>, <b>GILTEO</b> тусгай хуудсууд дээр байна.",
+  "ja": "音楽は<b>月明かりミュージック工房</b>（全85曲）で、アーティスト単独館は<b>WOLYEONG</b>・<b>GILTEO</b>専用ページでご覧いただけます。"
  },
  "wol.heroTagline": {
   "en": "A <b>4-member female rock band</b> singing Joseon fusion heavy rock · stars of ⚔️ Wolyeong Chronicles RPG",
@@ -1971,10 +1971,10 @@
 };
   var __TITLES = {
  "index": {
-  "ko": "달빛 뮤직 공작소 — Official AI Music Label | 에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 84곡",
-  "en": "Moonlight Music Studio — Official AI Music Label | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 84 tracks",
-  "mn": "Сарны гэрэл Хөгжмийн Студио — Албан AI хөгжмийн лэйбл | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 84 дуу",
-  "ja": "月明かりミュージック工房 — Official AI Music Label｜EILEEN・WOLYEONG・LUNATIK・YAWOL・PUNGRYU・GILTEO・全84曲"
+  "ko": "달빛 뮤직 공작소 — Official AI Music Label | 에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 85곡",
+  "en": "Moonlight Music Studio — Official AI Music Label | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 85 tracks",
+  "mn": "Сарны гэрэл Хөгжмийн Студио — Албан AI хөгжмийн лэйбл | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 85 дуу",
+  "ja": "月明かりミュージック工房 — Official AI Music Label｜EILEEN・WOLYEONG・LUNATIK・YAWOL・PUNGRYU・GILTEO・全85曲"
  },
  "cinema": {
   "ko": "🍿 달빛 시네마 — 컨텐츠 공작소 영화·드라마·애니 전용관 | 달빛 뮤직 공작소",
