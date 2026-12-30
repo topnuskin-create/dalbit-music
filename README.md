@@ -131,3 +131,20 @@
 - 기능: 히어로 2슬라이드 스위처(7초 자동 · hover/focus 일시정지 · prefers-reduced-motion 시 해제) · 시리즈 정주행 4카드 · 필터 탭 6개 · 인페이지 시네마 모달(`embed/<ID>?autoplay=1&origin=…&playlist=<시리즈 IDs>` + 회차 칩 + ⏮ 이전/다음 회차 + YouTube에서 보기 + YouTube 재생목록 열기 + Esc/배경 닫기 + `#play=<ID>` 딥링크) · 반응형(1440·390 가로 오버플로 0) · JSON-LD CollectionPage ItemList 32편 · noscript 전체 링크
 - `index.html`: 상단 헤더 내비게이션에 `🎬 시네마`(`cinema.html`) 링크 1개만 추가(기존 diff 4줄 — CSS 3줄 + 링크 1줄). 84곡 돌파·`wolyeong.html`·`gilteo.html` 무수정.
 - 백업: `work/dalbit_web_backup_before_cinema.html` · 빌더: `work/cinema_template.html` + `work/build_cinema.py` · 로컬 헤드리스 QA: `work/cinema_qa/qa_report.json` (콘솔/페이지 에러 0 · 실패 요청 0 · 이미지 38/38 · 모달·필터·딥링크·자동전환 PASS)
+
+---
+
+## 2026-12-30 업데이트 ⑦ — 🌐 KO / EN / MN / JA 다국어 전환 + 해외 SEO 배포
+
+- **공용 모듈 `assets/i18n.js` 신설** (의존성 0, 368개 UI 문자열 KO→EN·MN·JA 사전 + `data-i18n-html` 21개 블록 + 페이지별 `<title>`):
+  - 상단 헤더 우측에 알약형 스위처 **`KO | EN | MN | JA`** 자동 삽입(`.site-header .header-inner` 끝, 폭 1500px 이상은 국기 이모지 포함 · 760px 이하 모바일은 코드만) — `index.html` · `cinema.html` · `wolyeong.html` · `gilteo.html` 4개 페이지 공통.
+  - 언어 결정 순서: `?lang=ko|en|mn|ja` URL 파라미터 → `localStorage('dalbit_lang')` → `navigator.language` 자동 감지(ko*→ko, mn*→mn, ja*→ja, 그 외 외국어→en). 수동 클릭은 저장되어 자동 감지보다 우선.
+  - DOM 텍스트 노드 + `placeholder`/`aria-label`/`title` 속성 치환, `<html lang>`·`document.title` 동기화, `MutationObserver`로 동적 삽입 노드 처리, `window.DalbitI18n.{t, tr, setLang, onChange, lang}` 공개.
+  - 번역 범위: 헤더 내비 · 히어로 카피 · 섹션 제목/설명 · 아티스트 카드(소개글·역할·버튼) · 카테고리/시리즈 필터 탭 · 검색창 · 재생목록 배너 · 라운지 · 협업·문의 · 푸터 · 모달 플레이어 버튼/라벨 · 앨범명·장르 배지·재생목록명 · 극장 히어로 2슬라이드·시리즈 카드·ABOUT·쇼츠 헤더. **곡 원본 제목·영화/에피소드 원제·YouTube ID·커버·84곡 DATA·재생 로직은 그대로 보존.**
+  - CJK/라틴 줄바꿈 보정(`html[data-dl-lang="ja"]` `word-break:normal`, EN/MN `overflow-wrap:break-word`, `.about-grid>*{min-width:0}`)으로 390px 모바일 가로 오버플로 0.
+- **`index.html` 동적 문자열 i18n 연결**: `fmtTotal`·`cardHTML`(재생 버튼·재생 시간·앨범·배지)·`updateBanner`·`render` 결과 수·모달 `mPlaylist`/셔플/연속재생·복사 버튼 상태·검색 히트(번역 배지·앨범 포함이라 영어 검색 "ballad"·"Eileen" 동작). 언어 전환 시 `onChange`로 배너·그리드·모달 라벨 즉시 재렌더.
+- **`cinema.html` 동적 문자열 i18n 연결**: `FILTER_LABEL`·필터 상태 문구·모달 `cmSeries`. `<h1/h2 class="hero-title">`·히어로 설명·정주행/상영중/쇼츠/ABOUT 문단은 `data-i18n-html`.
+- **`wolyeong.html` · `gilteo.html` 가볍게 적용**: 스위처 + 히어로 태그라인/소개·MV 극장·트랙리스트·콘셉트·SNS 섹션 제목/설명·주요 버튼 번역(브랜드 로고·곡 제목 원문 유지).
+- **해외 SEO**: `sitemap.xml`(index.html · cinema.html · wolyeong.html · gilteo.html, `lastmod=2026-12-30`, index/cinema는 `xhtml:link` hreflang 포함) · `robots.txt`(`Allow: /` + Sitemap). `index.html`·`cinema.html` `<head>`에 EN/MN/JA 키워드, `og:locale` + `og:locale:alternate`(en_US·mn_MN·ja_JP), Twitter Card 보강, `hreflang`(ko/en/mn/ja/x-default) 추가.
+- **로컬 헤드리스 크로미움 QA** (`work/i18n_qa/qa_report.json` · 스크린샷 `work/i18n_qa/*.png` 76장): 4페이지 × 4언어 × 1440/390px — 콘솔·페이지 에러 0, 가로 오버플로 0, `index.html` 곡 카드 84개 유지, `cinema.html` 32편(시리즈 15 + 쇼츠 13 + 명작 4) 유지, 언어 스위처 클릭 즉시 전환(새로고침 없음)·URL 파라미터/로컬스토리지/브라우저 언어 감지·모달 라벨 전환 검증. 기존 `work/cinema_qa.py` 회귀도 통과(에러 0).
+- 백업: `work/dalbit_i18n_backup/` (수정 전 index·cinema·wolyeong·gilteo·README·assets) · 사전 원본 `work/i18n_*.py` · 빌드 `python3 work/build_i18n.py` · QA `python3 work/i18n_qa.py`
