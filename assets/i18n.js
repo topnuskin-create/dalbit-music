@@ -136,10 +136,10 @@
   "mn": "▶ Бүх дууг дараалан тоглуулах",
   "ja": "▶ 全曲連続再生"
  },
- "▶ 89곡 전곡 연속듣기": {
-  "en": "▶ Play all 89 tracks",
-  "mn": "▶ Бүх 89 дууг дараалан тоглуулах",
-  "ja": "▶ 全89曲を連続再生"
+ "▶ 90곡 전곡 연속듣기": {
+  "en": "▶ Play all 90 tracks",
+  "mn": "▶ Бүх 90 дууг дараалан тоглуулах",
+  "ja": "▶ 全90曲を連続再生"
  },
  "▶ YouTube에서 열기 ↗": {
   "en": "▶ Open on YouTube ↗",
@@ -446,10 +446,10 @@
   "mn": "Нийт үргэлжлэх хугацаа",
   "ja": "総再生時間"
  },
- "🎧 89곡 전곡 연속듣기": {
-  "en": "🎧 Play all 89 tracks",
-  "mn": "🎧 Бүх 89 дууг дараалан сонсох",
-  "ja": "🎧 全89曲を連続再生"
+ "🎧 90곡 전곡 연속듣기": {
+  "en": "🎧 Play all 90 tracks",
+  "mn": "🎧 Бүх 90 дууг дараалан сонсох",
+  "ja": "🎧 全90曲を連続再生"
  },
  "⚔️ 월영 연대기 RPG 플레이": {
   "en": "⚔️ Play Wolyeong Chronicles RPG",
@@ -461,15 +461,15 @@
   "mn": "Уран бүтээлчдийг үзэх ↓",
   "ja": "アーティストを見る ↓"
  },
- "공식 채널 @dalbitmusic_kr · 12개 재생목록 · 총 재생 시간 약 5시간 37분": {
-  "en": "Official channel @dalbitmusic_kr · 12 playlists · about 5 h 37 min total runtime",
-  "mn": "Албан суваг @dalbitmusic_kr · 12 тоглуулах жагсаалт · нийт хугацаа ойролцоогоор 5 цаг 37 мин",
-  "ja": "公式チャンネル @dalbitmusic_kr・プレイリスト12本・総再生時間 約5時間37分"
+ "공식 채널 @dalbitmusic_kr · 12개 재생목록 · 총 재생 시간 약 5시간 41분": {
+  "en": "Official channel @dalbitmusic_kr · 12 playlists · about 5 h 41 min total runtime",
+  "mn": "Албан суваг @dalbitmusic_kr · 12 тоглуулах жагсаалт · нийт хугацаа ойролцоогоор 5 цаг 41 мин",
+  "ja": "公式チャンネル @dalbitmusic_kr・プレイリスト12本・総再生時間 約5時間41分"
  },
- "100% AI 뮤직비디오 — 실사 시네마틱부터 일본 극장판 애니까지. 카드를 누르면 이 페이지에서 89곡 연속재생으로 바로 이어집니다.": {
-  "en": "100% AI music videos — from live-action cinema to Japanese theatrical anime. Tap a card to jump straight into continuous play of all 89 tracks on this page.",
-  "mn": "100% AI хөгжмийн дүрс бичлэг — бодит киноноос Японы театрын аниме хүртэл. Картыг дарвал энэ хуудсан дээр 89 дууны тасралтгүй тоглолт шууд эхэлнэ.",
-  "ja": "100% AIミュージックビデオ — 実写シネマから日本劇場版アニメまで。カードを押すと、このページで全89曲の連続再生がすぐに始まります。"
+ "100% AI 뮤직비디오 — 실사 시네마틱부터 일본 극장판 애니까지. 카드를 누르면 이 페이지에서 90곡 연속재생으로 바로 이어집니다.": {
+  "en": "100% AI music videos — from live-action cinema to Japanese theatrical anime. Tap a card to jump straight into continuous play of all 90 tracks on this page.",
+  "mn": "100% AI хөгжмийн дүрс бичлэг — бодит киноноос Японы театрын аниме хүртэл. Картыг дарвал энэ хуудсан дээр 90 дууны тасралтгүй тоглолт шууд эхэлнэ.",
+  "ja": "100% AIミュージックビデオ — 実写シネマから日本劇場版アニメまで。カードを押すと、このページで全90曲の連続再生がすぐに始まります。"
  },
  "달빛 뮤직 레이블을 이끄는 공식 아티스트 라인업. 카드를 눌러 각 아티스트의 음악을 바로 들어 보세요.": {
   "en": "The official artist lineup leading the Moonlight Music label. Tap a card to listen to each artist right away.",
@@ -506,10 +506,10 @@
   "mn": "Сарны гэрэл лэйблийн 6 дахь албан ёсны баг, ягаан неон цагираг дээр гайхалтай харизма, хутга бүжгээр дебют хийсэн шинэ 4 гишүүнтэй охидын хамтлаг. «Зам тавь», TRACK 02 «Хаалгыг онгойлго», TRACK 03 «Watch Me Take The Light», TRACK 04 «Гилтеогийн дуу», TRACK 05 «Үүр хүртэл гүй»-н дараа TRACK 06 «Бидний тайз»-аар ягаан лазер, гал ходоодтой цэнгэлдэх талбай, алтан конфетти анкор тайзыг нээсэн. Мөн TRACK 07 «Бидний тайзны галт цэцэг» дуунд алтан·ягаан галт цэцэг асгарах задгай цэнгэлдэх үндсэн тайз, неон галын хонгил, Хан голын галт цэцгийн баржтай усан тайз, аварга конфетти·лазер анкор бөмбөгөрийг 119 бит кадрын хутга бүжгээр туулсан.",
   "ja": "紫のネオンリングの上で圧倒的なカリスマと剣舞でデビューした月明かりミュージック・レーベルの6番目の正式チーム、新人4人組ガールズグループ。デビュー曲「다 비켜（どけ）」・TRACK 02「문을 열어（扉を開けて）」・TRACK 03「Watch Me Take The Light」・TRACK 04「길터의 노래（GILTEOの歌）」・TRACK 05「새벽까지 달려（Run Till Dawn）」に続き、TRACK 06「우리의 무대（私たちのステージ）」で紫のレーザーと炎が降り注ぐスタジアムアリーナと黄金の紙吹雪のアンコールステージを開きました。そしてTRACK 07「우리의 무대 불꽃（私たちのステージの花火）」では、黄金・バイオレットの花火が降り注ぐ野外スタジアムのメインステージ、ネオンファイアトンネルのランウェイ、漢江の花火バージのウォーターステージ、巨大な紙吹雪・レーザーのアンコールドームを119カットのビートカット剣舞で駆け抜けました。"
  },
- "새벽 감성 발라드부터 7080 레트로 디스코·트로트, [WORLD] 글로벌 팝·발라드와 몽골 나이트 힙합 R&B, 카페·로파이 BGM까지. 달빛 뮤직 공작소의 감성 보컬 프로젝트. 그리고 7080 레트로 디스코 #1 「다시 내 곁으로」에서는 미러볼 디스코 홀·네온 롤러장·비 내린 서울 레트로 골목·빈티지 LP 음악살롱을 4인조 레트로 디스코 크루가 146컷 고속 비트컷으로 누빕니다. 이어 7080 레트로 디스코 #2 「다시 너와 춤을 출래」에서는 미러볼 디스코 스테이지·네온 롤러장·서울 레트로 밤시장 거리·달빛 루프탑 댄스플로어를 125컷 고속 비트컷으로 누빕니다.": {
-  "en": "From dawn-lit emotional ballads to 7080 retro disco and trot, [WORLD] global pop and ballads, Mongolian night hip-hop R&B, and café lo-fi BGM. Moonlight Music Studio's emotional vocal project. And in 7080 Retro Disco #1 “Come Back to My Side”, a four-piece retro disco crew races through 146 fast beat cuts across a mirrorball disco hall, a neon roller rink, a rain-soaked retro Seoul alley and a vintage LP music salon. Next, in 7080 Retro Disco #2 “Let's Dance Again”, the crew races through 125 fast beat cuts across a mirrorball disco stage, the neon roller rink, a retro Seoul night market street and a moonlit rooftop dance floor.",
-  "mn": "Үүрийн сэтгэл хөдлөм балладаас 7080 ретро диско, трот, [WORLD] дэлхийн поп, баллад, Монгол шөнийн хип хоп R&B, кафе лоу-фай BGM хүртэл. Сарны гэрэл Хөгжмийн Студиогийн сэтгэл хөдлөлийн дуу хоолойн төсөл. Мөн 7080 ретро диско #1 «Над дэргэд минь буцаж ир»-т 4 гишүүнтэй ретро диско баг толин бөмбөлөгт диско танхим, неон гүйлтийн талбай, бороо шивэрсэн Сөүлийн ретро гудамж, хуучны LP хөгжмийн салоныг 146 кадрын хурдтай зүсэлтээр туулна. Дараа нь 7080 ретро диско #2 «Дахин чамтай бүжихээр»-т толин бөмбөлөгт диско тайз, неон гулсуурын талбай, шөнийн Сөүлийн ретро зах, сартай дээврийн бүжиглэх талбайг 125 кадрын хурдтай зүсэлтээр туулна.",
-  "ja": "夜明けの感動バラードから7080レトロディスコ・トロット、[WORLD]グローバルポップ・バラード、モンゴルのナイトヒップホップR&B、カフェ・ローファイBGMまで。月明かりミュージック工房の感性ボーカルプロジェクト。そして7080レトロディスコ#1「다시 내 곁으로（そばに戻ってきて）」では、ミラーボールのディスコホール・ネオンのローラースケート場・雨のソウルレトロ路地・ヴィンテージLP音楽サロンを4人組レトロディスコクルーが146カットの高速ビートカットで駆け抜けます。続いて7080レトロディスコ#2「다시 너와 춤을 출래（もう一度君と踊りたい）」では、ミラーボールのディスコステージ・ネオンのローラースケート場・ソウル夜市のレトロな通り・月明かりの屋上ダンスフロアを125カットの高速ビートカットで駆け抜けます。"
+ "새벽 감성 발라드부터 7080 레트로 디스코·트로트, [WORLD] 글로벌 팝·발라드와 몽골 나이트 힙합 R&B, 카페·로파이 BGM까지. 달빛 뮤직 공작소의 감성 보컬 프로젝트. 그리고 7080 레트로 디스코 #1 「다시 내 곁으로」에서는 미러볼 디스코 홀·네온 롤러장·비 내린 서울 레트로 골목·빈티지 LP 음악살롱을 4인조 레트로 디스코 크루가 146컷 고속 비트컷으로 누빕니다. 이어 7080 레트로 디스코 #2 「다시 너와 춤을 출래」에서는 미러볼 디스코 스테이지·네온 롤러장·서울 레트로 밤시장 거리·달빛 루프탑 댄스플로어를 125컷 고속 비트컷으로 누빕니다. 이어 7080~80년대 겨울 발라드 「그 겨울 다방 창가 (Geu Gyeol Dabang Changga)」에서는 눈 내리는 다방 창가·LP·진공관 부스·함박눈 골목의 빨간 공중전화·노을 눈덮인 기찻길 테라스를 67컷 시네마틱으로 누빕니다.": {
+  "en": "From dawn-lit emotional ballads to 7080 retro disco and trot, [WORLD] global pop and ballads, Mongolian night hip-hop R&B, and café lo-fi BGM. Moonlight Music Studio's emotional vocal project. And in 7080 Retro Disco #1 “Come Back to My Side”, a four-piece retro disco crew races through 146 fast beat cuts across a mirrorball disco hall, a neon roller rink, a rain-soaked retro Seoul alley and a vintage LP music salon. Next, in 7080 Retro Disco #2 “Let's Dance Again”, the crew races through 125 fast beat cuts across a mirrorball disco stage, the neon roller rink, a retro Seoul night market street and a moonlit rooftop dance floor. Next, in the 7080–80s winter ballad “그 겨울 다방 창가 (The Winter Dabang Window)”, 67 cinematic shots travel through a snowy dabang window, an LP & vacuum-tube booth, a snowy alley with a red phone booth and a sunset railway terrace over snow.",
+  "mn": "Үүрийн сэтгэл хөдлөм балладаас 7080 ретро диско, трот, [WORLD] дэлхийн поп, баллад, Монгол шөнийн хип хоп R&B, кафе лоу-фай BGM хүртэл. Сарны гэрэл Хөгжмийн Студиогийн сэтгэл хөдлөлийн дуу хоолойн төсөл. Мөн 7080 ретро диско #1 «Над дэргэд минь буцаж ир»-т 4 гишүүнтэй ретро диско баг толин бөмбөлөгт диско танхим, неон гүйлтийн талбай, бороо шивэрсэн Сөүлийн ретро гудамж, хуучны LP хөгжмийн салоныг 146 кадрын хурдтай зүсэлтээр туулна. Дараа нь 7080 ретро диско #2 «Дахин чамтай бүжихээр»-т толин бөмбөлөгт диско тайз, неон гулсуурын талбай, шөнийн Сөүлийн ретро зах, сартай дээврийн бүжиглэх талбайг 125 кадрын хурдтай зүсэлтээр туулна. Дараа нь 7080-80-аад оны өвлийн баллад «Тэр өвлийн цайны газрын цонх»-д цас орсон цайны газрын цонх, LP ба вакуум лампын булан, улаан нийтийн утасны лангуутай цаст гудамж, нар жарах төмөр замын дэнжийг 67 кадрын кино дүрсээр туулна.",
+  "ja": "夜明けの感動バラードから7080レトロディスコ・トロット、[WORLD]グローバルポップ・バラード、モンゴルのナイトヒップホップR&B、カフェ・ローファイBGMまで。月明かりミュージック工房の感性ボーカルプロジェクト。そして7080レトロディスコ#1「다시 내 곁으로（そばに戻ってきて）」では、ミラーボールのディスコホール・ネオンのローラースケート場・雨のソウルレトロ路地・ヴィンテージLP音楽サロンを4人組レトロディスコクルーが146カットの高速ビートカットで駆け抜けます。続いて7080レトロディスコ#2「다시 너와 춤을 출래（もう一度君と踊りたい）」では、ミラーボールのディスコステージ・ネオンのローラースケート場・ソウル夜市のレトロな通り・月明かりの屋上ダンスフロアを125カットの高速ビートカットで駆け抜けます。続いて7080〜80年代の冬のバラード「그 겨울 다방 창가（あの冬のダバンの窓辺）」では、雪の降るダバンの窓辺・LPと真空管のブース・赤い公衆電話のある雪の路地・夕焼けの雪の線路テラスを67カットのシネマティックで駆け抜けます。"
  },
  "곡": {
   "en": "Tracks",
@@ -631,15 +631,15 @@
   "mn": "Дебют сингл «Зам тавь» · «Хаалгыг онгойлго» (TRACK 02) · «Watch Me Take The Light» (TRACK 03) · «Гилтеогийн дуу» (TRACK 04) · «Үүр хүртэл гүй» (TRACK 05) · «Бидний тайз» (TRACK 06) · «Бидний тайзны галт цэцэг» (TRACK 07) + 7 албан MV",
   "ja": "デビューシングル「다 비켜」・「문을 열어」（TRACK 02）・「Watch Me Take The Light」（TRACK 03）・「길터의 노래」（TRACK 04）・「새벽까지 달려」（TRACK 05）・「우리의 무대」（TRACK 06）・「우리의 무대 불꽃」（TRACK 07）＋Official MV 7本"
  },
- "발라드 11곡 + 디스코·트로트 5곡 + [WORLD] 16곡 + 카페·로파이 1곡": {
-  "en": "11 ballads + 5 disco · trot + 16 [WORLD] + 1 café · lo-fi",
-  "mn": "11 баллад + 5 диско · трот + 16 [WORLD] + 1 кафе · лоу-фай",
-  "ja": "バラード11曲＋ディスコ・トロット5曲＋[WORLD]16曲＋カフェ・ローファイ1曲"
+ "발라드 12곡 + 디스코·트로트 5곡 + [WORLD] 16곡 + 카페·로파이 1곡": {
+  "en": "12 ballads + 5 disco · trot + 16 [WORLD] + 1 café · lo-fi",
+  "mn": "12 баллад + 5 диско · трот + 16 [WORLD] + 1 кафе · лоу-фай",
+  "ja": "バラード12曲＋ディスコ・トロット5曲＋[WORLD]16曲＋カフェ・ローファイ1曲"
  },
- "달빛 뮤직 공작소의 89곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 89곡 연속재생 큐로 이어집니다.": {
-  "en": "All 89 tracks of Moonlight Music Studio. Pick a genre or album tab, search in real time, and tap a song to start the continuous play queue.",
-  "mn": "Сарны гэрэл Хөгжмийн Студиогийн бүх 89 дуу. Цомог, төрлийн табууд болон шууд хайлтаар сонгон сонсож, дууг дарвал 89 дууны тасралтгүй тоглолтын дараалал эхэлнэ.",
-  "ja": "月明かりミュージック工房の全89曲。アルバム・ジャンルのタブとリアルタイム検索で選んで聴け、曲を押すと全89曲の連続再生キューにつながります。"
+ "달빛 뮤직 공작소의 90곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 90곡 연속재생 큐로 이어집니다.": {
+  "en": "All 90 tracks of Moonlight Music Studio. Pick a genre or album tab, search in real time, and tap a song to start the continuous play queue.",
+  "mn": "Сарны гэрэл Хөгжмийн Студиогийн бүх 90 дуу. Цомог, төрлийн табууд болон шууд хайлтаар сонгон сонсож, дууг дарвал 90 дууны тасралтгүй тоглолтын дараалал эхэлнэ.",
+  "ja": "月明かりミュージック工房の全90曲。アルバム・ジャンルのタブとリアルタイム検索で選んで聴け、曲を押すと全90曲の連続再生キューにつながります。"
  },
  "곡명 · 장르 검색 (예: 달빛, 야월, 월영, 루나틱, 발라드)": {
   "en": "Search by title or genre (e.g. Moonlight, Yawol, Wolyeong, Lunatik, ballad)",
@@ -946,15 +946,15 @@
   "mn": "Тоос анчин",
   "ja": "ホコリハンター"
  },
- "89곡 · 약 5시간 37분": {
-  "en": "89 tracks · about 5 h 37 min",
-  "mn": "89 дуу · ойролцоогоор 5 цаг 37 мин",
-  "ja": "89曲・約5時間37分"
+ "90곡 · 약 5시간 41분": {
+  "en": "90 tracks · about 5 h 41 min",
+  "mn": "90 дуу · ойролцоогоор 5 цаг 41 мин",
+  "ja": "90曲・約5時間41分"
  },
- "전체 89곡 · 약 5시간 37분": {
-  "en": "All 89 tracks · about 5 h 37 min",
-  "mn": "Бүгд 89 дуу · ойролцоогоор 5 цаг 37 мин",
-  "ja": "全89曲・約5時間37分"
+ "전체 90곡 · 약 5시간 41분": {
+  "en": "All 90 tracks · about 5 h 41 min",
+  "mn": "Бүгд 90 дуу · ойролцоогоор 5 цаг 41 мин",
+  "ja": "全90曲・約5時間41分"
  },
  "달빛 시네마": {
   "en": "Moonlight Cinema",
@@ -1806,10 +1806,15 @@
   "mn": "Lo-Fi · 30 мин",
   "ja": "Lo-Fi・30分"
  },
- "약 빨고 만든 발라드 1탄 · 감성 명곡 11선": {
-  "en": "Ballad Vol.1 · 11 Emotional Classics",
-  "mn": "Баллад 1-р цомог · Сэтгэлд хүрсэн 11 дуу",
-  "ja": "バラード第1弾・感動の名曲11選"
+ "7080 겨울 발라드 · 그 겨울 다방 창가": {
+  "en": "7080 Winter Ballad · The Winter Dabang Window",
+  "mn": "7080 өвлийн баллад · Тэр өвлийн цайны газрын цонх",
+  "ja": "7080冬のバラード・あの冬のダバンの窓辺"
+ },
+ "약 빨고 만든 발라드 1탄 · 감성 명곡 12선": {
+  "en": "Ballad Vol.1 · 12 Emotional Classics",
+  "mn": "Баллад 1-р цомог · Сэтгэлд хүрсэн 12 дуу",
+  "ja": "バラード第1弾・感動の名曲12選"
  },
  "에일릿 (EILEEN) 정규 1집 · K-POP 걸그룹 16곡": {
   "en": "EILEEN 1st Studio Album · 16 K-POP tracks",
@@ -1924,9 +1929,9 @@
   "ja": "エピソードカードを押すとこのページ内ですぐに再生され、同じシリーズの次の話へ自動で続きます。すべての映像は100%オリジナルAI制作コンテンツです。"
  },
  "cin.about.p3": {
-  "en": "Music lives at <b>Moonlight Music Studio</b> (89 tracks), and solo artist theaters are on the <b>WOLYEONG</b> and <b>GILTEO</b> dedicated pages.",
-  "mn": "Хөгжим нь <b>Сарны гэрэл Хөгжмийн Студио</b> (89 дуу), уран бүтээлчдийн бие даасан танхим нь <b>WOLYEONG</b>, <b>GILTEO</b> тусгай хуудсууд дээр байна.",
-  "ja": "音楽は<b>月明かりミュージック工房</b>（全89曲）で、アーティスト単独館は<b>WOLYEONG</b>・<b>GILTEO</b>専用ページでご覧いただけます。"
+  "en": "Music lives at <b>Moonlight Music Studio</b> (90 tracks), and solo artist theaters are on the <b>WOLYEONG</b> and <b>GILTEO</b> dedicated pages.",
+  "mn": "Хөгжим нь <b>Сарны гэрэл Хөгжмийн Студио</b> (90 дуу), уран бүтээлчдийн бие даасан танхим нь <b>WOLYEONG</b>, <b>GILTEO</b> тусгай хуудсууд дээр байна.",
+  "ja": "音楽は<b>月明かりミュージック工房</b>（全90曲）で、アーティスト単独館は<b>WOLYEONG</b>・<b>GILTEO</b>専用ページでご覧いただけます。"
  },
  "wol.heroTagline": {
   "en": "A <b>4-member female rock band</b> singing Joseon fusion heavy rock · stars of ⚔️ Wolyeong Chronicles RPG",
@@ -1971,10 +1976,10 @@
 };
   var __TITLES = {
  "index": {
-  "ko": "달빛 뮤직 공작소 — Official AI Music Label | 에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 89곡",
-  "en": "Moonlight Music Studio — Official AI Music Label | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 89 tracks",
-  "mn": "Сарны гэрэл Хөгжмийн Студио — Албан AI хөгжмийн лэйбл | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 89 дуу",
-  "ja": "月明かりミュージック工房 — Official AI Music Label｜EILEEN・WOLYEONG・LUNATIK・YAWOL・PUNGRYU・GILTEO・全89曲"
+  "ko": "달빛 뮤직 공작소 — Official AI Music Label | 에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 90곡",
+  "en": "Moonlight Music Studio — Official AI Music Label | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 90 tracks",
+  "mn": "Сарны гэрэл Хөгжмийн Студио — Албан AI хөгжмийн лэйбл | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 90 дуу",
+  "ja": "月明かりミュージック工房 — Official AI Music Label｜EILEEN・WOLYEONG・LUNATIK・YAWOL・PUNGRYU・GILTEO・全90曲"
  },
  "cinema": {
   "ko": "🍿 달빛 시네마 — 컨텐츠 공작소 영화·드라마·애니 전용관 | 달빛 뮤직 공작소",

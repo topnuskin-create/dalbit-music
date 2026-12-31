@@ -1,6 +1,6 @@
 # 달빛 뮤직 공작소 — Official AI Music Label
 
-**Moonlight Music Studio · @dalbitmusic_kr** 의 공식 AI 뮤직 레이블 웹사이트입니다. 89곡 전곡과 12개 재생목록, 공식 MV·싱글 38편, 아티스트(에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 달빛 스튜디오), 무료 달빛 타로·청월 사주, 미니게임(⚔️ 월영 연대기 RPG · 🧼 먼지 사냥꾼), 협업 문의를 한곳에 담았습니다.
+**Moonlight Music Studio · @dalbitmusic_kr** 의 공식 AI 뮤직 레이블 웹사이트입니다. 90곡 전곡과 12개 재생목록, 공식 MV·싱글 39편, 아티스트(에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 달빛 스튜디오), 무료 달빛 타로·청월 사주, 미니게임(⚔️ 월영 연대기 RPG · 🧼 먼지 사냥꾼), 협업 문의를 한곳에 담았습니다.
 
 - **라이브 주소**: https://topnuskin-create.github.io/dalbit-music/
 - **YouTube 채널**: https://www.youtube.com/@dalbitmusic_kr
@@ -26,10 +26,10 @@
 - `cinema.html` — 🍿 **달빛 시네마 (DALBIT CINEMA) — 컨텐츠 공작소 영화·드라마·애니 전용관** (https://topnuskin-create.github.io/dalbit-music/cinema.html): 다크 IMAX/시네마 테마(#06070c · 골드 #f5c451 · 크림슨 #e0313f · 아이스 #6fd3ff), 《붉은 제등과 검은 달》·《철갑: 평양 04시》 2슬라이드 히어로 스위처(7초 자동 · ▶ 바로보기 · ▶ 붉은 제등 정주행 바로보기 · ▶ 철갑 1~5부 정주행), 시리즈 정주행 4카드, 시리즈 필터 탭(전체 28 · 붉은 제등 2 · 철갑 7 · 38선 5 · 서울 히어로즈 1 · 쇼츠 13), 에피소드 15편 + 9:16 쇼츠 13편 + 명작 극장 4편 = 32편, 인페이지 시네마 모달 플레이어(embed/<ID>?autoplay=1&origin=…&playlist=<시리즈 IDs> 연속재생 · 회차 칩 · ⏮ 이전/다음 회차 · ▶ YouTube에서 보기 · YouTube 재생목록 열기 · Esc/배경 닫기 · #play=<ID> 딥링크), `← 달빛 뮤직 홈으로`(index.html) 복귀 링크, 이 페이지 링크 복사
 - `assets/cinema_hero_redlantern.jpg` · `cinema_hero_ironclad.jpg` · `cinema_series_signal38.jpg` · `cinema_series_seoulheroes.jpg` — 달빛 시네마 히어로·시리즈 커버 (1344×756 key art · 영상 프레임)
 - **Sticky 헤더 내비게이션**: MV관 · 아티스트 · 음악 · 라운지 · 협업·문의 · ⚔️ 월영 RPG ↗ · YouTube ↗ (스크롤 섹션 하이라이트)
-- **히어로**: `밤의 빛으로, 오늘의 마음을 노래합니다.` · KPI(89 Tracks · 6 Official Artists · 12 Playlists · 9 Genres · 5h 37m) · 「🎧 89곡 전곡 연속듣기」(내부 연속재생 모달) · 「⚔️ 월영 연대기 RPG 플레이」 · 「아티스트 보기 ↓」
-- **01 Official MV Showcase**: **`달빛 스튜디오 · 다시 너와 춤을 출래 (Let's Dance Again) Official MV`**(NEW MV · 7080 레트로 디스코 #2 · 2단 전체 폭 피처드 카드, aZ0QI3hcIL0 · 4인조 레트로 디스코 크루 · 100% 실사 1080p 125컷 고속 비트컷 · 137.0 BPM · 4개 공간(미러볼 디스코 스테이지 → 네온 롤러장 → 서울 레트로 밤시장 거리 → 달빛 루프탑 댄스플로어) · 89곡 돌파 · 3:36) — 이전 7080 레트로 디스코 #1(`aercpplsHAs`)은 일반 카드, 몽골 [WORLD](`j3EExmot4Lk`) 피처드 유지. 아래에 최신 MV 카드 그리드.
+- **히어로**: `밤의 빛으로, 오늘의 마음을 노래합니다.` · KPI(90 Tracks · 6 Official Artists · 12 Playlists · 9 Genres · 5h 41m) · 「🎧 90곡 전곡 연속듣기」(내부 연속재생 모달) · 「⚔️ 월영 연대기 RPG 플레이」 · 「아티스트 보기 ↓」
+- **01 Official MV Showcase**: **`달빛 스튜디오 · 그 겨울 다방 창가 (Geu Gyeol Dabang Changga) Official MV`**(NEW MV · 7080 겨울 발라드 · 2단 전체 폭 피처드 카드, uMioOwWtKH4 · 100% 실사 1080p 67컷 시네마틱 · 130 BPM · 4개 공간(눈 내리는 다방 창가 → LP·진공관 부스 → 함박눈 골목·빨간 공중전화 → 노을 눈덮인 기찻길 테라스) · 90곡 돌파 · 4:39) — 이전 7080 레트로 디스코 #2(`aZ0QI3hcIL0`)는 일반 카드, 몽골 [WORLD](`j3EExmot4Lk`) 피처드 유지. 아래에 최신 MV 카드 그리드.
 - **02 Artists**: 에일릿(EILEEN) · 월영(WOLYEONG) · 루나틱(LUNATIK) · 야월(YAWOL) · 풍류(PUNGRYU — 여성 국악×힙합 듀오, 멤버 소리·화랑) · **길터(GILTEO — 6번째 정식 팀, 신인 4인조 걸그룹, 「다 비켜」·「Watch Me Take The Light」·「길터의 노래」)** · 달빛 스튜디오 프로필 카드 7장 → 해당 탭 선택 후 음악 아카이브로 이동. 월영 카드에 「🌙 ▶ 월영 16곡 연속듣기 →」(wolyeong.html) · 「⚔️ 월영 연대기 RPG 플레이」 버튼, 길터 카드에 「💜 전용 페이지 보기 →」(gilteo.html) 버튼
-- **03 Music Archive**: **아티스트·장르별 1클릭 필터 탭**(전체 85 · 🌙 발라드 11 · 🎀 에일릿 16 · 🎸 월영 16 · 🌸 야월 4 · 🌑 루나틱 3 · 🪭 풍류 6 · 💜 길터 6 · 🪩 디스코·트로트 3 · ☕ 카페·로파이 1 · 🌍 [WORLD] 16 · 🎬 공식 MV·싱글 34) + 실시간 검색 + 재생목록 배너 + 곡 카드 85장
+- **03 Music Archive**: **아티스트·장르별 1클릭 필터 탭**(전체 90 · 🌙 발라드 12 · 🎀 에일릿 16 · 🎸 월영 16 · 🌸 야월 4 · 🌑 루나틱 3 · 🪭 풍류 7 · 💜 길터 7 · 🪩 디스코·트로트 5 · ☕ 카페·로파이 1 · 🌍 [WORLD] 16 · 🎬 공식 MV·싱글 39) + 실시간 검색 + 재생목록 배너 + 곡 카드 90장
 - **04 달빛 라운지**: 무료 달빛 타로 · 무료 청월 사주 · 🎮 달빛 미니게임 — **⚔️ 월영 연대기 RPG**(https://topnuskin-create.github.io/wolyeong-rpg/) · **🧼 먼지 사냥꾼**(https://topnuskin-create.github.io/dust-hunter/)
 - **05 Collab & Contact**: 브랜드송·로고송 제작 / AI 뮤직비디오 제작 / 채널·음원 협업 + 이메일 복사·메일 보내기
 - **재생 모달**: YouTube IFrame API 연속재생(자동 다음 곡) · ⏮ 이전 · ⏭ 다음 · 🔀 셔플 · 🔁 연속재생 ON/OFF · 모바일 2열 큰 버튼 · iframe `sandbox`(최상위 페이지의 외부 이동 차단)
@@ -175,6 +175,18 @@
 - 백업: `work/dalbit_web_backup_85_before_86/` · 스크립트 `work/update_dalbit_86_gilteo07.py` · `work/update_gilteo_track07.py`
 - 로컬 헤드리스 QA (`work/qa_86/qa_report.json`): KO/EN/MN/JA 4언어 콘솔·페이지 에러 0 · 곡 카드 86 · MV 카드 35 · 탭 전체 86 / 길터 7 / MV 35 · 길터 탭 7곡 · 가로 오버플로 0
 
+
+---
+
+## 2026-12-31 업데이트 ⑬ — ☕❄️ 7080 겨울 발라드 「그 겨울 다방 창가 (Geu Gyeol Dabang Changga)」 (90곡 돌파)
+
+- **YouTube**: 달빛 뮤직 공작소 `https://youtu.be/uMioOwWtKH4` (4:39 · 1920×1080 30fps HQ · 67컷 시네마틱 · 130 BPM · 4개 공간(A 눈 내리는 다방 창가 → B LP·진공관 부스 → C 함박눈 골목·빨간 공중전화 → D 노을 눈덮인 기찻길 테라스) · −14.0 LUFS · AI 사용 표시 ON · 소유권 주장 0건 · 전체 공개)
+- `index.html`: DATA 89→**90곡** · 🌙 발라드 11→**12곡** · 🎬 공식 MV·싱글 38→**39편** · KPI **90 Tracks · 5h 41m**(+279 s = 20,475 s = 5h 41m 15s) · `90곡 돌파`(24곳) · MV 쇼케이스 최상단 **NEW MV · 7080 겨울 발라드** 피처드 카드(`uMioOwWtKH4`, `mv-blue is-featured`) — 이전 7080 레트로 디스코 #2(`aZ0QI3hcIL0`) 피처드 카드는 일반 카드로 전환(몽골 [WORLD] `j3EExmot4Lk` 피처드는 유지) · 달빛 스튜디오 아티스트 카드 갱신(소개 문장 · 곡 목록 「발라드 12곡」 · 대표곡 1순위 그 겨울 다방 창가)
+- `assets/i18n.js`: 89→90(34곳, 영화 '2087' 4곳 유지) · 총 재생 시간 5시간 37분→5시간 41분(KO/EN/MN/JA) · 바뀐 KO 키 동시 갱신(달빛 스튜디오 소개글·곡 목록·재생목록명 12선) + 겨울 발라드 소개 문장 4개 언어 추가 + 새 앨범명 「7080 겨울 발라드 · 그 겨울 다방 창가」 4개 언어 등록
+- 재생목록 편입: 약 빨고 만든 발라드 1탄 `PLY_L2kMxhx8c` 12곡(감성 명곡 10 → 12선) · `PLayCSSNsKUpk`(전곡 연속듣기) 90곡
+- `sitemap.xml`·`wolyeong.html`·`gilteo.html`·`cinema.html` 무수정 · 아일린 0건
+- 백업: `work/dalbit_web_backup_89_before_90/` · 스크립트 `work/update_dalbit_90_dabang.py`
+- 로컬 헤드리스 QA (`work/qa_90/qa_report.json`): KO/EN/MN/JA 4언어 콘솔·페이지 에러 0 · 곡 카드 90 · MV 카드 39 · 탭 전체 90 / 발라드 12 / MV 39 · 발라드 탭 12곡 · 가로 오버플로 0
 
 ---
 
