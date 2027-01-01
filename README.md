@@ -27,7 +27,7 @@
 - `assets/cinema_hero_redlantern.jpg` · `cinema_hero_ironclad.jpg` · `cinema_series_signal38.jpg` · `cinema_series_seoulheroes.jpg` — 달빛 시네마 히어로·시리즈 커버 (1344×756 key art · 영상 프레임)
 - **Sticky 헤더 내비게이션**: MV관 · 아티스트 · 음악 · 라운지 · 협업·문의 · ⚔️ 월영 RPG ↗ · YouTube ↗ (스크롤 섹션 하이라이트)
 - **히어로**: `밤의 빛으로, 오늘의 마음을 노래합니다.` · 소개 문구 1순위 풍류(PUNGRYU) · KPI(91 Tracks · 6 Official Artists · 12 Playlists · 9 Genres · 5h 45m) · 「🎧 91곡 전곡 연속듣기」(내부 연속재생 모달) · 「⚔️ 월영 연대기 RPG 플레이」 · 「아티스트 보기 ↓」
-- **01 Official MV Showcase**: **`달빛 스튜디오 · 미러볼 아래서 (Under the Mirrorball) Official MV`**(NEW MV · 7080 레트로 디스코 #3 · 2단 전체 폭 피처드 카드, 3VqyiEkftb8 · 4인조 레트로 디스코 크루 · 100% 실사 1080p 129컷 고속 비트컷 · 126.0 BPM · 4개 공간(1978 서울 호텔 볼룸 → 크롬·글래스 네온 브라스 무대 → 한강 야경 크루즈 오픈 데크 → 아날로그 신디사이저 백스테이지 라운지) · 91곡 돌파 · 3:44) — 이전 7080 겨울 발라드(`uMioOwWtKH4`)·디스코 #2(`aZ0QI3hcIL0`)는 일반 카드, 몽골 [WORLD](`j3EExmot4Lk`) 피처드 유지.
+- **01 Official MV Showcase**: **`풍류 (PUNGRYU) · 달빛 아래 풍류 (Moonlight Rhythm) Official MV`**(MAIN MV · 풍류 1집 타이틀 · 2단 전체 폭 대표 피처드 카드, `ps_c9qjdvtU` · 여성 국악×힙합 듀오 · 데뷔 싱글 01 · 100% 실사 1080p 122컷 비트싱크 리마스터 v3 공개본 · 2:37) — 이전 최상단 피처드 7080 레트로 디스코 #3(`3VqyiEkftb8`)는 일반 카드(MV · 7080 레트로 디스코 #3)로 강등, 몽골 [WORLD](`j3EExmot4Lk`) 피처드 유지.
 - **02 Artists**: **풍류(PUNGRYU — 여성 국악×힙합 듀오, 멤버 소리·화랑, 1순위 좌상단)** · 에일릿(EILEEN) · 월영(WOLYEONG) · 루나틱(LUNATIK) · 야월(YAWOL) · **길터(GILTEO — 6번째 정식 팀, 신인 4인조 걸그룹, 「다 비켜」·「Watch Me Take The Light」·「길터의 노래」)** · 달빛 스튜디오 프로필 카드 7장 → 해당 탭 선택 후 음악 아카이브로 이동. 월영 카드에 「🌙 ▶ 월영 16곡 연속듣기 →」(wolyeong.html) · 「⚔️ 월영 연대기 RPG 플레이」 버튼, 길터 카드에 「💜 전용 페이지 보기 →」(gilteo.html) 버튼
 - **03 Music Archive**: **아티스트·장르별 1클릭 필터 탭**(전체 91 · 🪭 풍류 7 · 🌙 발라드 12 · 🎀 에일릿 16 · 🎸 월영 16 · 🌸 야월 4 · 🌑 루나틱 3 · 💜 길터 7 · 🪩 디스코·트로트 6 · ☕ 카페·로파이 1 · 🌍 [WORLD] 16 · 🎬 공식 MV·싱글 40) + 실시간 검색 + 재생목록 배너 + 곡 카드 91장
 - **04 달빛 라운지**: 무료 달빛 타로 · 무료 청월 사주 · 🎮 달빛 미니게임 — **⚔️ 월영 연대기 RPG**(https://topnuskin-create.github.io/wolyeong-rpg/) · **🧼 먼지 사냥꾼**(https://topnuskin-create.github.io/dust-hunter/)
@@ -61,6 +61,18 @@
 | 공식 MV · 싱글 (40편) | 40 | — |
 
 > 본 페이지의 음원은 달빛 뮤직 공작소 오리지널 AI 제작 콘텐츠입니다.
+
+---
+
+## 2027-01-01 업데이트 ⑯ — ✨ 메인 대표 영상 교체: 🪭 풍류 (PUNGRYU) 1집 타이틀곡 「달빛 아래 풍류 (Moonlight Rhythm)」 v3 공개본 (91곡 유지)
+
+- 요청: 철길님 "대펴영상도 바꿔볼까?" (2027-01-01 12:11 KST) → 웹사이트 메인 대표 영상(최상단 피처드 MV 카드)을 풍류 1집 타이틀곡 v3 공개본으로 교체
+- **YouTube**: `https://youtu.be/ps_c9qjdvtU` (2:37 · 1920×1080 30fps · 122컷 비트싱크 리마스터 v3 공개본 · 전체 공개) — 비공개 구버전 `WyAS9sg4xKY`·`H00ChqXm1FA` 미사용
+- `index.html`: MV 쇼케이스(`#mvSpot`) **최상단 대표 피처드 카드**를 `ps_c9qjdvtU`(`mv-amber is-featured`)로 교체 — 배지 `MAIN MV · 풍류 1집 타이틀`, kicker `Official Music Video · MAIN`, 제목 `풍류 (PUNGRYU) · 달빛 아래 풍류 (Moonlight Rhythm) Official MV`, 부제 `풍류 (PUNGRYU) 1집 타이틀곡 · 여성 국악×힙합 듀오 · 데뷔 싱글 01 · 100% 실사 1080p 122컷 비트싱크 리마스터 (v3 공개본) · 2:37` · 기존에 일반 카드였던 같은 곡 카드는 최상단으로 이동(중복 0, MV 카드 40장 유지)
+- 이전 최상단 피처드 `3VqyiEkftb8`(미러볼 아래서)은 일반 카드로 강등(배지 `MV · 7080 레트로 디스코 #3`, kicker `Official Music Video`) · 몽골 [WORLD] 피처드 `j3EExmot4Lk` 유지
+- DATA 91곡 · KPI 91 Tracks · 5h 45m · 공식 MV·싱글 40편 · 재생목록 · 아티스트 카드 · 풍류 1순위 배치 · 4개 언어(KO/EN/MN/JA, `assets/i18n.js` 히어로 소개 문구 풍류 1순위 포함) 무수정
+- `wolyeong.html`·`gilteo.html`·`cinema.html`·`sitemap.xml` 무수정 · 아일린 0건
+- 백업: `work/dalbit_web_backup_91_before_mainmv/` · 스크립트 `work/update_dalbit_mainmv_pungryu.py` · 로컬 헤드리스 QA `work/qa_mainmv/`
 
 ---
 
