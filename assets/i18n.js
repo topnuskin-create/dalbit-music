@@ -136,10 +136,10 @@
   "mn": "▶ Бүх дууг дараалан тоглуулах",
   "ja": "▶ 全曲連続再生"
  },
- "▶ 92곡 전곡 연속듣기": {
-  "en": "▶ Play all 92 tracks",
-  "mn": "▶ Бүх 92 дууг дараалан тоглуулах",
-  "ja": "▶ 全92曲を連続再生"
+ "▶ 93곡 전곡 연속듣기": {
+  "en": "▶ Play all 93 tracks",
+  "mn": "▶ Бүх 93 дууг дараалан тоглуулах",
+  "ja": "▶ 全93曲を連続再生"
  },
  "▶ YouTube에서 열기 ↗": {
   "en": "▶ Open on YouTube ↗",
@@ -446,10 +446,10 @@
   "mn": "Нийт үргэлжлэх хугацаа",
   "ja": "総再生時間"
  },
- "🎧 92곡 전곡 연속듣기": {
-  "en": "🎧 Play all 92 tracks",
-  "mn": "🎧 Бүх 92 дууг дараалан сонсох",
-  "ja": "🎧 全92曲を連続再生"
+ "🎧 93곡 전곡 연속듣기": {
+  "en": "🎧 Play all 93 tracks",
+  "mn": "🎧 Бүх 93 дууг дараалан сонсох",
+  "ja": "🎧 全93曲を連続再生"
  },
  "⚔️ 월영 연대기 RPG 플레이": {
   "en": "⚔️ Play Wolyeong Chronicles RPG",
@@ -461,15 +461,15 @@
   "mn": "Уран бүтээлчдийг үзэх ↓",
   "ja": "アーティストを見る ↓"
  },
- "공식 채널 @dalbitmusic_kr · 12개 재생목록 · 총 재생 시간 약 5시간 50분": {
-  "en": "Official channel @dalbitmusic_kr · 12 playlists · about 5 h 50 min total runtime",
-  "mn": "Албан суваг @dalbitmusic_kr · 12 тоглуулах жагсаалт · нийт хугацаа ойролцоогоор 5 цаг 50 мин",
-  "ja": "公式チャンネル @dalbitmusic_kr・プレイリスト12本・総再生時間 約5時間50分"
+ "공식 채널 @dalbitmusic_kr · 12개 재생목록 · 총 재생 시간 약 5시간 53분": {
+  "en": "Official channel @dalbitmusic_kr · 12 playlists · about 5 h 53 min total runtime",
+  "mn": "Албан суваг @dalbitmusic_kr · 12 тоглуулах жагсаалт · нийт хугацаа ойролцоогоор 5 цаг 53 мин",
+  "ja": "公式チャンネル @dalbitmusic_kr・プレイリスト12本・総再生時間 約5時間53分"
  },
- "100% AI 뮤직비디오 — 실사 시네마틱부터 일본 극장판 애니까지. 카드를 누르면 이 페이지에서 92곡 연속재생으로 바로 이어집니다.": {
-  "en": "100% AI music videos — from live-action cinema to Japanese theatrical anime. Tap a card to jump straight into continuous play of all 92 tracks on this page.",
-  "mn": "100% AI хөгжмийн дүрс бичлэг — бодит киноноос Японы театрын аниме хүртэл. Картыг дарвал энэ хуудсан дээр 92 дууны тасралтгүй тоглолт шууд эхэлнэ.",
-  "ja": "100% AIミュージックビデオ — 実写シネマから日本劇場版アニメまで。カードを押すと、このページで全92曲の連続再生がすぐに始まります。"
+ "100% AI 뮤직비디오 — 실사 시네마틱부터 일본 극장판 애니까지. 카드를 누르면 이 페이지에서 93곡 연속재생으로 바로 이어집니다.": {
+  "en": "100% AI music videos — from live-action cinema to Japanese theatrical anime. Tap a card to jump straight into continuous play of all 93 tracks on this page.",
+  "mn": "100% AI хөгжмийн дүрс бичлэг — бодит киноноос Японы театрын аниме хүртэл. Картыг дарвал энэ хуудсан дээр 93 дууны тасралтгүй тоглолт шууд эхэлнэ.",
+  "ja": "100% AIミュージックビデオ — 実写シネマから日本劇場版アニメまで。カードを押すと、このページで全93曲の連続再生がすぐに始まります。"
  },
  "달빛 뮤직 레이블을 이끄는 공식 아티스트 라인업. 카드를 눌러 각 아티스트의 음악을 바로 들어 보세요.": {
   "en": "The official artist lineup leading the Moonlight Music label. Tap a card to listen to each artist right away.",
@@ -501,10 +501,10 @@
   "mn": "Солонгос уламжлалт дуучин Сори, реппер Хваранг нарын эмэгтэй уламжлалт хөгжим×хип хоп дуэт. Жангү, каягым, тэпёнсо дээр 808 рэп урсдаг дебют сингл «Сарны гэрэл дорх Пүнрү»-гээр Сарны гэрэл мюзикийн 5 дахь уран бүтээлчээр нэгдсэн. 2-р сингл «Сарны шившлэг»-ээр улаан сарны дор шившлэг хийж, 3-р сингл «Улаан утас»-аар шөнийг нэгтгэж, 5-р сингл «Сарны гэрлийн буудал»-аар хүрэн, хүрэн ягаан, ягаан неон гэрэлтсэн Чосон шөнийн буудалд миднайт индиго×антик алт глэм өнгөөр 78 хурдтай бит кадр дэлгэж, 6-р сингл «Dalbitjan Pungryu»-гээр гүн чавга хилэн, мөнгөн болор гялбаатай сарны глэм өнгөөр сарны цөөрмийн халхавч, дээвэр дээрх ханок баар, неон хулсны ой, энх сарны анкор тайзыг 79 хурдтай бит кадраар туулсан. Тусгай хэвлэл «Пүнрёүгийн шөнө»-гээр хатан эрмэлзэл ногоон хилэн×хар сатин×шампань алтан гинжний фьюжн ханбок гала хувцастайгаар тэргэл сарны гантиг ордны талбай, неон улаан утасны тайз, толь усан ханок цамхаг, алтан дэлбээний анкор бөмбөгөрт 195 кадр, 85 хурдны засвараар туулсан. Мөн 7 дахь сингл «Наран алтан эрвээхэй нис»-ээр хар лакаа×толь алтан эрвээхэй фьюжн ханбокны алтан глэм өнгөөр өглөөний алтан ордны хашаа, хар×алт толь 808 харваа, үүлэн гүүрний тэнгэрийн халхавч, алтан халбаган анкор бөмбөгөрийг 123 кадрын хатуу зүсэлтээр туулсан. Мөн 8 дахь сингл «Найм дахь цохилт»-оор хар торгон×нефрит ногоон×улаан фьюжн ханбокын гэрэлт гудамжны глэм өнгөөр үүр цайх захын гудамж, жангү·хэнгэрэгийн цохилтын танхим, неон ханок гүүр, алт тольтой талбайн тайзыг 186 хурдтай бит кадраар туулсан.",
   "ja": "国楽ボーカルのソリとラッパーのファランが出会った女性国楽×ヒップホップデュオ。チャング・カヤグム・テピョンソの上を808ラップが流れるデビューシングル「月明かりの下の風流」で月明かりミュージックの5番目のアーティストとして合流し、2ndシングル「月明かりの呪文」で赤い月の下に呪文をかけ、3rdシングル「赤い糸」で夜をひとつに結び、5thシングル「月明かりの宿」では琥珀色・マゼンタ・紫のネオンが流れる朝鮮の夜の宿でミッドナイトインディゴ×アンティークゴールドのナイトグラムルックにより78カットの高速ビートカットを放ち、6thシングル「月明かりの盃の風流」ではディーププラムベルベットとシルバークリスタルの月光グラムルックで、月明かりの池の亭・ルーフトップ韓屋バー・ネオンの竹林・満月のアンコールステージを79カットの高速ビートカットで駆け抜けました。スペシャルエディション「風流の夜」ではロイヤルエメラルドベルベット×ブラックサテン×シャンパンゴールドチェーンのフュージョン韓服ガラルックで、満月の大理石宮殿広場・ネオンの赤い糸ステージ・鏡の水面の韓屋楼閣・黄金の花びらのアンコールドームを195カットのベロシティ編集と85本のスピードランプで駆け抜けました。そして7thシングル「날아라 황금 나비（黄金の蝶よ、舞え）」ではブラックラッカー×ミラーゴールド蝶のフュージョン韓服ゴールデングラムルックで、夜明けの黄金宮殿の中庭・ブラック×ゴールドのミラー808ランウェイ・雲の橋の天界の亭・黄金の扇のアンコールドームを123カットのハードカットで駆け抜けました。そして8thシングル「여덟 번째 박자（八番目の拍）」ではインクブラックのシルク×ジェイドグリーン×バーミリオンのフュージョン韓服ストリートグラムルックで、夜明けの市場アーケード・チャングと太鼓のパーカッションホール・ネオン韓屋ブリッジ・金箔ミラーの広場ステージを186カットの高速ビートカットで駆け抜けました。"
  },
- "보랏빛 네온 링 위 압도적인 카리스마와 칼군무로 데뷔한 달빛 뮤직 레이블의 6번째 정식 팀, 신인 4인조 걸그룹. 데뷔곡 「다 비켜」 · TRACK 02 「문을 열어」 · TRACK 03 「Watch Me Take The Light」 · TRACK 04 「길터의 노래」 · TRACK 05 「새벽까지 달려 (Run Till Dawn)」에 이어, TRACK 06 「우리의 무대」로 보랏빛 레이저와 불꽃이 쏟아지는 스타디움 아레나와 황금 콘페티 앙코르 무대를 열었습니다. 그리고 TRACK 07 「우리의 무대 불꽃」에서는 황금·바이올렛 불꽃이 쏟아지는 야외 스타디움 메인 스테이지, 네온 파이어 터널 런웨이, 한강 불꽃 바지선 워터 스테이지, 거대 콘페티·레이저 앙코르 돔을 119컷 비트컷 칼군무로 달렸습니다.": {
-  "en": "The 6th official team of the Moonlight Music label — a rookie four-member girl group that debuted with overwhelming charisma and knife choreography on a violet neon ring. After “Move Over”, TRACK 02 “Open the Door”, TRACK 03 “Watch Me Take The Light”, TRACK 04 “Gilteo's Song” and TRACK 05 “Run Till Dawn”, TRACK 06 “Our Stage” opened a stadium arena pouring violet lasers and fireworks and a golden confetti encore stage. And TRACK 07 “Our Stage: Fireworks” raced through 119 beat-cut knife-choreography shots across a fireworks-burst outdoor stadium main stage, a neon fire tunnel runway, a Han River fireworks barge water stage and a giant confetti·laser encore dome in violet × black × silver fusion hanbok.",
-  "mn": "Сарны гэрэл лэйблийн 6 дахь албан ёсны баг, ягаан неон цагираг дээр гайхалтай харизма, хутга бүжгээр дебют хийсэн шинэ 4 гишүүнтэй охидын хамтлаг. «Зам тавь», TRACK 02 «Хаалгыг онгойлго», TRACK 03 «Watch Me Take The Light», TRACK 04 «Гилтеогийн дуу», TRACK 05 «Үүр хүртэл гүй»-н дараа TRACK 06 «Бидний тайз»-аар ягаан лазер, гал ходоодтой цэнгэлдэх талбай, алтан конфетти анкор тайзыг нээсэн. Мөн TRACK 07 «Бидний тайзны галт цэцэг» дуунд алтан·ягаан галт цэцэг асгарах задгай цэнгэлдэх үндсэн тайз, неон галын хонгил, Хан голын галт цэцгийн баржтай усан тайз, аварга конфетти·лазер анкор бөмбөгөрийг 119 бит кадрын хутга бүжгээр туулсан.",
-  "ja": "紫のネオンリングの上で圧倒的なカリスマと剣舞でデビューした月明かりミュージック・レーベルの6番目の正式チーム、新人4人組ガールズグループ。デビュー曲「다 비켜（どけ）」・TRACK 02「문을 열어（扉を開けて）」・TRACK 03「Watch Me Take The Light」・TRACK 04「길터의 노래（GILTEOの歌）」・TRACK 05「새벽까지 달려（Run Till Dawn）」に続き、TRACK 06「우리의 무대（私たちのステージ）」で紫のレーザーと炎が降り注ぐスタジアムアリーナと黄金の紙吹雪のアンコールステージを開きました。そしてTRACK 07「우리의 무대 불꽃（私たちのステージの花火）」では、黄金・バイオレットの花火が降り注ぐ野外スタジアムのメインステージ、ネオンファイアトンネルのランウェイ、漢江の花火バージのウォーターステージ、巨大な紙吹雪・レーザーのアンコールドームを119カットのビートカット剣舞で駆け抜けました。"
+ "보랏빛 네온 링 위 압도적인 카리스마와 칼군무로 데뷔한 달빛 뮤직 레이블의 6번째 정식 팀, 신인 4인조 걸그룹. 데뷔곡 「다 비켜」 · TRACK 02 「문을 열어」 · TRACK 03 「Watch Me Take The Light」 · TRACK 04 「길터의 노래」 · TRACK 05 「새벽까지 달려 (Run Till Dawn)」에 이어, TRACK 06 「우리의 무대」로 보랏빛 레이저와 불꽃이 쏟아지는 스타디움 아레나와 황금 콘페티 앙코르 무대를 열었습니다. 그리고 TRACK 07 「우리의 무대 불꽃」에서는 황금·바이올렛 불꽃이 쏟아지는 야외 스타디움 메인 스테이지, 네온 파이어 터널 런웨이, 한강 불꽃 바지선 워터 스테이지, 거대 콘페티·레이저 앙코르 돔을 119컷 비트컷 칼군무로 달렸습니다. 그리고 TRACK 08 「체포하겠어」에서는 마젠타·시안 네온의 네온 조사실, 사이렌 네온 골목, 옥상 수사본부, 경찰서 네온 로비 4개 공간을 158컷 고속 비트컷으로 달렸습니다.": {
+  "en": "The 6th official team of the Moonlight Music label — a rookie four-member girl group that debuted with overwhelming charisma and knife choreography on a violet neon ring. After “Move Over”, TRACK 02 “Open the Door”, TRACK 03 “Watch Me Take The Light”, TRACK 04 “Gilteo's Song” and TRACK 05 “Run Till Dawn”, TRACK 06 “Our Stage” opened a stadium arena pouring violet lasers and fireworks and a golden confetti encore stage. And TRACK 07 “Our Stage: Fireworks” raced through 119 beat-cut knife-choreography shots across a fireworks-burst outdoor stadium main stage, a neon fire tunnel runway, a Han River fireworks barge water stage and a giant confetti·laser encore dome in violet × black × silver fusion hanbok. And TRACK 08 “I'll Arrest You” raced through 158 rapid beat cuts across four spaces — a neon interrogation room, a siren neon alley, a rooftop investigation HQ and a police-station neon lobby — in violet × black × silver fusion hanbok with cropped black leather detective jackets.",
+  "mn": "Сарны гэрэл лэйблийн 6 дахь албан ёсны баг, ягаан неон цагираг дээр гайхалтай харизма, хутга бүжгээр дебют хийсэн шинэ 4 гишүүнтэй охидын хамтлаг. «Зам тавь», TRACK 02 «Хаалгыг онгойлго», TRACK 03 «Watch Me Take The Light», TRACK 04 «Гилтеогийн дуу», TRACK 05 «Үүр хүртэл гүй»-н дараа TRACK 06 «Бидний тайз»-аар ягаан лазер, гал ходоодтой цэнгэлдэх талбай, алтан конфетти анкор тайзыг нээсэн. Мөн TRACK 07 «Бидний тайзны галт цэцэг» дуунд алтан·ягаан галт цэцэг асгарах задгай цэнгэлдэх үндсэн тайз, неон галын хонгил, Хан голын галт цэцгийн баржтай усан тайз, аварга конфетти·лазер анкор бөмбөгөрийг 119 бит кадрын хутга бүжгээр туулсан. Мөн TRACK 08 «Би чамайг баривчлах болно»-д магента·циан неон мөрдөгчийн өрөө, сирена неон гудамж, дээврийн мөрдөгчдийн байр, цагдаагийн неон лобби гэсэн 4 орон зайг 158 хурдтай бит кадраар туулсан.",
+  "ja": "紫のネオンリングの上で圧倒的なカリスマと剣舞でデビューした月明かりミュージック・レーベルの6番目の正式チーム、新人4人組ガールズグループ。デビュー曲「다 비켜（どけ）」・TRACK 02「문을 열어（扉を開けて）」・TRACK 03「Watch Me Take The Light」・TRACK 04「길터의 노래（GILTEOの歌）」・TRACK 05「새벽까지 달려（Run Till Dawn）」に続き、TRACK 06「우리의 무대（私たちのステージ）」で紫のレーザーと炎が降り注ぐスタジアムアリーナと黄金の紙吹雪のアンコールステージを開きました。そしてTRACK 07「우리의 무대 불꽃（私たちのステージの花火）」では、黄金・バイオレットの花火が降り注ぐ野外スタジアムのメインステージ、ネオンファイアトンネルのランウェイ、漢江の花火バージのウォーターステージ、巨大な紙吹雪・レーザーのアンコールドームを119カットのビートカット剣舞で駆け抜けました。そしてTRACK 08「체포하겠어（逮捕しちゃう）」では、マゼンタ・シアンのネオン尋問室、サイレン・ネオン路地、屋上捜査本部、警察署ネオンロビーの4空間を158カットの高速ビートカットで駆け抜けました。"
  },
  "새벽 감성 발라드부터 7080 레트로 디스코·트로트, [WORLD] 글로벌 팝·발라드와 몽골 나이트 힙합 R&B, 카페·로파이 BGM까지. 달빛 뮤직 공작소의 감성 보컬 프로젝트. 그리고 7080 레트로 디스코 #1 「다시 내 곁으로」에서는 미러볼 디스코 홀·네온 롤러장·비 내린 서울 레트로 골목·빈티지 LP 음악살롱을 4인조 레트로 디스코 크루가 146컷 고속 비트컷으로 누빕니다. 이어 7080 레트로 디스코 #2 「다시 너와 춤을 출래」에서는 미러볼 디스코 스테이지·네온 롤러장·서울 레트로 밤시장 거리·달빛 루프탑 댄스플로어를 125컷 고속 비트컷으로 누빕니다. 이어 7080~80년대 겨울 발라드 「그 겨울 다방 창가 (Geu Gyeol Dabang Changga)」에서는 눈 내리는 다방 창가·LP·진공관 부스·함박눈 골목의 빨간 공중전화·노을 눈덮인 기찻길 테라스를 67컷 시네마틱으로 누빕니다. 이어 7080 레트로 디스코 #3 「미러볼 아래서 (Under the Mirrorball)」에서는 1978 서울 호텔 볼룸·크롬·글래스 네온 브라스 무대·한강 야경 크루즈 오픈 데크·아날로그 신디사이저 백스테이지 라운지를 129컷 고속 비트컷으로 누빕니다.": {
   "en": "From dawn-lit emotional ballads to 7080 retro disco and trot, [WORLD] global pop and ballads, Mongolian night hip-hop R&B, and café lo-fi BGM. Moonlight Music Studio's emotional vocal project. And in 7080 Retro Disco #1 “Come Back to My Side”, a four-piece retro disco crew races through 146 fast beat cuts across a mirrorball disco hall, a neon roller rink, a rain-soaked retro Seoul alley and a vintage LP music salon. Next, in 7080 Retro Disco #2 “Let's Dance Again”, the crew races through 125 fast beat cuts across a mirrorball disco stage, the neon roller rink, a retro Seoul night market street and a moonlit rooftop dance floor. Next, in the 7080–80s winter ballad “그 겨울 다방 창가 (The Winter Dabang Window)”, 67 cinematic shots travel through a snowy dabang window, an LP & vacuum-tube booth, a snowy alley with a red phone booth and a sunset railway terrace over snow. Next, in 7080 Retro Disco #3 “미러볼 아래서 (Under the Mirrorball)”, 129 fast beat cuts race through a 1978 Seoul hotel ballroom, a chrome & glass neon brass stage, a Han River night cruise open deck and an analog synth backstage lounge.",
@@ -561,10 +561,10 @@
   "mn": "Pungryu-ийн 8 дууг сонсох",
   "ja": "PUNGRYU 8曲を聴く"
  },
- "길터 7곡 연속듣기": {
-  "en": "Play Gilteo · 7 tracks in a row",
-  "mn": "Gilteo-ийн 7 дууг дараалан сонсох",
-  "ja": "GILTEO 7曲を連続再生"
+ "길터 8곡 연속듣기": {
+  "en": "Play Gilteo · 8 tracks in a row",
+  "mn": "Gilteo-ийн 8 дууг дараалан сонсох",
+  "ja": "GILTEO 8曲を連続再生"
  },
  "발라드 듣기": {
   "en": "Listen to ballads",
@@ -626,20 +626,20 @@
   "mn": "1-р «Сарны гэрэл дорх Пүнрү» · 2-р «Сарны шившлэг» · 3-р «Улаан утас» · 5-р «Сарны гэрлийн буудал» · 6-р «Dalbitjan Pungryu» · тусгай хэвлэл «Пүнрёүгийн шөнө» · 7 дахь «Наран алтан эрвээхэй нис» · 8 дахь «Найм дахь цохилт» + 8 албан MV",
   "ja": "1st「月明かりの下の風流」・2nd「月明かりの呪文」・3rd「赤い糸」・5th「月明かりの宿」・6th「月明かりの盃の風流」・スペシャルエディション「風流の夜」・7th「날아라 황금 나비」・8th「여덟 번째 박자」＋Official MV 8本"
  },
- "데뷔 싱글 「다 비켜」 · 「문을 열어」 (TRACK 02) · 「Watch Me Take The Light」 (TRACK 03) · 「길터의 노래」 (TRACK 04) · 「새벽까지 달려」 (TRACK 05) · 「우리의 무대」 (TRACK 06) · 「우리의 무대 불꽃」 (TRACK 07) + Official MV 7편": {
-  "en": "Debut single “Move Over” · “Open the Door” (TRACK 02) · “Watch Me Take The Light” (TRACK 03) · “Gilteo's Song” (TRACK 04) · “Run Till Dawn” (TRACK 05) · “Our Stage” (TRACK 06) · “Our Stage: Fireworks” (TRACK 07) + 7 Official MVs",
-  "mn": "Дебют сингл «Зам тавь» · «Хаалгыг онгойлго» (TRACK 02) · «Watch Me Take The Light» (TRACK 03) · «Гилтеогийн дуу» (TRACK 04) · «Үүр хүртэл гүй» (TRACK 05) · «Бидний тайз» (TRACK 06) · «Бидний тайзны галт цэцэг» (TRACK 07) + 7 албан MV",
-  "ja": "デビューシングル「다 비켜」・「문을 열어」（TRACK 02）・「Watch Me Take The Light」（TRACK 03）・「길터의 노래」（TRACK 04）・「새벽까지 달려」（TRACK 05）・「우리의 무대」（TRACK 06）・「우리의 무대 불꽃」（TRACK 07）＋Official MV 7本"
+ "데뷔 싱글 「다 비켜」 · 「문을 열어」 (TRACK 02) · 「Watch Me Take The Light」 (TRACK 03) · 「길터의 노래」 (TRACK 04) · 「새벽까지 달려」 (TRACK 05) · 「우리의 무대」 (TRACK 06) · 「우리의 무대 불꽃」 (TRACK 07) · 「체포하겠어」 (TRACK 08) + Official MV 8편": {
+  "en": "Debut single “Move Over” · “Open the Door” (TRACK 02) · “Watch Me Take The Light” (TRACK 03) · “Gilteo's Song” (TRACK 04) · “Run Till Dawn” (TRACK 05) · “Our Stage” (TRACK 06) · “Our Stage: Fireworks” (TRACK 07) · “I'll Arrest You” (TRACK 08) + 8 Official MVs",
+  "mn": "Дебют сингл «Зам тавь» · «Хаалгыг онгойлго» (TRACK 02) · «Watch Me Take The Light» (TRACK 03) · «Гилтеогийн дуу» (TRACK 04) · «Үүр хүртэл гүй» (TRACK 05) · «Бидний тайз» (TRACK 06) · «Бидний тайзны галт цэцэг» (TRACK 07) · «Би чамайг баривчлах болно» (TRACK 08) + 8 албан MV",
+  "ja": "デビューシングル「다 비켜」・「문을 열어」（TRACK 02）・「Watch Me Take The Light」（TRACK 03）・「길터의 노래」（TRACK 04）・「새벽까지 달려」（TRACK 05）・「우리의 무대」（TRACK 06）・「우리의 무대 불꽃」（TRACK 07）・「체포하겠어」（TRACK 08）＋Official MV 8本"
  },
  "발라드 12곡 + 디스코·트로트 6곡 + [WORLD] 16곡 + 카페·로파이 1곡": {
   "en": "12 ballads + 6 disco · trot + 16 [WORLD] + 1 café · lo-fi",
   "mn": "12 баллад + 6 диско · трот + 16 [WORLD] + 1 кафе · лоу-фай",
   "ja": "バラード12曲＋ディスコ・トロット6曲＋[WORLD]16曲＋カフェ・ローファイ1曲"
  },
- "달빛 뮤직 공작소의 92곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 92곡 연속재생 큐로 이어집니다.": {
-  "en": "All 92 tracks of Moonlight Music Studio. Pick a genre or album tab, search in real time, and tap a song to start the continuous play queue.",
-  "mn": "Сарны гэрэл Хөгжмийн Студиогийн бүх 92 дуу. Цомог, төрлийн табууд болон шууд хайлтаар сонгон сонсож, дууг дарвал 92 дууны тасралтгүй тоглолтын дараалал эхэлнэ.",
-  "ja": "月明かりミュージック工房の全92曲。アルバム・ジャンルのタブとリアルタイム検索で選んで聴け、曲を押すと全92曲の連続再生キューにつながります。"
+ "달빛 뮤직 공작소의 93곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 93곡 연속재생 큐로 이어집니다.": {
+  "en": "All 93 tracks of Moonlight Music Studio. Pick a genre or album tab, search in real time, and tap a song to start the continuous play queue.",
+  "mn": "Сарны гэрэл Хөгжмийн Студиогийн бүх 93 дуу. Цомог, төрлийн табууд болон шууд хайлтаар сонгон сонсож, дууг дарвал 93 дууны тасралтгүй тоглолтын дараалал эхэлнэ.",
+  "ja": "月明かりミュージック工房の全93曲。アルバム・ジャンルのタブとリアルタイム検索で選んで聴け、曲を押すと全93曲の連続再生キューにつながります。"
  },
  "곡명 · 장르 검색 (예: 달빛, 야월, 월영, 루나틱, 발라드)": {
   "en": "Search by title or genre (e.g. Moonlight, Yawol, Wolyeong, Lunatik, ballad)",
@@ -946,15 +946,15 @@
   "mn": "Тоос анчин",
   "ja": "ホコリハンター"
  },
- "92곡 · 약 5시간 50분": {
-  "en": "92 tracks · about 5 h 50 min",
-  "mn": "92 дуу · ойролцоогоор 5 цаг 50 мин",
-  "ja": "92曲・約5時間50分"
+ "93곡 · 약 5시간 53분": {
+  "en": "93 tracks · about 5 h 53 min",
+  "mn": "93 дуу · ойролцоогоор 5 цаг 53 мин",
+  "ja": "93曲・約5時間53分"
  },
- "전체 92곡 · 약 5시간 50분": {
-  "en": "All 92 tracks · about 5 h 50 min",
-  "mn": "Бүгд 92 дуу · ойролцоогоор 5 цаг 50 мин",
-  "ja": "全92曲・約5時間50分"
+ "전체 93곡 · 약 5시간 53분": {
+  "en": "All 93 tracks · about 5 h 53 min",
+  "mn": "Бүгд 93 дуу · ойролцоогоор 5 цаг 53 мин",
+  "ja": "全93曲・約5時間53分"
  },
  "달빛 시네마": {
   "en": "Moonlight Cinema",
@@ -1846,10 +1846,10 @@
   "mn": "PUNGRYU · Moonlight Pungryu & Moonlight Spell & Red Thread & Moonlight Tavern & Dalbitjan Pungryu & Pungryuui Bam & Наран алтан эрвээхэй нис & Найм дахь цохилт",
   "ja": "PUNGRYU・月明かりの下の風流 & 月明かりの呪文 & 赤い糸 & 月明かりの宿 & 月明かりの盃の風流 & 風流の夜 & 날아라 황금 나비 & 여덟 번째 박자"
  },
- "길터 (GILTEO) 전곡 모음 · 7곡 연속듣기 (DEBUT SINGLE)": {
-  "en": "GILTEO · All tracks, 7 in a row (DEBUT SINGLE)",
-  "mn": "GILTEO · Бүх дуу, 7 дараалан (DEBUT SINGLE)",
-  "ja": "GILTEO・全曲まとめ7曲連続再生（DEBUT SINGLE）"
+ "길터 (GILTEO) 전곡 모음 · 8곡 연속듣기 (DEBUT SINGLE)": {
+  "en": "GILTEO · All tracks, 8 in a row (DEBUT SINGLE)",
+  "mn": "GILTEO · Бүх дуу, 8 дараалан (DEBUT SINGLE)",
+  "ja": "GILTEO・全曲まとめ8曲連続再生（DEBUT SINGLE）"
  },
  "디스코 · 레트로 · 트로트 스페셜": {
   "en": "Disco · Retro · Trot Special",
@@ -1929,9 +1929,9 @@
   "ja": "エピソードカードを押すとこのページ内ですぐに再生され、同じシリーズの次の話へ自動で続きます。すべての映像は100%オリジナルAI制作コンテンツです。"
  },
  "cin.about.p3": {
-  "en": "Music lives at <b>Moonlight Music Studio</b> (92 tracks), and solo artist theaters are on the <b>WOLYEONG</b> and <b>GILTEO</b> dedicated pages.",
-  "mn": "Хөгжим нь <b>Сарны гэрэл Хөгжмийн Студио</b> (92 дуу), уран бүтээлчдийн бие даасан танхим нь <b>WOLYEONG</b>, <b>GILTEO</b> тусгай хуудсууд дээр байна.",
-  "ja": "音楽は<b>月明かりミュージック工房</b>（全92曲）で、アーティスト単独館は<b>WOLYEONG</b>・<b>GILTEO</b>専用ページでご覧いただけます。"
+  "en": "Music lives at <b>Moonlight Music Studio</b> (93 tracks), and solo artist theaters are on the <b>WOLYEONG</b> and <b>GILTEO</b> dedicated pages.",
+  "mn": "Хөгжим нь <b>Сарны гэрэл Хөгжмийн Студио</b> (93 дуу), уран бүтээлчдийн бие даасан танхим нь <b>WOLYEONG</b>, <b>GILTEO</b> тусгай хуудсууд дээр байна.",
+  "ja": "音楽は<b>月明かりミュージック工房</b>（全93曲）で、アーティスト単独館は<b>WOLYEONG</b>・<b>GILTEO</b>専用ページでご覧いただけます。"
  },
  "wol.heroTagline": {
   "en": "A <b>4-member female rock band</b> singing Joseon fusion heavy rock · stars of ⚔️ Wolyeong Chronicles RPG",
@@ -1959,27 +1959,27 @@
   "ja": "月明かりミュージック工房 6番目のアーティスト・<b>4人組ガールズグループ</b>"
  },
  "gil.heroDesc": {
-  "en": "On a violet neon ring, four charms turn the game around. Rookie 4-member girl-crush group <b>GILTEO</b> opened a fierce first stage with the debut song <b>“Move Over”</b>, TRACK 02 <b>“Open the Door”</b> and TRACK 03 <b>“Watch Me Take The Light”</b>, filled a sunset outdoor stage with petals and confetti on TRACK 04 <b>“Gilteo's Song”</b>, completed a non-stop Korean traditional hip-hop girl-group anthem with TRACK 05 <b>“Run Till Dawn”</b>, and opened a stadium arena pouring violet lasers and fireworks plus a golden confetti encore stage with TRACK 06 <b>“Our Stage”</b>, and raced across a fireworks-burst outdoor stadium main stage, a neon fire tunnel runway, a Han River fireworks barge water stage and a giant confetti·laser encore dome with TRACK 07 <b>“Our Stage: Fireworks”</b>.",
-  "mn": "Ягаан неон цагираг дээр дөрвөн гишүүний харизма тоглоомыг эргүүлнэ. Шинэ 4 гишүүнтэй girl-crush хамтлаг <b>GILTEO</b> дебют дуу <b>«Зам тавь»</b>, TRACK 02 <b>«Хаалгыг онгойлго»</b>, TRACK 03 <b>«Watch Me Take The Light»</b>-ээр ширүүн анхны тайзыг нээж, TRACK 04 <b>«Гилтеогийн дуу»</b>-гаар наран жаргах задгай тайзыг цэцэг, конфеттигээр дүүргэж, TRACK 05 <b>«Үүр хүртэл гүй (Run Till Dawn)»</b>-гээр шөнө дуусах хүртэл зогсохгүй солонгос уламжлалт хип хоп охидын хамтлагийн дуулал бүтээж, TRACK 06 <b>«Бидний тайз»</b>-аар ягаан лазер, гал ходоодтой цэнгэлдэх талбай, алтан конфетти анкор тайзыг нээж, TRACK 07 <b>«Бидний тайзны галт цэцэг»</b>-ээр алтан·ягаан галт цэцэг асгарах задгай цэнгэлдэх үндсэн тайз, неон галын хонгил, Хан голын галт цэцгийн баржтай усан тайз, аварга конфетти·лазер анкор бөмбөгөрийг 119 бит кадрын хутга бүжгээр туулсан.",
-  "ja": "紫のネオンリングの上で、4人のカリスマが盤面をひっくり返す。新人4人組ガールクラッシュグループ<b>GILTEO</b>はデビュー曲<b>「다 비켜（どけ）」</b>、TRACK 02<b>「문을 열어（扉を開けて）」</b>、TRACK 03<b>「Watch Me Take The Light」</b>で強烈な初ステージを開き、TRACK 04<b>「길터의 노래（GILTEOの歌）」</b>で夕焼けの野外ステージを花びらと紙吹雪で満たし、TRACK 05<b>「새벽까지 달려（Run Till Dawn）」</b>で夜が明けるまで止まらない国楽ヒップホップガールズグループのアンセムを完成させ、TRACK 06<b>「우리의 무대（私たちのステージ）」</b>で紫のレーザーと炎が降り注ぐスタジアムアリーナと黄金の紙吹雪のアンコールステージを開きました。そしてTRACK 07<b>「우리의 무대 불꽃（私たちのステージの花火）」</b>では、黄金・バイオレットの花火が降り注ぐ野外スタジアムのメインステージ、ネオンファイアトンネルのランウェイ、漢江の花火バージのウォーターステージ、巨大な紙吹雪・レーザーのアンコールドームを119カットのビートカット剣舞で駆け抜けました。"
+  "en": "On a violet neon ring, four charms turn the game around. Rookie 4-member girl-crush group <b>GILTEO</b> opened a fierce first stage with the debut song <b>“Move Over”</b>, TRACK 02 <b>“Open the Door”</b> and TRACK 03 <b>“Watch Me Take The Light”</b>, filled a sunset outdoor stage with petals and confetti on TRACK 04 <b>“Gilteo's Song”</b>, completed a non-stop Korean traditional hip-hop girl-group anthem with TRACK 05 <b>“Run Till Dawn”</b>, and opened a stadium arena pouring violet lasers and fireworks plus a golden confetti encore stage with TRACK 06 <b>“Our Stage”</b>, and raced across a fireworks-burst outdoor stadium main stage, a neon fire tunnel runway, a Han River fireworks barge water stage and a giant confetti·laser encore dome with TRACK 07 <b>“Our Stage: Fireworks”</b>, and chased down four neon spaces — a neon interrogation room, a siren neon alley, a rooftop investigation HQ and a police-station neon lobby — in 158 rapid beat cuts with TRACK 08 <b>“I'll Arrest You”</b>.",
+  "mn": "Ягаан неон цагираг дээр дөрвөн гишүүний харизма тоглоомыг эргүүлнэ. Шинэ 4 гишүүнтэй girl-crush хамтлаг <b>GILTEO</b> дебют дуу <b>«Зам тавь»</b>, TRACK 02 <b>«Хаалгыг онгойлго»</b>, TRACK 03 <b>«Watch Me Take The Light»</b>-ээр ширүүн анхны тайзыг нээж, TRACK 04 <b>«Гилтеогийн дуу»</b>-гаар наран жаргах задгай тайзыг цэцэг, конфеттигээр дүүргэж, TRACK 05 <b>«Үүр хүртэл гүй (Run Till Dawn)»</b>-гээр шөнө дуусах хүртэл зогсохгүй солонгос уламжлалт хип хоп охидын хамтлагийн дуулал бүтээж, TRACK 06 <b>«Бидний тайз»</b>-аар ягаан лазер, гал ходоодтой цэнгэлдэх талбай, алтан конфетти анкор тайзыг нээж, TRACK 07 <b>«Бидний тайзны галт цэцэг»</b>-ээр алтан·ягаан галт цэцэг асгарах задгай цэнгэлдэх үндсэн тайз, неон галын хонгил, Хан голын галт цэцгийн баржтай усан тайз, аварга конфетти·лазер анкор бөмбөгөрийг 119 бит кадрын хутга бүжгээр туулсан. Мөн TRACK 08 <b>«Би чамайг баривчлах болно»</b>-оор неон мөрдөгчийн өрөө, сирена неон гудамж, дээврийн мөрдөгчдийн байр, цагдаагийн неон лобби гэсэн 4 орон зайг 158 хурдтай бит кадраар туулсан.",
+  "ja": "紫のネオンリングの上で、4人のカリスマが盤面をひっくり返す。新人4人組ガールクラッシュグループ<b>GILTEO</b>はデビュー曲<b>「다 비켜（どけ）」</b>、TRACK 02<b>「문을 열어（扉を開けて）」</b>、TRACK 03<b>「Watch Me Take The Light」</b>で強烈な初ステージを開き、TRACK 04<b>「길터의 노래（GILTEOの歌）」</b>で夕焼けの野外ステージを花びらと紙吹雪で満たし、TRACK 05<b>「새벽까지 달려（Run Till Dawn）」</b>で夜が明けるまで止まらない国楽ヒップホップガールズグループのアンセムを完成させ、TRACK 06<b>「우리의 무대（私たちのステージ）」</b>で紫のレーザーと炎が降り注ぐスタジアムアリーナと黄金の紙吹雪のアンコールステージを開きました。そしてTRACK 07<b>「우리의 무대 불꽃（私たちのステージの花火）」</b>では、黄金・バイオレットの花火が降り注ぐ野外スタジアムのメインステージ、ネオンファイアトンネルのランウェイ、漢江の花火バージのウォーターステージ、巨大な紙吹雪・レーザーのアンコールドームを119カットのビートカット剣舞で駆け抜けました。そしてTRACK 08<b>「체포하겠어（逮捕しちゃう）」</b>では、マゼンタ・シアンのネオン尋問室、サイレン・ネオン路地、屋上捜査本部、警察署ネオンロビーの4空間を158カットの高速ビートカットで駆け抜けました。"
  },
  "gil.tlDesc": {
-  "en": "GILTEO debut single tracklist. From 01 “Move Over”, 02 “Open the Door”, 03 “Watch Me Take The Light”, 04 “Gilteo's Song”, 05 “Run Till Dawn”, 06 “Our Stage” to 07 “Our Stage: Fireworks” — every track can be played right now.",
-  "mn": "GILTEO-ийн дебют синглийн дууны жагсаалт. 01 «Зам тавь», 02 «Хаалгыг онгойлго», 03 «Watch Me Take The Light», 04 «Гилтеогийн дуу», 05 «Үүр хүртэл гүй», 06 «Бидний тайз», 07 «Бидний тайзны галт цэцэг» бүгдийг одоо шууд тоглуулж болно.",
-  "ja": "GILTEOデビューシングルのトラックリスト。01「다 비켜」、02「문을 열어」、03「Watch Me Take The Light」、04「길터의 노래」、05「새벽까지 달려」、06「우리의 무대」、07「우리의 무대 불꽃」まですべて今すぐ再生できます。"
+  "en": "GILTEO debut single tracklist. From 01 “Move Over”, 02 “Open the Door”, 03 “Watch Me Take The Light”, 04 “Gilteo's Song”, 05 “Run Till Dawn”, 06 “Our Stage” to 08 “I'll Arrest You” — every track can be played right now.",
+  "mn": "GILTEO-ийн дебют синглийн дууны жагсаалт. 01 «Зам тавь», 02 «Хаалгыг онгойлго», 03 «Watch Me Take The Light», 04 «Гилтеогийн дуу», 05 «Үүр хүртэл гүй», 06 «Бидний тайз», 07 «Бидний тайзны галт цэцэг», 08 «Би чамайг баривчлах болно» бүгдийг одоо шууд тоглуулж болно.",
+  "ja": "GILTEOデビューシングルのトラックリスト。01「다 비켜」、02「문을 열어」、03「Watch Me Take The Light」、04「길터의 노래」、05「새벽까지 달려」、06「우리의 무대」、07「우리의 무대 불꽃」、08「체포하겠어（逮捕しちゃう）」まですべて今すぐ再生できます。"
  },
  "gil.mvDesc": {
-  "en": "Tap a card to play GILTEO's Official MV right in this page's player. Enjoy all seven — from the debut song “Move Over” to TRACK 02 “Open the Door”, TRACK 03 “Watch Me Take The Light”, TRACK 04 “Gilteo's Song”, TRACK 05 “Run Till Dawn”, TRACK 06 “Our Stage” and the new TRACK 07 “Our Stage: Fireworks”.",
-  "mn": "Картыг дарвал энэ хуудасны тоглуулагч дээр GILTEO-ийн албан MV шууд тоглоно. Дебют дуу «Зам тавь»-аас TRACK 02 «Хаалгыг онгойлго», TRACK 03 «Watch Me Take The Light», TRACK 04 «Гилтеогийн дуу», TRACK 05 «Үүр хүртэл гүй», TRACK 06 «Бидний тайз», шинэ TRACK 07 «Бидний тайзны галт цэцэг» хүртэл долоог бүгдийг үзээрэй.",
-  "ja": "カードを押すとこのページのプレイヤーでGILTEOのOfficial MVがすぐに再生されます。デビュー曲「다 비켜」からTRACK 02「문을 열어」、TRACK 03「Watch Me Take The Light」、TRACK 04「길터의 노래」、TRACK 05「새벽까지 달려」、TRACK 06「우리의 무대」、そして新曲TRACK 07「우리의 무대 불꽃（私たちのステージの花火）」まで7本すべてお楽しみください。"
+  "en": "Tap a card to play GILTEO's Official MV right in this page's player. Enjoy all eight — from the debut song “Move Over” to TRACK 02 “Open the Door”, TRACK 03 “Watch Me Take The Light”, TRACK 04 “Gilteo's Song”, TRACK 05 “Run Till Dawn”, TRACK 06 “Our Stage”, TRACK 07 “Our Stage: Fireworks” and the new TRACK 08 “I'll Arrest You”.",
+  "mn": "Картыг дарвал энэ хуудасны тоглуулагч дээр GILTEO-ийн албан MV шууд тоглоно. Дебют дуу «Зам тавь»-аас TRACK 02 «Хаалгыг онгойлго», TRACK 03 «Watch Me Take The Light», TRACK 04 «Гилтеогийн дуу», TRACK 05 «Үүр хүртэл гүй», TRACK 06 «Бидний тайз», TRACK 07 «Бидний тайзны галт цэцэг», шинэ TRACK 08 «Би чамайг баривчлах болно» хүртэл наймыг бүгдийг үзээрэй.",
+  "ja": "カードを押すとこのページのプレイヤーでGILTEOのOfficial MVがすぐに再生されます。デビュー曲「다 비켜」からTRACK 02「문을 열어」、TRACK 03「Watch Me Take The Light」、TRACK 04「길터의 노래」、TRACK 05「새벽까지 달려」、TRACK 06「우리의 무대」、TRACK 07「우리의 무대 불꽃（私たちのステージの花火）」、そして新曲TRACK 08「체포하겠어（逮捕しちゃう）」まで8本すべてお楽しみください。"
  }
 };
   var __TITLES = {
  "index": {
-  "ko": "달빛 뮤직 공작소 — Official AI Music Label | 에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 92곡",
-  "en": "Moonlight Music Studio — Official AI Music Label | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 92 tracks",
-  "mn": "Сарны гэрэл Хөгжмийн Студио — Албан AI хөгжмийн лэйбл | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 92 дуу",
-  "ja": "月明かりミュージック工房 — Official AI Music Label｜EILEEN・WOLYEONG・LUNATIK・YAWOL・PUNGRYU・GILTEO・全92曲"
+  "ko": "달빛 뮤직 공작소 — Official AI Music Label | 에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 93곡",
+  "en": "Moonlight Music Studio — Official AI Music Label | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 93 tracks",
+  "mn": "Сарны гэрэл Хөгжмийн Студио — Албан AI хөгжмийн лэйбл | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 93 дуу",
+  "ja": "月明かりミュージック工房 — Official AI Music Label｜EILEEN・WOLYEONG・LUNATIK・YAWOL・PUNGRYU・GILTEO・全93曲"
  },
  "cinema": {
   "ko": "🍿 달빛 시네마 — 컨텐츠 공작소 영화·드라마·애니 전용관 | 달빛 뮤직 공작소",
@@ -1994,10 +1994,10 @@
   "ja": "WOLYEONG — 16曲無限リピート連続再生・朝鮮フュージョンヘビーロック｜月明かりミュージック工房"
  },
  "gilteo": {
-  "ko": "길터 (GILTEO) — 「우리의 무대 불꽃」 Official MV · TRACK 07 | 달빛 뮤직 공작소 6번째 아티스트",
-  "en": "GILTEO — “Our Stage: Fireworks” Official MV · TRACK 07 | 6th artist of Moonlight Music Studio",
-  "mn": "GILTEO — «Бидний тайзны галт цэцэг» Official MV · TRACK 07 | Сарны гэрэл Хөгжмийн Студиогийн 6 дахь уран бүтээлч",
-  "ja": "GILTEO — 「우리의 무대 불꽃」 Official MV・TRACK 07｜月明かりミュージック工房 6番目のアーティスト"
+  "ko": "길터 (GILTEO) — 「체포하겠어」 Official MV · TRACK 08 | 달빛 뮤직 공작소 6번째 아티스트",
+  "en": "GILTEO — “I'll Arrest You” Official MV · TRACK 08 | 6th artist of Moonlight Music Studio",
+  "mn": "GILTEO — «Би чамайг баривчлах болно» Official MV · TRACK 08 | Сарны гэрэл Хөгжмийн Студиогийн 6 дахь уран бүтээлч",
+  "ja": "GILTEO — 「체포하겠어」 Official MV・TRACK 08｜月明かりミュージック工房 6番目のアーティスト"
  }
 };
   var __PAGE = ["index", "cinema", "wolyeong", "gilteo"];
