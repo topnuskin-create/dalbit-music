@@ -136,10 +136,10 @@
   "mn": "▶ Бүх дууг дараалан тоглуулах",
   "ja": "▶ 全曲連続再生"
  },
- "▶ 95곡 전곡 연속듣기": {
-  "en": "▶ Play all 95 tracks",
-  "mn": "▶ Бүх 95 дууг дараалан тоглуулах",
-  "ja": "▶ 全95曲を連続再生"
+ "▶ 96곡 전곡 연속듣기": {
+  "en": "▶ Play all 96 tracks",
+  "mn": "▶ Бүх 96 дууг дараалан тоглуулах",
+  "ja": "▶ 全96曲を連続再生"
  },
  "▶ YouTube에서 열기 ↗": {
   "en": "▶ Open on YouTube ↗",
@@ -446,10 +446,10 @@
   "mn": "Нийт үргэлжлэх хугацаа",
   "ja": "総再生時間"
  },
- "🎧 95곡 전곡 연속듣기": {
-  "en": "🎧 Play all 95 tracks",
-  "mn": "🎧 Бүх 95 дууг дараалан сонсох",
-  "ja": "🎧 全95曲を連続再生"
+ "🎧 96곡 전곡 연속듣기": {
+  "en": "🎧 Play all 96 tracks",
+  "mn": "🎧 Бүх 96 дууг дараалан сонсох",
+  "ja": "🎧 全96曲を連続再生"
  },
  "⚔️ 월영 연대기 RPG 플레이": {
   "en": "⚔️ Play Wolyeong Chronicles RPG",
@@ -461,15 +461,15 @@
   "mn": "Уран бүтээлчдийг үзэх ↓",
   "ja": "アーティストを見る ↓"
  },
- "공식 채널 @dalbitmusic_kr · 12개 재생목록 · 총 재생 시간 약 5시간 59분": {
-  "en": "Official channel @dalbitmusic_kr · 12 playlists · about 5 h 59 min total runtime",
-  "mn": "Албан суваг @dalbitmusic_kr · 12 тоглуулах жагсаалт · нийт хугацаа ойролцоогоор 5 цаг 59 мин",
-  "ja": "公式チャンネル @dalbitmusic_kr・プレイリスト12本・総再生時間 約5時間59分"
+ "공식 채널 @dalbitmusic_kr · 12개 재생목록 · 총 재생 시간 약 6시간 3분": {
+  "en": "Official channel @dalbitmusic_kr · 12 playlists · about 6 h 3 min total runtime",
+  "mn": "Албан суваг @dalbitmusic_kr · 12 тоглуулах жагсаалт · нийт хугацаа ойролцоогоор 6 цаг 3 мин",
+  "ja": "公式チャンネル @dalbitmusic_kr・プレイリスト12本・総再生時間 約6時間3分"
  },
- "100% AI 뮤직비디오 — 실사 시네마틱부터 일본 극장판 애니까지. 카드를 누르면 이 페이지에서 95곡 연속재생으로 바로 이어집니다.": {
-  "en": "100% AI music videos — from live-action cinema to Japanese theatrical anime. Tap a card to jump straight into continuous play of all 95 tracks on this page.",
-  "mn": "100% AI хөгжмийн дүрс бичлэг — бодит киноноос Японы театрын аниме хүртэл. Картыг дарвал энэ хуудсан дээр 95 дууны тасралтгүй тоглолт шууд эхэлнэ.",
-  "ja": "100% AIミュージックビデオ — 実写シネマから日本劇場版アニメまで。カードを押すと、このページで全95曲の連続再生がすぐに始まります。"
+ "100% AI 뮤직비디오 — 실사 시네마틱부터 일본 극장판 애니까지. 카드를 누르면 이 페이지에서 96곡 연속재생으로 바로 이어집니다.": {
+  "en": "100% AI music videos — from live-action cinema to Japanese theatrical anime. Tap a card to jump straight into continuous play of all 96 tracks on this page.",
+  "mn": "100% AI хөгжмийн дүрс бичлэг — бодит киноноос Японы театрын аниме хүртэл. Картыг дарвал энэ хуудсан дээр 96 дууны тасралтгүй тоглолт шууд эхэлнэ.",
+  "ja": "100% AIミュージックビデオ — 実写シネマから日本劇場版アニメまで。カードを押すと、このページで全96曲の連続再生がすぐに始まります。"
  },
  "달빛 뮤직 레이블을 이끄는 공식 아티스트 라인업. 카드를 눌러 각 아티스트의 음악을 바로 들어 보세요.": {
   "en": "The official artist lineup leading the Moonlight Music label. Tap a card to listen to each artist right away.",
@@ -486,10 +486,10 @@
   "mn": "Чосон фьюжн хэви рок дуулдаг 4 гишүүнтэй эмэгтэй рок хамтлаг. Эрч хүчтэй гитарын рифф, сарны гэрэл мэт цуурайтай дуугаар 1-р цомгийн дараа 2-р цомог «Улаан сар мандана» · «Цагаан шөнийн сэлмийн бүжиг» · «Хар давалгааг хуваа» · «Үүрийн хурдны зам»-ыг гаргасан. Мөн сарны гэрэл дор өрнөх дарк фэнтэзи экшн RPG «Wolyeong Chronicles»-ийн гол баатрууд юм. ⚔️",
   "ja": "朝鮮フュージョンヘビーロックを歌う4人組女性ロックバンド。容赦ないギターリフと月光のような響きで、1stアルバムに続き2ndアルバム「赤い月が昇る」・「白夜の剣舞」・「黒い波を切り裂け」・「夜明けの高速道路」を発表しました。月光の下のダークファンタジーアクションRPG「月影年代記」の主人公でもあります。⚔️"
  },
- "거대한 푸른 보름달 아래 V자 칼군무를 펼치는 5인조 다크 판타지 힙합 댄스 그룹. 데뷔 싱글 「MOONLIGHT APEX (달빛의 포식자)」로 전격 데뷔한 달빛 뮤직 레이블의 보이그룹입니다. 2nd 싱글 「기억은 묻히지 않아 (ECLIPSE)」로 붉은 개기일식 아래 124컷 정면 칼군무를 터뜨렸고, 3rd 싱글 「Crimson Crown (붉은 왕관 · BLOOD MOON)」으로 붉은 달빛 왕좌 대성당에서 183컷 고속 정면 칼군무로 트릴로지를 완결했습니다.": {
-  "en": "A five-member dark fantasy hip-hop dance group that unfolds V-shaped knife choreography under a giant blue full moon. They debuted with the single “MOONLIGHT APEX” as the boy group of the Moonlight Music label. Their 2nd single “기억은 묻히지 않아 (ECLIPSE)” unleashed 124 frontal knife-dance shots under a red total eclipse, and the 3rd single “Crimson Crown (BLOOD MOON)” completed the trilogy with 183 rapid frontal shots in the crimson moonlit throne cathedral.",
-  "mn": "Аварга хөх тэнгэрийн энх сарны дор V хэлбэрийн хутга бүжиг үзүүлдэг 5 гишүүнтэй дарк фэнтэзи хип хоп бүжгийн хамтлаг. «MOONLIGHT APEX» дебют синглээр Сарны гэрэл лэйблийн хөвгүүдийн хамтлагаар тодорсон. 2-р сингл «기억은 묻히지 않아 (ECLIPSE)»-ээр улаан бүтэн хиртэлтийн дор 124 кадрын урд талын хутга бүжгийг дэлгэж, 3-р сингл «Crimson Crown (BLOOD MOON)»-ээр улаан сарны хаан сэнтийн сүмд 183 кадрын хурдтай урд талын хутга бүжгээр трилогийг дуусгасан.",
-  "ja": "巨大な青い満月の下でV字の剣舞を繰り広げる5人組ダークファンタジーヒップホップダンスグループ。デビューシングル「MOONLIGHT APEX（月光の捕食者）」で電撃デビューした月明かりミュージック・レーベルのボーイズグループです。2ndシングル「기억은 묻히지 않아（ECLIPSE）」では赤い皆既日食の下で124カットの正面剣舞を放ち、3rdシングル「Crimson Crown（赤い王冠・BLOOD MOON）」では赤い月光の玉座大聖堂で183カットの高速正面剣舞によりトリロジーを完結させました。"
+ "거대한 푸른 보름달 아래 V자 칼군무를 펼치는 5인조 다크 판타지 힙합 댄스 그룹. 데뷔 싱글 「MOONLIGHT APEX (달빛의 포식자)」로 전격 데뷔한 달빛 뮤직 레이블의 보이그룹입니다. 2nd 싱글 「기억은 묻히지 않아 (ECLIPSE)」로 붉은 개기일식 아래 124컷 정면 칼군무를 터뜨렸고, 3rd 싱글 「Crimson Crown (붉은 왕관 · BLOOD MOON)」으로 붉은 달빛 왕좌 대성당에서 183컷 고속 정면 칼군무로 트릴로지를 완결했습니다. 4th 싱글 「OBSIDIAN (흑요석 · GOLDEN THUNDER)」에서는 흑요석 지하 원형 투기장·습기 낀 현무암 브릿지·골드 레이저 케이지·금빛 화염 계단 왕좌 4개 공간을 141컷 고속 비트컷으로 누비며, 어둠 속에서 더 단단해진 루나틱의 귀환을 선언합니다.": {
+  "en": "A five-member dark fantasy hip-hop dance group that unfolds V-shaped knife choreography under a giant blue full moon. They debuted with the single “MOONLIGHT APEX” as the boy group of the Moonlight Music label. Their 2nd single “기억은 묻히지 않아 (ECLIPSE)” unleashed 124 frontal knife-dance shots under a red total eclipse, and the 3rd single “Crimson Crown (BLOOD MOON)” completed the trilogy with 183 rapid frontal shots in the crimson moonlit throne cathedral. On the 4th single “OBSIDIAN (흑요석 · GOLDEN THUNDER)”, they race through four spaces — an obsidian underground arena, a damp basalt bridge, a gold laser cage and a golden flame stair throne — in 141 rapid beat cuts, declaring the return of LUNATIK, harder in the dark.",
+  "mn": "Аварга хөх тэнгэрийн энх сарны дор V хэлбэрийн хутга бүжиг үзүүлдэг 5 гишүүнтэй дарк фэнтэзи хип хоп бүжгийн хамтлаг. «MOONLIGHT APEX» дебют синглээр Сарны гэрэл лэйблийн хөвгүүдийн хамтлагаар тодорсон. 2-р сингл «기억은 묻히지 않아 (ECLIPSE)»-ээр улаан бүтэн хиртэлтийн дор 124 кадрын урд талын хутга бүжгийг дэлгэж, 3-р сингл «Crimson Crown (BLOOD MOON)»-ээр улаан сарны хаан сэнтийн сүмд 183 кадрын хурдтай урд талын хутга бүжгээр трилогийг дуусгасан. 4-р сингл «OBSIDIAN (흑요석 · GOLDEN THUNDER)»-ээр обсидианы газар доорхи дугуй тулааны талбай, чийгтэй базальтын гүүр, алтан лазер торон, алтан галын шатны сэнтий гэсэн 4 орон зайг 141 хурдны бит кадраар туулж, «харанхуйд улам хатуурсан» LUNATIK-ийн эргэн ирэлтийг зарлана.",
+  "ja": "巨大な青い満月の下でV字の剣舞を繰り広げる5人組ダークファンタジーヒップホップダンスグループ。デビューシングル「MOONLIGHT APEX（月光の捕食者）」で電撃デビューした月明かりミュージック・レーベルのボーイズグループです。2ndシングル「기억은 묻히지 않아（ECLIPSE）」では赤い皆既日食の下で124カットの正面剣舞を放ち、3rdシングル「Crimson Crown（赤い王冠・BLOOD MOON）」では赤い月光の玉座大聖堂で183カットの高速正面剣舞によりトリロジーを完結させました。4thシングル「OBSIDIAN（黒曜石・GOLDEN THUNDER）」では、黒曜石の地下円形闘技場・湿った玄武岩のブリッジ・ゴールドレーザーケージ・黄金の炎の階段の玉座という4つの空間を141カットの高速ビートカットで駆け抜け、闇の中でより強くなったLUNATIKの帰還を宣言します。"
  },
  "조선 궁궐의 보름달과 등롱, 강강술래의 불꽃 고리 아래 피어나는 여자 5인조 일본 극장판 애니 스타일 전통 퓨전 그룹. 데뷔곡 「피어나라 도깨비밤」에 이어 2번째 싱글 「달빛 아래 강강술래」, 3번째 싱글 「은하수 아래 연등」, 4번째 싱글 「은빛 눈물 (Silver Tears)」까지 100% 움직이는 2D 셀셰이딩 애니메이션 뮤직비디오로 노래합니다. 5번째 싱글 「피어나라 서리꽃 (Frost Flower Vow)」에서는 얼음 궁전·서리꽃 정원·붉은 달빛 궁궐 마당·얼음 호수 회랑 4개의 공간을 45컷 감성 애니 호흡으로 누비며 천 년의 약속 '서리꽃의 맹세'를 다시 피워 냅니다.": {
   "en": "A five-member traditional fusion group in Japanese theatrical-anime style, blooming under the full moon and lanterns of Joseon palaces and the fiery rings of Ganggangsullae. From the debut song “피어나라 도깨비밤” to the 2nd single “달빛 아래 강강술래”, the 3rd single “은하수 아래 연등” and the 4th single “은빛 눈물 (Silver Tears)”, they sing through 100% animated 2D cel-shaded music videos. On the 5th single “피어나라 서리꽃 (Frost Flower Vow)”, the five girls travel through four spaces — an ice palace, a frost-flower garden, a red-moonlight palace courtyard and an ice-lake corridor — in 45 cuts of emotional anime pacing, and re-bloom the thousand-year vow, the “Frost Flower Vow”.",
@@ -546,10 +546,10 @@
   "mn": "Wolyeong-ийн 16 дууг сонсох",
   "ja": "WOLYEONG 16曲を聴く"
  },
- "루나틱 3곡 듣기": {
-  "en": "Listen to Lunatik · 3 tracks",
-  "mn": "Lunatik-ийн 3 дууг сонсох",
-  "ja": "LUNATIK 3曲を聴く"
+ "루나틱 4곡 듣기": {
+  "en": "Listen to Lunatik · 4 tracks",
+  "mn": "Lunatik-ийн 4 дууг сонсох",
+  "ja": "LUNATIK 4曲を聴く"
  },
  "야월 5곡 듣기": {
   "en": "Listen to Yawol · 5 tracks",
@@ -601,10 +601,10 @@
   "mn": "Кай · Сиу · Рэн · Жэй · Ноа",
   "ja": "カイ・シウ・レン・ジェイ・ノア"
  },
- "데뷔 싱글 「MOONLIGHT APEX」 · 2nd 싱글 「기억은 묻히지 않아 (ECLIPSE)」 · 3rd 싱글 「Crimson Crown (붉은 왕관)」 + Official MV 3편": {
-  "en": "Debut single “MOONLIGHT APEX” · 2nd single “기억은 묻히지 않아 (ECLIPSE)” · 3rd single “Crimson Crown” + 3 Official MVs",
-  "mn": "Дебют сингл «MOONLIGHT APEX» · 2-р сингл «기억은 묻히지 않아 (ECLIPSE)» · 3-р сингл «Crimson Crown» + 3 албан MV",
-  "ja": "デビューシングル「MOONLIGHT APEX」・2ndシングル「기억은 묻히지 않아（ECLIPSE）」・3rdシングル「Crimson Crown（赤い王冠）」＋Official MV 3本"
+ "데뷔 싱글 「MOONLIGHT APEX」 · 2nd 싱글 「기억은 묻히지 않아 (ECLIPSE)」 · 3rd 싱글 「Crimson Crown (붉은 왕관)」 · 4th 싱글 「OBSIDIAN (흑요석)」 + Official MV 4편": {
+  "en": "Debut single “MOONLIGHT APEX” · 2nd single “기억은 묻히지 않아 (ECLIPSE)” · 3rd single “Crimson Crown” · 4th single “OBSIDIAN” + 4 Official MVs",
+  "mn": "Дебют сингл «MOONLIGHT APEX» · 2-р сингл «기억은 묻히지 않아 (ECLIPSE)» · 3-р сингл «Crimson Crown» · 4-р сингл «OBSIDIAN» + 4 албан MV",
+  "ja": "デビューシングル「MOONLIGHT APEX」・2ndシングル「기억은 묻히지 않아（ECLIPSE）」・3rdシングル「Crimson Crown（赤い王冠）」・4thシングル「OBSIDIAN（黒曜石）」＋Official MV 4本"
  },
  "하린 · 연화 · 소하 · 설아 · 유나": {
   "en": "Harim · Yeonhwa · Soha · Seola · Yuna",
@@ -636,10 +636,10 @@
   "mn": "12 баллад + 6 диско · трот + 16 [WORLD] + 1 кафе · лоу-фай",
   "ja": "バラード12曲＋ディスコ・トロット6曲＋[WORLD]16曲＋カフェ・ローファイ1曲"
  },
- "달빛 뮤직 공작소의 95곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 95곡 연속재생 큐로 이어집니다.": {
-  "en": "All 95 tracks of Moonlight Music Studio. Pick a genre or album tab, search in real time, and tap a song to start the continuous play queue.",
-  "mn": "Сарны гэрэл Хөгжмийн Студиогийн бүх 95 дуу. Цомог, төрлийн табууд болон шууд хайлтаар сонгон сонсож, дууг дарвал 95 дууны тасралтгүй тоглолтын дараалал эхэлнэ.",
-  "ja": "月明かりミュージック工房の全95曲。アルバム・ジャンルのタブとリアルタイム検索で選んで聴け、曲を押すと全95曲の連続再生キューにつながります。"
+ "달빛 뮤직 공작소의 96곡 전곡. 앨범·장르 탭과 실시간 검색으로 골라 듣고, 곡을 누르면 96곡 연속재생 큐로 이어집니다.": {
+  "en": "All 96 tracks of Moonlight Music Studio. Pick a genre or album tab, search in real time, and tap a song to start the continuous play queue.",
+  "mn": "Сарны гэрэл Хөгжмийн Студиогийн бүх 96 дуу. Цомог, төрлийн табууд болон шууд хайлтаар сонгон сонсож, дууг дарвал 96 дууны тасралтгүй тоглолтын дараалал эхэлнэ.",
+  "ja": "月明かりミュージック工房の全96曲。アルバム・ジャンルのタブとリアルタイム検索で選んで聴け、曲を押すと全96曲の連続再生キューにつながります。"
  },
  "곡명 · 장르 검색 (예: 달빛, 야월, 월영, 루나틱, 발라드)": {
   "en": "Search by title or genre (e.g. Moonlight, Yawol, Wolyeong, Lunatik, ballad)",
@@ -946,15 +946,15 @@
   "mn": "Тоос анчин",
   "ja": "ホコリハンター"
  },
- "95곡 · 약 5시간 59분": {
-  "en": "95 tracks · about 5 h 59 min",
-  "mn": "95 дуу · ойролцоогоор 5 цаг 59 мин",
-  "ja": "95曲・約5時間59分"
+ "96곡 · 약 6시간 3분": {
+  "en": "96 tracks · about 6 h 3 min",
+  "mn": "96 дуу · ойролцоогоор 6 цаг 3 мин",
+  "ja": "96曲・約6時間3分"
  },
- "전체 95곡 · 약 5시간 59분": {
-  "en": "All 95 tracks · about 5 h 59 min",
-  "mn": "Бүгд 95 дуу · ойролцоогоор 5 цаг 59 мин",
-  "ja": "全95曲・約5時間59分"
+ "전체 96곡 · 약 6시간 3분": {
+  "en": "All 96 tracks · about 6 h 3 min",
+  "mn": "Бүгд 96 дуу · ойролцоогоор 6 цаг 3 мин",
+  "ja": "全96曲・約6時間3分"
  },
  "달빛 시네마": {
   "en": "Moonlight Cinema",
@@ -1636,6 +1636,11 @@
   "mn": "LUNATIK · 3RD SINGLE 03",
   "ja": "LUNATIK・3RD SINGLE 03"
  },
+ "루나틱 (LUNATIK) · 4TH SINGLE 04": {
+  "en": "LUNATIK · 4TH SINGLE 04",
+  "mn": "LUNATIK · 4TH SINGLE 04",
+  "ja": "LUNATIK・4TH SINGLE 04"
+ },
  "월영 (WOLYEONG) 1집 · Official Music Video": {
   "en": "WOLYEONG · 1st Album · Official Music Video",
   "mn": "WOLYEONG · 1-р цомог · Official Music Video",
@@ -1836,10 +1841,10 @@
   "mn": "YAWOL · DEBUT SINGLE 01 & SINGLE 03 & SINGLE 04 & SINGLE 05",
   "ja": "YAWOL・DEBUT SINGLE 01 & SINGLE 03 & SINGLE 04 & SINGLE 05"
  },
- "루나틱 (LUNATIK) · DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03": {
-  "en": "LUNATIK · DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03",
-  "mn": "LUNATIK · DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03",
-  "ja": "LUNATIK・DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03"
+ "루나틱 (LUNATIK) · DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03 & 4TH SINGLE 04": {
+  "en": "LUNATIK · DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03 & 4TH SINGLE 04",
+  "mn": "LUNATIK · DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03 & 4TH SINGLE 04",
+  "ja": "LUNATIK・DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03 & 4TH SINGLE 04"
  },
  "풍류 (PUNGRYU) · 달빛 아래 풍류 & 달빛 주문 & 붉은 실 & 달빛 주막 & 달빛잔 풍류 & 풍류의 밤 & 날아라 황금 나비 & 여덟 번째 박자 & 맥이 뛴다": {
   "en": "PUNGRYU · Moonlight Pungryu & Moonlight Spell & Red Thread & Moonlight Tavern & Dalbitjan Pungryu & Pungryuui Bam & Fly, Golden Butterfly & The Eighth Beat & Maek-i Ttwinda",
@@ -1929,9 +1934,9 @@
   "ja": "エピソードカードを押すとこのページ内ですぐに再生され、同じシリーズの次の話へ自動で続きます。すべての映像は100%オリジナルAI制作コンテンツです。"
  },
  "cin.about.p3": {
-  "en": "Music lives at <b>Moonlight Music Studio</b> (95 tracks), and solo artist theaters are on the <b>WOLYEONG</b> and <b>GILTEO</b> dedicated pages.",
-  "mn": "Хөгжим нь <b>Сарны гэрэл Хөгжмийн Студио</b> (95 дуу), уран бүтээлчдийн бие даасан танхим нь <b>WOLYEONG</b>, <b>GILTEO</b> тусгай хуудсууд дээр байна.",
-  "ja": "音楽は<b>月明かりミュージック工房</b>（全95曲）で、アーティスト単独館は<b>WOLYEONG</b>・<b>GILTEO</b>専用ページでご覧いただけます。"
+  "en": "Music lives at <b>Moonlight Music Studio</b> (96 tracks), and solo artist theaters are on the <b>WOLYEONG</b> and <b>GILTEO</b> dedicated pages.",
+  "mn": "Хөгжим нь <b>Сарны гэрэл Хөгжмийн Студио</b> (96 дуу), уран бүтээлчдийн бие даасан танхим нь <b>WOLYEONG</b>, <b>GILTEO</b> тусгай хуудсууд дээр байна.",
+  "ja": "音楽は<b>月明かりミュージック工房</b>（全96曲）で、アーティスト単独館は<b>WOLYEONG</b>・<b>GILTEO</b>専用ページでご覧いただけます。"
  },
  "wol.heroTagline": {
   "en": "A <b>4-member female rock band</b> singing Joseon fusion heavy rock · stars of ⚔️ Wolyeong Chronicles RPG",
@@ -1976,10 +1981,10 @@
 };
   var __TITLES = {
  "index": {
-  "ko": "달빛 뮤직 공작소 — Official AI Music Label | 에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 95곡",
-  "en": "Moonlight Music Studio — Official AI Music Label | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 95 tracks",
-  "mn": "Сарны гэрэл Хөгжмийн Студио — Албан AI хөгжмийн лэйбл | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 95 дуу",
-  "ja": "月明かりミュージック工房 — Official AI Music Label｜EILEEN・WOLYEONG・LUNATIK・YAWOL・PUNGRYU・GILTEO・全95曲"
+  "ko": "달빛 뮤직 공작소 — Official AI Music Label | 에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 96곡",
+  "en": "Moonlight Music Studio — Official AI Music Label | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 96 tracks",
+  "mn": "Сарны гэрэл Хөгжмийн Студио — Албан AI хөгжмийн лэйбл | EILEEN · WOLYEONG · LUNATIK · YAWOL · PUNGRYU · GILTEO · 96 дуу",
+  "ja": "月明かりミュージック工房 — Official AI Music Label｜EILEEN・WOLYEONG・LUNATIK・YAWOL・PUNGRYU・GILTEO・全96曲"
  },
  "cinema": {
   "ko": "🍿 달빛 시네마 — 컨텐츠 공작소 영화·드라마·애니 전용관 | 달빛 뮤직 공작소",
