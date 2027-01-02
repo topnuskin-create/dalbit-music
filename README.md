@@ -1,6 +1,6 @@
 # 달빛 뮤직 공작소 — Official AI Music Label
 
-**Moonlight Music Studio · @dalbitmusic_kr** 의 공식 AI 뮤직 레이블 웹사이트입니다. 94곡 전곡과 12개 재생목록, 공식 MV·싱글 43편, 아티스트(에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 달빛 스튜디오), 무료 달빛 타로·청월 사주, 미니게임(⚔️ 월영 연대기 RPG · 🧼 먼지 사냥꾼), 협업 문의를 한곳에 담았습니다.
+**Moonlight Music Studio · @dalbitmusic_kr** 의 공식 AI 뮤직 레이블 웹사이트입니다. 95곡 전곡과 12개 재생목록, 공식 MV·싱글 44편, 아티스트(에일릿 · 월영 · 루나틱 · 야월 · 풍류 · 길터 · 달빛 스튜디오), 무료 달빛 타로·청월 사주, 미니게임(⚔️ 월영 연대기 RPG · 🧼 먼지 사냥꾼), 협업 문의를 한곳에 담았습니다.
 
 - **라이브 주소**: https://topnuskin-create.github.io/dalbit-music/
 - **YouTube 채널**: https://www.youtube.com/@dalbitmusic_kr
@@ -9,7 +9,8 @@
 ## 구성
 
 - `index.html` — 단일 파일 사이트 (CSS/JS 인라인, Pretendard + Playfair Display 폰트 CDN)
-- `assets/yawol_silver_tears_poster.jpg` — 야월 (YAWOL) 아티스트 카드 포스터 「은빛 눈물 (Silver Tears)」 (1280×720, 4th 싱글)
+- `assets/yawol_frost_flower_poster.jpg` — 야월 (YAWOL) 아티스트 카드 포스터 「피어나라 서리꽃 (Frost Flower Vow)」 (1280×720, 5th 싱글 · `yawol_05_thumb_final.jpg` 사본)
+- `assets/yawol_silver_tears_poster.jpg` — 야월 (YAWOL) 「은빛 눈물 (Silver Tears)」 포스터 (1280×720, 4th 싱글, 보존)
 - `assets/gilteo_track04_song.jpg` — 길터 (GILTEO) 「길터의 노래」 TRACK 04 아트워크 (1280×720, YouTube maxresdefault)
 - `assets/gilteo_track05_dawn.jpg` — 길터 (GILTEO) 「새벽까지 달려」 TRACK 05 아트워크 (1280×720, 전용 페이지용)
 - `assets/gilteo_track06_stage.jpg` — 길터 (GILTEO) 「우리의 무대」 TRACK 06 아트워크 (1280×720, 전용 페이지용)
@@ -27,10 +28,10 @@
 - `cinema.html` — 🍿 **달빛 시네마 (DALBIT CINEMA) — 컨텐츠 공작소 영화·드라마·애니 전용관** (https://topnuskin-create.github.io/dalbit-music/cinema.html): 다크 IMAX/시네마 테마(#06070c · 골드 #f5c451 · 크림슨 #e0313f · 아이스 #6fd3ff), 《붉은 제등과 검은 달》·《철갑: 평양 04시》 2슬라이드 히어로 스위처(7초 자동 · ▶ 바로보기 · ▶ 붉은 제등 정주행 바로보기 · ▶ 철갑 1~5부 정주행), 시리즈 정주행 4카드, 시리즈 필터 탭(전체 28 · 붉은 제등 2 · 철갑 7 · 38선 5 · 서울 히어로즈 1 · 쇼츠 13), 에피소드 15편 + 9:16 쇼츠 13편 + 명작 극장 4편 = 32편, 인페이지 시네마 모달 플레이어(embed/<ID>?autoplay=1&origin=…&playlist=<시리즈 IDs> 연속재생 · 회차 칩 · ⏮ 이전/다음 회차 · ▶ YouTube에서 보기 · YouTube 재생목록 열기 · Esc/배경 닫기 · #play=<ID> 딥링크), `← 달빛 뮤직 홈으로`(index.html) 복귀 링크, 이 페이지 링크 복사
 - `assets/cinema_hero_redlantern.jpg` · `cinema_hero_ironclad.jpg` · `cinema_series_signal38.jpg` · `cinema_series_seoulheroes.jpg` — 달빛 시네마 히어로·시리즈 커버 (1344×756 key art · 영상 프레임)
 - **Sticky 헤더 내비게이션**: MV관 · 아티스트 · 음악 · 라운지 · 협업·문의 · ⚔️ 월영 RPG ↗ · YouTube ↗ (스크롤 섹션 하이라이트)
-- **히어로**: `밤의 빛으로, 오늘의 마음을 노래합니다.` · 소개 문구 1순위 풍류(PUNGRYU) · KPI(94 Tracks · 6 Official Artists · 12 Playlists · 9 Genres · 5h 56m) · 「🎧 94곡 전곡 연속듣기」(내부 연속재생 모달) · 「⚔️ 월영 연대기 RPG 플레이」 · 「아티스트 보기 ↓」
-- **01 Official MV Showcase**: **`길터 (GILTEO) — 다 비켜 (Move Over)`**(MAIN MV · 길터 데뷔곡 리메이크 · 2단 전체 폭 대표 피처드 카드, `SYKP0OxjCG0` · HANBOK REMAKE · 4인조 퓨전 한복×한옥 Official MV · 2:42 · 글자 없는 한복 화보 원판 `assets/gilteo_01_hanbok_clean.jpg`) — 바로 아래 일반 카드로 이전 대표 풍류 1집(`ps_c9qjdvtU` · MV · 풍류 1집 타이틀 · 2:37) 유지, 몽골 [WORLD](`j3EExmot4Lk`) 피처드 유지.
+- **히어로**: `밤의 빛으로, 오늘의 마음을 노래합니다.` · 소개 문구 1순위 풍류(PUNGRYU) · KPI(95 Tracks · 6 Official Artists · 12 Playlists · 9 Genres · 5h 59m) · 「🎧 95곡 전곡 연속듣기」(내부 연속재생 모달) · 「⚔️ 월영 연대기 RPG 플레이」 · 「아티스트 보기 ↓」
+- **01 Official MV Showcase**: **`길터 (GILTEO) — 다 비켜 (Move Over)`**(MAIN MV · 길터 데뷔곡 리메이크 · 2단 전체 폭 대표 피처드 카드, `SYKP0OxjCG0` · HANBOK REMAKE · 4인조 퓨전 한복×한옥 Official MV · 2:42 · 글자 없는 한복 화보 원판 `assets/gilteo_01_hanbok_clean.jpg`) — **2번째 카드 NEW MV · 야월 5th**(`MeQQfRSMbL4` · 야월 (YAWOL) 「피어나라 서리꽃 (Frost Flower Vow)」 Official Anime MV · 3:08) 추가, 그 아래 일반 카드로 이전 대표 풍류 1집(`ps_c9qjdvtU` · MV · 풍류 1집 타이틀 · 2:37) 유지, 몽골 [WORLD](`j3EExmot4Lk`) 피처드 유지.
 - **02 Artists**: **풍류(PUNGRYU — 여성 국악×힙합 듀오, 멤버 소리·화랑, 1순위 좌상단)** · 에일릿(EILEEN) · 월영(WOLYEONG) · 루나틱(LUNATIK) · 야월(YAWOL) · **길터(GILTEO — 6번째 정식 팀, 신인 4인조 걸그룹, 「다 비켜」·「Watch Me Take The Light」·「길터의 노래」)** · 달빛 스튜디오 프로필 카드 7장 → 해당 탭 선택 후 음악 아카이브로 이동. 월영 카드에 「🌙 ▶ 월영 16곡 연속듣기 →」(wolyeong.html) · 「⚔️ 월영 연대기 RPG 플레이」 버튼, 길터 카드에 「💜 전용 페이지 보기 →」(gilteo.html) 버튼
-- **03 Music Archive**: **아티스트·장르별 1클릭 필터 탭**(전체 94 · 🪭 풍류 9 · 🌙 발라드 12 · 🎀 에일릿 16 · 🎸 월영 16 · 🌸 야월 4 · 🌑 루나틱 3 · 💜 길터 8 · 🪩 디스코·트로트 6 · ☕ 카페·로파이 1 · 🌍 [WORLD] 16 · 🎬 공식 MV·싱글 43) + 실시간 검색 + 재생목록 배너 + 곡 카드 94장
+- **03 Music Archive**: **아티스트·장르별 1클릭 필터 탭**(전체 95 · 🪭 풍류 9 · 🌙 발라드 12 · 🎀 에일릿 16 · 🎸 월영 16 · 🌸 야월 5 · 🌑 루나틱 3 · 💜 길터 8 · 🪩 디스코·트로트 6 · ☕ 카페·로파이 1 · 🌍 [WORLD] 16 · 🎬 공식 MV·싱글 44) + 실시간 검색 + 재생목록 배너 + 곡 카드 95장
 - **04 달빛 라운지**: 무료 달빛 타로 · 무료 청월 사주 · 🎮 달빛 미니게임 — **⚔️ 월영 연대기 RPG**(https://topnuskin-create.github.io/wolyeong-rpg/) · **🧼 먼지 사냥꾼**(https://topnuskin-create.github.io/dust-hunter/)
 - **05 Collab & Contact**: 브랜드송·로고송 제작 / AI 뮤직비디오 제작 / 채널·음원 협업 + 이메일 복사·메일 보내기
 - **재생 모달**: YouTube IFrame API 연속재생(자동 다음 곡) · ⏮ 이전 · ⏭ 다음 · 🔀 셔플 · 🔁 연속재생 ON/OFF · 모바일 2열 큰 버튼 · iframe `sandbox`(최상위 페이지의 외부 이동 차단)
@@ -47,21 +48,32 @@
 
 | 앨범/장르 | 곡 수 | 재생목록 |
 |---|---|---|
-| 전곡 연속듣기 (마스터) | 94 | https://www.youtube.com/playlist?list=PLayCSSNsKUpk |
+| 전곡 연속듣기 (마스터) | 95 | https://www.youtube.com/playlist?list=PLayCSSNsKUpk |
 | 에일릿 (EILEEN) 정규 1집 (13곡 + Official MV 3편) | 16 | https://www.youtube.com/playlist?list=PLIeEbS-Jas8Q |
 | 월영 (WOLYEONG) 1집 (10곡 + Official MV 2편) | 12 | https://www.youtube.com/playlist?list=PLR8lQa_FJbWw |
 | 월영 (WOLYEONG) · 정규 2집 | 4 | https://www.youtube.com/playlist?list=PLZcfl0HJCyFo |
 | 루나틱 (LUNATIK) · DEBUT SINGLE 01 & 2ND SINGLE 02 & 3RD SINGLE 03 | 3 | https://www.youtube.com/playlist?list=PLBUL-BtZOI04 |
-| 야월 (YAWOL) · DEBUT SINGLE 01 & SINGLE 03 & SINGLE 04 | 4 | https://www.youtube.com/playlist?list=PLRw4HXNJxyU8 |
+| 야월 (YAWOL) · DEBUT SINGLE 01 & SINGLE 03 & SINGLE 04 & SINGLE 05 | 5 | https://www.youtube.com/playlist?list=PLRw4HXNJxyU8 |
 | 풍류 (PUNGRYU) · 달빛 아래 풍류 & 달빛 주문 & 붉은 실 & 달빛 주막 & 달빛잔 풍류 & 풍류의 밤 & 날아라 황금 나비 & 여덟 번째 박자 & 맥이 뛴다 (1st + 2nd + 3rd + 5th + 6th + 특별판 + 7th + 8th + 9th) | 9 | https://www.youtube.com/playlist?list=PLBBHgW54yepo |
 | 길터 (GILTEO) 전곡 모음 · 8곡 연속듣기 | 8 | https://www.youtube.com/playlist?list=PLKCZvO4lgpWA |
 | 약 빨고 만든 발라드 1탄 · 감성 명곡 12선 | 12 | https://www.youtube.com/playlist?list=PLY_L2kMxhx8c |
 | 7080 레트로 디스코 · 우리의 디스코 밤 & 다시 너와 춤을 출래 & 미러볼 아래서 | 6 | https://www.youtube.com/playlist?list=PLCEWxm0IDKSE |
 | ☕ 카페 · 로파이 BGM (Lo-Fi & Cafe) | 1 | https://www.youtube.com/playlist?list=PLJqeVopVNF7w |
 | [WORLD] 글로벌 팝 · English / World Music · 몽골 [WORLD] VOL.1 12곡 + 비의 향기 + Чиний Нүд 포함 | 16 | https://www.youtube.com/playlist?list=PLRpvANGsgQE8 |
-| 공식 MV · 싱글 (43편) | 43 | — |
+| 공식 MV · 싱글 (44편) | 44 | — |
 
 > 본 페이지의 음원은 달빛 뮤직 공작소 오리지널 AI 제작 콘텐츠입니다.
+
+---
+
+## 2027-01-02 업데이트 ㉒ — 🌙 야월 (YAWOL) 5th 「피어나라 서리꽃 (Frost Flower Vow)」 (95곡 돌파)
+
+- **YouTube**: 달빛 뮤직 공작소 `https://youtu.be/MeQQfRSMbL4` (3:08 · 1920×1080 30fps HQ HEVC 20.18 MiB · 45컷 100% 2D 셀셰이딩 애니메이션 · 134 BPM · 4개 공간(얼음 궁전 · 서리꽃 정원 · 붉은 달빛 궁궐 마당 · 얼음 호수 회랑) · −14.0 LUFS · AI 사용 표시 ON · 소유권 주장 0건 · 전체 공개 · **6개국어 수동 자막 KO/EN/JA/MN/RU/ZH-Hans 6트랙**) · 재생목록 `PLRw4HXNJxyU8`(야월) + `PLayCSSNsKUpk`(전곡) 편입 · 구독자 115명
+- `index.html`: DATA 94→**95곡** · 야월 4→**5곡** · 공식 MV·싱글 43→**44편** · KPI **95 Tracks · 5h 59m**(+188 s = 21,565 s = 5h 59m 25s) · `95곡 돌파`(29곳) · MV 쇼케이스 **2번째 카드**에 **NEW MV · 야월 5th** 일반 카드(`MeQQfRSMbL4`, `mv-bloom`, 3:08) 추가 — 최상단 MAIN MV(`SYKP0OxjCG0`, 길터 「다 비켜」) 피처드 유지 · 풍류 1집(`ps_c9qjdvtU`) 바로 아래 유지 · 몽골 [WORLD] 피처드 유지 · 야월 아티스트 카드 갱신(포스터 `assets/yawol_frost_flower_poster.jpg` · 소개 문장 · 곡 목록 「5번째 싱글 「피어나라 서리꽃」 + Official Anime MV 5편」 · 대표곡 1순위 피어나라 서리꽃 · 「야월 5곡 듣기」) · 재생목록 yawol 5곡·제목 갱신·mv 44·all/trot 95
+- `assets/i18n.js`: 94→95(34곳) · 총 재생 시간 5시간 56분→**5시간 59분**(KO/EN/MN/JA) · 야월 소개글·곡 목록·CTA·재생목록명 4개 언어 동기화
+- 재생목록: `PLayCSSNsKUpk` 95곡 · `PLRw4HXNJxyU8` 5곡 · 공식 MV 44편
+- 풍류 1순위 배치 유지(아티스트 카드 `풍류 → …`, 필터 탭 `전체 95 → 🪭 풍류 9`, 히어로 소개 문구) · `sitemap.xml`·`wolyeong.html`·`gilteo.html`·`cinema.html` 무수정 · 아일린 0건
+- 백업: `work/dalbit_web_backup_94_before_95/` · 스크립트 `downloads/yawol_05_frost_flower/work/update_dalbit_95_yawol05.py` · QA `qa_95.py`
 
 ---
 
