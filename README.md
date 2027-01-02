@@ -21,13 +21,14 @@
 - `assets/wolyeong_mv_redmoon.jpg` · `wolyeong_mv_whitenight.jpg` · `wolyeong_mv_blackwave.jpg` · `wolyeong_mv_dawnhighway.jpg` · `wolyeong_mv_sword.jpg` · `wolyeong_mv_brakes.jpg` — 월영 Official MV 썸네일 6편 (1280×720, 전용 페이지용)
 - `gilteo.html` — 💜 **길터 (GILTEO) 단독 전용 페이지** (https://topnuskin-create.github.io/dalbit-music/gilteo.html): 다크 퍼플×네온 핑크×골드, 히어로 `GILTEO · 길터`, Official MV 극장(01 「다 비켜」·02 「문을 열어」·03 「Watch Me Take The Light」·04 「길터의 노래」·05 「새벽까지 달려」·06 「우리의 무대」 인페이지 YouTube 임베드 모달 + 6곡 무한반복 01→02→03→04→05→06→01), Tracklist, 전용 재생목록 PLKCZvO4lgpWA, SNS·레이블 연결, 이 페이지 링크 복사
 - `assets/gilteo_debut_dabi.jpg` — 길터 (GILTEO) 「다 비켜」 Official MV 아트워크 (1280×720)
+- `assets/gilteo_01_hanbok_clean.jpg` — 길터 (GILTEO) 「다 비켜 (Move Over) · HANBOK REMAKE」 메인 대표 카드·og:image용 한복 화보 원판 (1280×720, 글자 없음 · `SYKP0OxjCG0`)
 - `assets/gilteo_track03_light.jpg` — 길터 (GILTEO) 「Watch Me Take The Light」 TRACK 03 아트워크 (1280×720)
 - `assets/gilteo_thumb.jpg` — 길터 (GILTEO) 데뷔 앨범 커버 썸네일 (480×360, 전용 페이지 트랙리스트용)
 - `cinema.html` — 🍿 **달빛 시네마 (DALBIT CINEMA) — 컨텐츠 공작소 영화·드라마·애니 전용관** (https://topnuskin-create.github.io/dalbit-music/cinema.html): 다크 IMAX/시네마 테마(#06070c · 골드 #f5c451 · 크림슨 #e0313f · 아이스 #6fd3ff), 《붉은 제등과 검은 달》·《철갑: 평양 04시》 2슬라이드 히어로 스위처(7초 자동 · ▶ 바로보기 · ▶ 붉은 제등 정주행 바로보기 · ▶ 철갑 1~5부 정주행), 시리즈 정주행 4카드, 시리즈 필터 탭(전체 28 · 붉은 제등 2 · 철갑 7 · 38선 5 · 서울 히어로즈 1 · 쇼츠 13), 에피소드 15편 + 9:16 쇼츠 13편 + 명작 극장 4편 = 32편, 인페이지 시네마 모달 플레이어(embed/<ID>?autoplay=1&origin=…&playlist=<시리즈 IDs> 연속재생 · 회차 칩 · ⏮ 이전/다음 회차 · ▶ YouTube에서 보기 · YouTube 재생목록 열기 · Esc/배경 닫기 · #play=<ID> 딥링크), `← 달빛 뮤직 홈으로`(index.html) 복귀 링크, 이 페이지 링크 복사
 - `assets/cinema_hero_redlantern.jpg` · `cinema_hero_ironclad.jpg` · `cinema_series_signal38.jpg` · `cinema_series_seoulheroes.jpg` — 달빛 시네마 히어로·시리즈 커버 (1344×756 key art · 영상 프레임)
 - **Sticky 헤더 내비게이션**: MV관 · 아티스트 · 음악 · 라운지 · 협업·문의 · ⚔️ 월영 RPG ↗ · YouTube ↗ (스크롤 섹션 하이라이트)
 - **히어로**: `밤의 빛으로, 오늘의 마음을 노래합니다.` · 소개 문구 1순위 풍류(PUNGRYU) · KPI(94 Tracks · 6 Official Artists · 12 Playlists · 9 Genres · 5h 56m) · 「🎧 94곡 전곡 연속듣기」(내부 연속재생 모달) · 「⚔️ 월영 연대기 RPG 플레이」 · 「아티스트 보기 ↓」
-- **01 Official MV Showcase**: **`풍류 (PUNGRYU) · 달빛 아래 풍류 (Moonlight Rhythm) Official MV`**(MAIN MV · 풍류 1집 타이틀 · 2단 전체 폭 대표 피처드 카드, `ps_c9qjdvtU` · 여성 국악×힙합 듀오 · 데뷔 싱글 01 · 100% 실사 1080p 122컷 비트싱크 리마스터 v3 공개본 · 2:37) — 이전 최상단 피처드 7080 레트로 디스코 #3(`3VqyiEkftb8`)는 일반 카드(MV · 7080 레트로 디스코 #3)로 강등, 몽골 [WORLD](`j3EExmot4Lk`) 피처드 유지. **2027-01-02 대표 이미지만** 길터 「다 비켜」 한복 화보 리메이크(`assets/gilteo_01_hanbok_remake.jpg`)로 교체(영상·제목·링크·카드 문구는 풍류 그대로).
+- **01 Official MV Showcase**: **`길터 (GILTEO) — 다 비켜 (Move Over)`**(MAIN MV · 길터 데뷔곡 리메이크 · 2단 전체 폭 대표 피처드 카드, `SYKP0OxjCG0` · HANBOK REMAKE · 4인조 퓨전 한복×한옥 Official MV · 2:42 · 글자 없는 한복 화보 원판 `assets/gilteo_01_hanbok_clean.jpg`) — 바로 아래 일반 카드로 이전 대표 풍류 1집(`ps_c9qjdvtU` · MV · 풍류 1집 타이틀 · 2:37) 유지, 몽골 [WORLD](`j3EExmot4Lk`) 피처드 유지.
 - **02 Artists**: **풍류(PUNGRYU — 여성 국악×힙합 듀오, 멤버 소리·화랑, 1순위 좌상단)** · 에일릿(EILEEN) · 월영(WOLYEONG) · 루나틱(LUNATIK) · 야월(YAWOL) · **길터(GILTEO — 6번째 정식 팀, 신인 4인조 걸그룹, 「다 비켜」·「Watch Me Take The Light」·「길터의 노래」)** · 달빛 스튜디오 프로필 카드 7장 → 해당 탭 선택 후 음악 아카이브로 이동. 월영 카드에 「🌙 ▶ 월영 16곡 연속듣기 →」(wolyeong.html) · 「⚔️ 월영 연대기 RPG 플레이」 버튼, 길터 카드에 「💜 전용 페이지 보기 →」(gilteo.html) 버튼
 - **03 Music Archive**: **아티스트·장르별 1클릭 필터 탭**(전체 94 · 🪭 풍류 9 · 🌙 발라드 12 · 🎀 에일릿 16 · 🎸 월영 16 · 🌸 야월 4 · 🌑 루나틱 3 · 💜 길터 8 · 🪩 디스코·트로트 6 · ☕ 카페·로파이 1 · 🌍 [WORLD] 16 · 🎬 공식 MV·싱글 43) + 실시간 검색 + 재생목록 배너 + 곡 카드 94장
 - **04 달빛 라운지**: 무료 달빛 타로 · 무료 청월 사주 · 🎮 달빛 미니게임 — **⚔️ 월영 연대기 RPG**(https://topnuskin-create.github.io/wolyeong-rpg/) · **🧼 먼지 사냥꾼**(https://topnuskin-create.github.io/dust-hunter/)
@@ -61,6 +62,18 @@
 | 공식 MV · 싱글 (43편) | 43 | — |
 
 > 본 페이지의 음원은 달빛 뮤직 공작소 오리지널 AI 제작 콘텐츠입니다.
+
+---
+
+## 2027-01-02 업데이트 ㉑ — 💜 메인 대표 카드 전체를 길터 (GILTEO) 「다 비켜 (Move Over) · HANBOK REMAKE」 (`SYKP0OxjCG0`)로 교체 (94곡 유지)
+
+- **이미지**: `assets/gilteo_01_hanbok_clean.jpg` (1280×720 · JPEG q92 4:4:4 · 321,099 bytes · SHA-256 `2901a27a896049e784f66635b6bfe4b7f4bc0bfd85331b22d0d8319d2b014206`) — 글자 없는 4인 한복 화보 원판 `downloads/gilteo_01_dabi_thumb/hanbok_raw_16x9.png`를 JPEG로 변환. 카드 배지·재생 시간(`2:42`)이 이미지 위 글자와 겹치지 않음.
+- **YouTube**: 달빛 뮤직 공작소 `https://youtu.be/SYKP0OxjCG0` — `[신인 그룹] 길터 (GILTEO) - 다 비켜 | Official MV · 데뷔곡` (2:42 · 2027-01-02 11:33 KST 게시 · 한복 화보 리메이크)
+- `index.html`: MV 쇼케이스(`#mvSpot`) **최상단 대표 피처드 카드(`mv-amber is-featured`) 전체 교체** — `data-play` `ps_c9qjdvtU` → **`SYKP0OxjCG0`** · 이미지 `assets/gilteo_01_hanbok_clean.jpg` (alt `길터 (GILTEO) · 다 비켜 (Move Over) HANBOK REMAKE Official MV`) · 배지 `MAIN MV · 길터 데뷔곡 리메이크` · 시간 `2:42` · 제목 `길터 (GILTEO) — 다 비켜 (Move Over)` · 부제 `HANBOK REMAKE · 4인조 퓨전 한복×한옥 Official MV` · `aria-label` 새 제목과 일치 · kicker `Official Music Video · MAIN`
+- 링크 미리보기 `og:image`·`twitter:image` → `https://topnuskin-create.github.io/dalbit-music/assets/gilteo_01_hanbok_clean.jpg` (기존 `assets/gilteo_01_hanbok_remake.jpg`는 YouTube 썸네일 사본으로 보존)
+- 이전 대표 풍류 1집(`ps_c9qjdvtU`)은 삭제하지 않고 **바로 아래 일반 카드**로 유지(`mv-amber` · 배지 `MV · 풍류 1집 타이틀` · 2:37 · YouTube 썸네일) → MV 쇼케이스 카드 43→44장(전체 폭 피처드 2장 유지)
+- 재생기: `SYKP0OxjCG0`은 아카이브 94곡(DATA) 밖의 신규 리메이크 영상이라 `openPlayer`에 **쇼케이스 전용 단독 재생 폴백** 추가(카드 문구로 1곡 큐 · 모달에서 바로 재생 · 길터 재생목록 링크). DATA 94곡·KPI·카운트·재생목록·`assets/i18n.js`·`gilteo.html`·`wolyeong.html`·`cinema.html`·`sitemap.xml` 무수정
+- 백업: `work/dalbit_web_backup_94_before_gilteo_maincard/` · QA: `work/qa_maincard_gilteo/qa_maincard.py`·`qa_report.json` (KO/EN/MN/JA 에러 0 · 가로 오버플로 0 · 대표 카드 클릭 → embed `SYKP0OxjCG0` · 풍류 카드 클릭 → 94곡 큐 35/94 · 그리드 곡 카드 정상)
 
 ---
 
